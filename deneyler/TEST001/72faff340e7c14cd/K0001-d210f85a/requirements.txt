@@ -1,0 +1,9 @@
+# Küçük ağ ve CPU provası yalnız NumPy ister.
+numpy>=1.26
+# Birim testleri
+pytest>=7
+# Gerçek T4 koşusu: defter bu sürümleri ayrı klasöre kendisi kurar; Colab'ın PyTorch'u korunur.
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+safetensors==0.7.0
