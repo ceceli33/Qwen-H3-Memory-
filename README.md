@@ -1,14 +1,33 @@
 # Qwen-H3-Memory-
 
-**Qwen-H3-Memory, [Dibekgöz](https://github.com/ceceli33/Dibekgoz) ajan eğitimi araştırmamızın bir yan kolu ve laboratuvarımızın ikinci deney koludur.** Bu çalışma aslında Dibekgöz’ün kendi sayfasında yer alacaktı. Ana öğrenciyi korumak ve iki kolun deney kayıtlarının karışmasını önlemek için ayrı bir depo açtık.
+**Qwen-H3-Memory, [Dibekgoz](https://github.com/ceceli33/Dibekgoz) ajan eğitimi araştırmamızın bir yan kolu ve laboratuvarımızın ikinci deney koludur.** Bu çalışma aslında Dibekgoz’un kendi sayfasında yer alacaktı. Ana öğrenciyi korumak ve iki kolun deney kayıtlarının karışmasını önlemek için ayrı bir depo açtık.
 
 ## Araştırmanın amacı
 
-Küçük bir sinir ağının deneyimlerinden ne öğrendiğini ve geçici kayıtlar kaldırıldığında hangi kararları koruduğunu araştırıyoruz. Qwen yalnızca olay sonrasında hangi deneyimlerin saklanacağına yardımcı bir sinyal veriyor. Kapı seçimini yeni ağ yapıyor.
+Küçük bir sinir ağının deneyimlerinden ne öğrendiğini ve geçici kayıtlar kaldırıldığında hangi kararları koruduğunu araştırıyoruz. Qwen’in rolü, kullanıldığı deneylerde olay sonrasında anı seçimine yardımcı bir sinyal sağlamakla sınırlı. TEST007’de Qwen çağrılmadı. Kapı seçimini yeni ağ yapıyor.
 
 [Colab’da TEST001’i aç](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/QHM_TEST001_T4.ipynb) · [Çalıştırma kılavuzu](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/README_TEST001.md) · [Deney planı](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/DENEY_PLANI.md)
 
 Tekrar için T4 seçin. Drive ve GitHub sorularına H yanıtını vererek kişisel arşiv veya yayın anahtarı olmadan çalışabilirsiniz.
+
+## Deney günlüğü
+
+Son tamamlanan deney **TEST007 REV2**. 66 aşamanın 18’i önceki koşudan doğrulanarak aktarıldı. Budama aşamaları kapasite düzeltmesiyle yeniden çalıştırıldı.
+
+| Deney | Belgeler | Temel bulgu |
+|---|---|---|
+| [TEST001](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a) | [Sonuç](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/SONUC.md) | Tam kayıtla örüntü öğrenildi. Qwen sinyalinin ek yararı gösterilemedi. |
+| [TEST002](deneyler/TEST002/58edbad9bb9584b1/K0001-e50fe246) | [Sonuç](deneyler/TEST002/58edbad9bb9584b1/K0001-e50fe246/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST002/58edbad9bb9584b1/K0001-e50fe246/QHM_TEST002_T4.ipynb) | Eski beceri korundu. Uzun gecikmede yeni beceri için kanıt yetersiz kaldı. |
+| [TEST003](deneyler/TEST003/36641a1f7a216bb0/K0001-3819d5dd) | [Sonuç](deneyler/TEST003/36641a1f7a216bb0/K0001-3819d5dd/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST003/36641a1f7a216bb0/K0001-3819d5dd/QHM_TEST003_CPU.ipynb) | 1013-B’nin doğruluğu beşinci nötr işarette %93,3’ten %59,5’e düştü. |
+| [TEST004](deneyler/TEST004/47f6b905463d900c/K0001-8637a4e9) | [Sonuç](deneyler/TEST004/47f6b905463d900c/K0001-8637a4e9/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST004/47f6b905463d900c/K0001-8637a4e9/QHM_TEST004_CPU.ipynb) | 1013-B’de altı ara işarette C kolu iki ölçümde de %100’e ulaştı. |
+| [TEST005](deneyler/TEST005/e9a9cfa45739e923/K0001-3293dc20) | [Sonuç](deneyler/TEST005/e9a9cfa45739e923/K0001-3293dc20/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST005/e9a9cfa45739e923/K0001-3293dc20/QHM_TEST005_CPU.ipynb) | Üç karar sonrası tek sonuçla 194 parametreli D kolu %78,5, donmuş ağ %48,5 doğruluk sağladı. |
+| [TEST006](deneyler/TEST006/60eba3f5341aa804/K0001-b7852391) | [Sonuç](deneyler/TEST006/60eba3f5341aa804/K0001-b7852391/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST006/60eba3f5341aa804/K0001-b7852391/QHM_TEST006_CPU.ipynb) | Yeni bağlantılar fayda sağladı. Öğrenilen kayıt seçici sabit kuralı geçemedi. |
+| [TEST007](deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed) | [Sonuç](deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed/QHM_TEST007_CPU.ipynb) | Eski beceri korundu. Eski ortama dönünce yeni beceride 8,9–9,1 puan kayıp görüldü. |
+Her deneyin klasöründe kaynak kodu, çıktı hücreleri temiz Colab defteri, testler, deney planı ve açık sonuçlar bulunur. Yüzdeler farklı görev ve kontrol koşullarına aittir.
+
+### Tekrarlanabilirlik ve gizlilik
+
+TEST001 ve TEST002 için bağımsız çalışma yolları vardır. TEST003–007’nin birim testleri yapay verilerle çalışır. Bu deneylerin özgün koşuları doğrulanmış önceki arşivleri gerektirir. Özel Drive bağlantıları, öğrenci ağırlıkları, ham deneyim bankaları ve oturum kayıtları yayımlanmaz.
 
 <!-- QHM:TEST001:BASLA -->
 ## TEST001
@@ -47,4 +66,4 @@ Kısıtlar: küçük sentetik panel, üç tohum, işletimsel eşikler. Biyolojik
 
 ## Lisans
 
-Bu depodaki özgün çalışmalar için [Dibekgöz ile aynı lisans koşulları](LICENSE.md) geçerlidir. Qwen ve diğer üçüncü taraf bileşenleri kendi lisanslarına tabidir.
+Bu depodaki özgün çalışmalar için [Dibekgoz ile aynı lisans koşulları](LICENSE.md) geçerlidir. Qwen ve diğer üçüncü taraf bileşenleri kendi lisanslarına tabidir.
