@@ -1,5 +1,7 @@
 # Qwen-H3-Memory-
 
+**Qwen-H3-Memory, [Dibekgöz](https://github.com/ceceli33/Dibekgoz) ajan eğitimi araştırmamızın bir yan kolu ve laboratuvarımızın ikinci deney koludur.** Bu çalışma aslında Dibekgöz’ün kendi sayfasında yer alacaktı. Ana öğrenciyi korumak ve iki kolun deney kayıtlarının karışmasını önlemek için ayrı bir depo açtık.
+
 ## Araştırmanın amacı
 
 Küçük bir sinir ağının deneyimlerinden ne öğrendiğini ve geçici kayıtlar kaldırıldığında hangi kararları koruduğunu araştırıyoruz. Qwen yalnızca olay sonrasında hangi deneyimlerin saklanacağına yardımcı bir sinyal veriyor. Kapı seçimini yeni ağ yapıyor.
@@ -42,3 +44,7 @@ Kod: [QHM_TEST001_T4.py](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/QHM_TE
 
 Kısıtlar: küçük sentetik panel, üç tohum, işletimsel eşikler. Biyolojik iddia yoktur.
 <!-- QHM:TEST001:BITIR -->
+
+## Lisans
+
+Bu depodaki özgün çalışmalar için [Dibekgöz ile aynı lisans koşulları](LICENSE.md) geçerlidir. Qwen ve diğer üçüncü taraf bileşenleri kendi lisanslarına tabidir.
