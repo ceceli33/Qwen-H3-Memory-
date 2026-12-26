@@ -12,7 +12,7 @@ Tekrar için T4 seçin. Drive ve GitHub sorularına H yanıtını vererek kişis
 
 ## Deney günlüğü
 
-Son tamamlanan deney **TEST007 REV2**. 66 aşamanın 18’i önceki koşudan doğrulanarak aktarıldı. Budama aşamaları kapasite düzeltmesiyle yeniden çalıştırıldı.
+Son tamamlanan deney **TEST008 REV1**. 48 aşama tamamlandı. Olgunlaşan bellek unutmayı azalttı, ancak ilk öğrenme zayıfladığı için başarı ölçütleri karşılanmadı.
 
 | Deney | Belgeler | Temel bulgu |
 |---|---|---|
@@ -23,11 +23,13 @@ Son tamamlanan deney **TEST007 REV2**. 66 aşamanın 18’i önceki koşudan do�
 | [TEST005](deneyler/TEST005/e9a9cfa45739e923/K0001-3293dc20) | [Sonuç](deneyler/TEST005/e9a9cfa45739e923/K0001-3293dc20/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST005/e9a9cfa45739e923/K0001-3293dc20/QHM_TEST005_CPU.ipynb) | Üç karar sonrası tek sonuçla 194 parametreli D kolu %78,5, donmuş ağ %48,5 doğruluk sağladı. |
 | [TEST006](deneyler/TEST006/60eba3f5341aa804/K0001-b7852391) | [Sonuç](deneyler/TEST006/60eba3f5341aa804/K0001-b7852391/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST006/60eba3f5341aa804/K0001-b7852391/QHM_TEST006_CPU.ipynb) | Yeni bağlantılar fayda sağladı. Öğrenilen kayıt seçici sabit kuralı geçemedi. |
 | [TEST007](deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed) | [Sonuç](deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed/QHM_TEST007_CPU.ipynb) | Eski beceri korundu. Eski ortama dönünce yeni beceride 8,9–9,1 puan kayıp görüldü. |
+| [TEST008](deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c) | [Sonuç](deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c/QHM_TEST008_CPU.ipynb) | Eski ortama dönüşte en büyük değişim GRU çekirdeğinde görüldü. Yeni yöntem iki doğrulamada da üç puanlık üstünlük hedefine ulaşamadı. |
+
 Her deneyin klasöründe kaynak kodu, çıktı hücreleri temiz Colab defteri, testler, deney planı ve açık sonuçlar bulunur. Yüzdeler farklı görev ve kontrol koşullarına aittir.
 
 ### Tekrarlanabilirlik ve gizlilik
 
-TEST001 ve TEST002 için bağımsız çalışma yolları vardır. TEST003–007’nin birim testleri yapay verilerle çalışır. Bu deneylerin özgün koşuları doğrulanmış önceki arşivleri gerektirir. Özel Drive bağlantıları, öğrenci ağırlıkları, ham deneyim bankaları ve oturum kayıtları yayımlanmaz.
+TEST001 ve TEST002 için bağımsız çalışma yolları vardır. TEST003–008’in birim testleri yapay verilerle çalışır. Bu deneylerin özgün koşuları doğrulanmış önceki arşivleri gerektirir. Özel Drive bağlantıları, öğrenci ağırlıkları, ham deneyim bankaları ve oturum kayıtları yayımlanmaz.
 
 <!-- QHM:TEST001:BASLA -->
 ## TEST001
