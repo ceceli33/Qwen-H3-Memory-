@@ -4,7 +4,7 @@
 
 ## Araştırmanın amacı
 
-Küçük bir sinir ağının deneyimlerinden ne öğrendiğini ve geçici kayıtlar kaldırıldığında hangi kararları koruduğunu araştırıyoruz. Qwen’in rolü, kullanıldığı deneylerde olay sonrasında anı seçimine yardımcı bir sinyal sağlamakla sınırlı. TEST007’de Qwen çağrılmadı. Kapı seçimini yeni ağ yapıyor.
+Küçük bir sinir ağının deneyimlerinden ne öğrendiğini ve geçici kayıtlar kaldırıldığında hangi kararları koruduğunu araştırıyoruz. Qwen’in rolü, kullanıldığı deneylerde olay sonrasında anı seçimine yardımcı bir sinyal sağlamakla sınırlı. TEST007, TEST008 ve TEST009’da Qwen çağrılmadı. Kapı seçimini yeni ağ yapıyor.
 
 [Colab’da TEST001’i aç](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/QHM_TEST001_T4.ipynb) · [Çalıştırma kılavuzu](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/README_TEST001.md) · [Deney planı](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/DENEY_PLANI.md)
 
@@ -12,7 +12,7 @@ Tekrar için T4 seçin. Drive ve GitHub sorularına H yanıtını vererek kişis
 
 ## Deney günlüğü
 
-Son tamamlanan deney **TEST008 REV1**. 48 aşama tamamlandı. Olgunlaşan bellek unutmayı azalttı, ancak ilk öğrenme zayıfladığı için başarı ölçütleri karşılanmadı.
+**TEST009 REV2** ile 42 aşamalık planın ilk 12 doğrulamasını tamamladık. Eski ortama dönüşte KAPI iki grupta da yeni beceriyi daha iyi korudu. D1’de unutmayı azaltma, D2’de ilk öğrenme hedefi karşılanmadı. Son tam deney TEST008 REV1.
 
 | Deney | Belgeler | Temel bulgu |
 |---|---|---|
@@ -24,12 +24,13 @@ Son tamamlanan deney **TEST008 REV1**. 48 aşama tamamlandı. Olgunlaşan bellek
 | [TEST006](deneyler/TEST006/60eba3f5341aa804/K0001-b7852391) | [Sonuç](deneyler/TEST006/60eba3f5341aa804/K0001-b7852391/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST006/60eba3f5341aa804/K0001-b7852391/QHM_TEST006_CPU.ipynb) | Yeni bağlantılar fayda sağladı. Öğrenilen kayıt seçici sabit kuralı geçemedi. |
 | [TEST007](deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed) | [Sonuç](deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed/QHM_TEST007_CPU.ipynb) | Eski beceri korundu. Eski ortama dönünce yeni beceride 8,9–9,1 puan kayıp görüldü. |
 | [TEST008](deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c) | [Sonuç](deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c/QHM_TEST008_CPU.ipynb) | Eski ortama dönüşte en büyük değişim GRU çekirdeğinde görüldü. Yeni yöntem iki doğrulamada da üç puanlık üstünlük hedefine ulaşamadı. |
+| [TEST009 REV2](deneyler/TEST009/REV2) | [Ara sonuç](deneyler/TEST009/REV2/SONUC.md) · [Colab doğrulaması](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST009/REV2/QHM_TEST009_REV2_CPU.ipynb) | Eski ortama dönüşte KAPI, sürekli öğrenmeye göre 7,13 ve 6,65 yüzde puan önde. Her grupta dokuz ölçütten sekizi geçti. |
 
 Her deneyin klasöründe kaynak kodu, çıktı hücreleri temiz Colab defteri, testler, deney planı ve açık sonuçlar bulunur. Yüzdeler farklı görev ve kontrol koşullarına aittir.
 
 ### Tekrarlanabilirlik ve gizlilik
 
-TEST001 ve TEST002 için bağımsız çalışma yolları vardır. TEST003–008’in birim testleri yapay verilerle çalışır. Bu deneylerin özgün koşuları doğrulanmış önceki arşivleri gerektirir. Özel Drive bağlantıları, öğrenci ağırlıkları, ham deneyim bankaları ve oturum kayıtları yayımlanmaz.
+TEST001 ve TEST002 için bağımsız çalışma yolları vardır. TEST003–009’un birim testleri yapay verilerle çalışır. Bu deneylerin özgün koşuları doğrulanmış önceki arşivleri gerektirir. TEST009 REV2 açık defteri arşivsiz olarak yayımlanan sayıları denetler. Özel Drive bağlantıları, öğrenci ağırlıkları, ham deneyim bankaları ve oturum kayıtları yayımlanmaz.
 
 <!-- QHM:TEST001:BASLA -->
 ## TEST001
