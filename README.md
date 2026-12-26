@@ -12,7 +12,7 @@ Tekrar için T4 seçin. Drive ve GitHub sorularına H yanıtını vererek kişis
 
 ## Deney günlüğü
 
-**TEST009 REV2** ile 42 aşamalık planın ilk 12 doğrulamasını tamamladık. Eski ortama dönüşte KAPI iki grupta da yeni beceriyi daha iyi korudu. D1’de unutmayı azaltma, D2’de ilk öğrenme hedefi karşılanmadı. Son tam deney TEST008 REV1.
+**TEST009 REV2** ile 42 aşamalık planın ilk 12 doğrulamasını tamamladık. Eski ortama dönüşte KAPI iki grupta da yeni beceriyi daha iyi korudu. D1’de unutmayı azaltma, D2’de ilk öğrenme hedefi karşılanmadı. TEST010’da geçici iz erken öğrenmeyi hızlandırdı. Dört mekanizma birlikte geriledi.
 
 | Deney | Belgeler | Temel bulgu |
 |---|---|---|
@@ -25,12 +25,13 @@ Tekrar için T4 seçin. Drive ve GitHub sorularına H yanıtını vererek kişis
 | [TEST007](deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed) | [Sonuç](deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST007/f7ba2596fc417f30/K0001-4e4e4bed/QHM_TEST007_CPU.ipynb) | Eski beceri korundu. Eski ortama dönünce yeni beceride 8,9–9,1 puan kayıp görüldü. |
 | [TEST008](deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c) | [Sonuç](deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c/QHM_TEST008_CPU.ipynb) | Eski ortama dönüşte en büyük değişim GRU çekirdeğinde görüldü. Yeni yöntem iki doğrulamada da üç puanlık üstünlük hedefine ulaşamadı. |
 | [TEST009 REV2](deneyler/TEST009/REV2) | [Ara sonuç](deneyler/TEST009/REV2/SONUC.md) · [Colab doğrulaması](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST009/REV2/QHM_TEST009_REV2_CPU.ipynb) | Eski ortama dönüşte KAPI, sürekli öğrenmeye göre 7,13 ve 6,65 yüzde puan önde. Her grupta dokuz ölçütten sekizi geçti. |
+| [TEST010 REV1](deneyler/TEST010/REV1) | [Sonuç](deneyler/TEST010/REV1/SONUC.md) · [Açık defter](deneyler/TEST010/REV1/QHM_TEST010_CPU.ipynb) | 18/18 birim. Geçici iz erken doğrulukta +1,35 ve +2,02 puan sağladı. |
 
 Her deneyin klasöründe kaynak kodu, çıktı hücreleri temiz Colab defteri, testler, deney planı ve açık sonuçlar bulunur. Yüzdeler farklı görev ve kontrol koşullarına aittir.
 
 ### Tekrarlanabilirlik ve gizlilik
 
-TEST001 ve TEST002 için bağımsız çalışma yolları vardır. TEST003–009’un birim testleri yapay verilerle çalışır. Bu deneylerin özgün koşuları doğrulanmış önceki arşivleri gerektirir. TEST009 REV2 açık defteri arşivsiz olarak yayımlanan sayıları denetler. Özel Drive bağlantıları, öğrenci ağırlıkları, ham deneyim bankaları ve oturum kayıtları yayımlanmaz.
+TEST001 ve TEST002 için bağımsız çalışma yolları vardır. TEST003–010’un birim testleri yapay verilerle çalışır. Bu deneylerin özgün koşuları doğrulanmış önceki arşivleri gerektirir. TEST009 REV2 ve TEST010 açık defterleri arşivsiz olarak yayımlanan sayıları denetler. Özel Drive bağlantıları, öğrenci ağırlıkları, ham deneyim bankaları ve oturum kayıtları yayımlanmaz.
 
 <!-- QHM:TEST001:BASLA -->
 ## TEST001
