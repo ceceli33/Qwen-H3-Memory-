@@ -1,0 +1,361 @@
+{
+  "deney": "TEST011 REV1",
+  "asamalar": {
+    "denetim": 1,
+    "tekrar": 2,
+    "mekanizmalar": 72
+  },
+  "hukumler": {
+    "M1": "olumsuz",
+    "M2": "belirsiz",
+    "M3": "olumsuz",
+    "M4": "desteklendi"
+  },
+  "kokenler": [
+    {
+      "M1": {
+        "duz": {
+          "ONERI": 73.3371310764,
+          "DOGRUDAN": 76.3102213542,
+          "SECIMSIZ": 76.2858072917,
+          "iz_acik": 75.5099826389,
+          "iz_sifir": 73.3371310764,
+          "aktarim_geri": 51.2749565972,
+          "temiz_surec": 73.3371310764
+        },
+        "bozulma": {
+          "ONERI": 71.9129774306,
+          "DOGRUDAN": 71.1371527778,
+          "SECIMSIZ": 71.2131076389,
+          "iz_acik": 70.1795789931,
+          "iz_sifir": 71.9129774306,
+          "aktarim_geri": 51.2749565972,
+          "temiz_surec": 71.9129774306
+        },
+        "ozdeslik_maks": 2.22044604925e-16,
+        "butce_sapma_maks": 3.65263375102e-14,
+        "esit_okuma": 12,
+        "koruma_farklari": {
+          "eski": -1.00640190972,
+          "ilk": -0.233289930556,
+          "olum": 0.416666666667,
+          "odul": -0.00100966514078
+        }
+      },
+      "M2": {
+        "YON48": {
+          "acik_yuzde": 0.0,
+          "yakalama": 6,
+          "gecikme_tur": 149.333333333,
+          "gurultulu_yakalama": 0
+        },
+        "SABIT48": {
+          "acik_yuzde": 10.0,
+          "yakalama": 3,
+          "gecikme_tur": 116,
+          "gurultulu_yakalama": 4
+        },
+        "HATA48": {
+          "acik_yuzde": 17.9166666667,
+          "yakalama": 3,
+          "gecikme_tur": 88,
+          "gurultulu_yakalama": 4
+        },
+        "koruma_farklari": {
+          "eski": 0.587293836806,
+          "ilk": 0.0,
+          "olum": -0.0833333333333,
+          "odul": 0.003515625
+        }
+      },
+      "M3": {
+        "ILK": {
+          "ONAY": 78.5291883681,
+          "RAST": 77.0236545139,
+          "SABIT": 77.5607638889,
+          "HEMEN": 81.0736762153,
+          "BUYUMEZ": 77.3084852431
+        },
+        "UYUM": {
+          "ONAY": 81.5131293403,
+          "RAST": 78.5725911458,
+          "SABIT": 78.8411458333,
+          "HEMEN": 82.1994357639,
+          "BUYUMEZ": 75.6863064236
+        },
+        "ayirt_edici": 5,
+        "gurultude_kabul": {
+          "ONAY": 0,
+          "BUYU10": 59
+        },
+        "koruma_farklari": {
+          "eski": -0.0452112268519,
+          "ilk": 0.00678168402778,
+          "olum": -0.388888888889,
+          "odul": 0.00712310787029
+        }
+      },
+      "M4": {
+        "ONERI": {
+          "etkin_oran": 0.759144750024,
+          "golge_dahil_oran": 1.37252540684,
+          "nadir": 79.4162326389,
+          "donus_16": 79.4108072917,
+          "donus_256": 82.2157118056
+        },
+        "KUCUK": {
+          "etkin_oran": 0.759144750024,
+          "golge_dahil_oran": 0.759144750024,
+          "nadir": 79.5654296875,
+          "donus_16": 79.5925564236,
+          "donus_256": 82.4544270833
+        },
+        "YOK": {
+          "etkin_oran": 1.0,
+          "golge_dahil_oran": 1.0,
+          "nadir": 80.0021701389,
+          "donus_16": 79.9858940972,
+          "donus_256": 82.5249565972
+        },
+        "geri_fark_maks": 3.33066907388e-16,
+        "geri_esit": 12,
+        "koruma_farklari": {
+          "eski": -1.20442708333,
+          "ilk": 0.00542534722223,
+          "olum": 0,
+          "odul": -0.00741025477997
+        }
+      }
+    },
+    {
+      "M1": {
+        "duz": {
+          "ONERI": 81.0465494792,
+          "DOGRUDAN": 81.1387803819,
+          "SECIMSIZ": 81.1767578125,
+          "iz_acik": 81.1279296875,
+          "iz_sifir": 81.0465494792,
+          "aktarim_geri": 59.8741319444,
+          "temiz_surec": 81.0465494792
+        },
+        "bozulma": {
+          "ONERI": 80.5311414931,
+          "DOGRUDAN": 79.1314019097,
+          "SECIMSIZ": 79.0554470486,
+          "iz_acik": 78.6593967014,
+          "iz_sifir": 80.5311414931,
+          "aktarim_geri": 59.8741319444,
+          "temiz_surec": 80.5311414931
+        },
+        "ozdeslik_maks": 2.22044604925e-16,
+        "butce_sapma_maks": 2.10942374679e-14,
+        "esit_okuma": 12,
+        "koruma_farklari": {
+          "eski": -1.06065538194,
+          "ilk": -0.0101725260417,
+          "olum": -0.166666666667,
+          "odul": -0.00144889937765
+        }
+      },
+      "M2": {
+        "YON48": {
+          "acik_yuzde": 0.0,
+          "yakalama": 6,
+          "gecikme_tur": 184.0,
+          "gurultulu_yakalama": 1
+        },
+        "SABIT48": {
+          "acik_yuzde": 46.25,
+          "yakalama": 4,
+          "gecikme_tur": 128,
+          "gurultulu_yakalama": 4
+        },
+        "HATA48": {
+          "acik_yuzde": 19.5833333333,
+          "yakalama": 4,
+          "gecikme_tur": 84,
+          "gurultulu_yakalama": 4
+        },
+        "koruma_farklari": {
+          "eski": -0.157335069444,
+          "ilk": 0.0,
+          "olum": -0.0416666666667,
+          "odul": -0.00299479166667
+        }
+      },
+      "M3": {
+        "ILK": {
+          "ONAY": 79.7037760417,
+          "RAST": 80.4389105903,
+          "SABIT": 80.2924262153,
+          "HEMEN": 84.1796875,
+          "BUYUMEZ": 80.5257161458
+        },
+        "UYUM": {
+          "ONAY": 77.8238932292,
+          "RAST": 77.2298177083,
+          "SABIT": 76.6981336806,
+          "HEMEN": 80.2490234375,
+          "BUYUMEZ": 75.7948133681
+        },
+        "ayirt_edici": 5,
+        "gurultude_kabul": {
+          "ONAY": 0,
+          "BUYU10": 65
+        },
+        "koruma_farklari": {
+          "eski": 0.560619212963,
+          "ilk": 0.16931604456,
+          "olum": 0.0555555555556,
+          "odul": 0.0130860409887
+        }
+      },
+      "M4": {
+        "ONERI": {
+          "etkin_oran": 0.764630281876,
+          "golge_dahil_oran": 1.38433094043,
+          "nadir": 82.8233506944,
+          "donus_16": 83.0403645833,
+          "donus_256": 85.0314670139
+        },
+        "KUCUK": {
+          "etkin_oran": 0.764630281876,
+          "golge_dahil_oran": 0.764630281876,
+          "nadir": 82.5113932292,
+          "donus_16": 82.7663845486,
+          "donus_256": 84.3532986111
+        },
+        "YOK": {
+          "etkin_oran": 1.0,
+          "golge_dahil_oran": 1.0,
+          "nadir": 82.7609592014,
+          "donus_16": 83.1624348958,
+          "donus_256": 85.4817708333
+        },
+        "geri_fark_maks": 2.22044604925e-16,
+        "geri_esit": 12,
+        "koruma_farklari": {
+          "eski": -0.0705295138889,
+          "ilk": 0.0108506944444,
+          "olum": 0,
+          "odul": -0.00602639294672
+        }
+      }
+    },
+    {
+      "M1": {
+        "duz": {
+          "ONERI": 72.021484375,
+          "DOGRUDAN": 72.4934895833,
+          "SECIMSIZ": 72.2222222222,
+          "iz_acik": 72.4799262153,
+          "iz_sifir": 72.021484375,
+          "aktarim_geri": 51.5625,
+          "temiz_surec": 72.021484375
+        },
+        "bozulma": {
+          "ONERI": 70.947265625,
+          "DOGRUDAN": 69.6072048611,
+          "SECIMSIZ": 69.2735460069,
+          "iz_acik": 69.4091796875,
+          "iz_sifir": 70.947265625,
+          "aktarim_geri": 51.5625,
+          "temiz_surec": 70.947265625
+        },
+        "ozdeslik_maks": 2.22044604925e-16,
+        "butce_sapma_maks": 2.04281036531e-14,
+        "esit_okuma": 12,
+        "koruma_farklari": {
+          "eski": -0.501844618056,
+          "ilk": 0.00203450520833,
+          "olum": 0,
+          "odul": -0.000146713615023
+        }
+      },
+      "M2": {
+        "YON48": {
+          "acik_yuzde": 0.416666666667,
+          "yakalama": 5,
+          "gecikme_tur": 156,
+          "gurultulu_yakalama": 1
+        },
+        "SABIT48": {
+          "acik_yuzde": 33.75,
+          "yakalama": 4,
+          "gecikme_tur": 88,
+          "gurultulu_yakalama": 5
+        },
+        "HATA48": {
+          "acik_yuzde": 12.9166666667,
+          "yakalama": 3,
+          "gecikme_tur": 101.333333333,
+          "gurultulu_yakalama": 2
+        },
+        "koruma_farklari": {
+          "eski": -0.0230577256944,
+          "ilk": 0.0,
+          "olum": 0.0,
+          "odul": -0.00963541666667
+        }
+      },
+      "M3": {
+        "ILK": {
+          "ONAY": 74.3787977431,
+          "RAST": 74.0152994792,
+          "SABIT": 74.2757161458,
+          "HEMEN": 76.6086154514,
+          "BUYUMEZ": 72.2846137153
+        },
+        "UYUM": {
+          "ONAY": 84.9880642361,
+          "RAST": 83.5096571181,
+          "SABIT": 83.7375217014,
+          "HEMEN": 89.9766710069,
+          "BUYUMEZ": 82.7826605903
+        },
+        "ayirt_edici": 4,
+        "gurultude_kabul": {
+          "ONAY": 0,
+          "BUYU10": 62
+        },
+        "koruma_farklari": {
+          "eski": -0.647424768519,
+          "ilk": -0.298394097222,
+          "olum": 0.0555555555556,
+          "odul": 0.00197030642484
+        }
+      },
+      "M4": {
+        "ONERI": {
+          "etkin_oran": 0.721530333548,
+          "golge_dahil_oran": 1.2946779349,
+          "nadir": 76.2966579861,
+          "donus_16": 76.3509114583,
+          "donus_256": 77.9649522569
+        },
+        "KUCUK": {
+          "etkin_oran": 0.721530333548,
+          "golge_dahil_oran": 0.721530333548,
+          "nadir": 76.4485677083,
+          "donus_16": 76.4919704861,
+          "donus_256": 77.8889973958
+        },
+        "YOK": {
+          "etkin_oran": 1.0,
+          "golge_dahil_oran": 1.0,
+          "nadir": 76.6682942708,
+          "donus_16": 76.6954210069,
+          "donus_256": 77.7696397569
+        },
+        "geri_fark_maks": 3.33066907388e-16,
+        "geri_esit": 12,
+        "koruma_farklari": {
+          "eski": -0.607638888889,
+          "ilk": -0.0732421875,
+          "olum": 0,
+          "odul": 0.00316778812653
+        }
+      }
+    }
+  ]
+}

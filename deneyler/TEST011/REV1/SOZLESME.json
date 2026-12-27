@@ -1,0 +1,258 @@
+{
+ "surum": "TEST011 REV1",
+ "amac": "keşif taraması; üç köken bağımsız birimdir, A/B dünyaları ve üç takvim aynı kökenin tekrarlarıdır",
+ "tohumlar": {
+  "son_sinama": 111971,
+  "gelistirme": [
+   220000,
+   499999
+  ],
+  "test010": 110971,
+  "olcekleme": 7018
+ },
+ "toplama": "eşli fark > takvim ortalaması > A/B ortalaması (köken) > üç köken ortalaması; ayrıca en kötü köken ve her köken çıkarıldığında ortalama",
+ "ortak_sinir": {
+  "eski_gorev": -2.0,
+  "ilk_ogrenme": -2.0,
+  "olum_artisi": 0.5,
+  "odul": -0.02,
+  "olumlu_koken": 2
+ },
+ "M1": {
+  "birincil": "izsiz O2 sonunda N doğruluğu; DUZ ve BOZ akışlarının ortalaması",
+  "aday": "ONERI",
+  "guclu_kontroller": [
+   "SECIMSIZ",
+   "DOGRUDAN"
+  ],
+  "en_az_fark": 2.0
+ },
+ "M2": {
+  "birincil": "sabit kural + gürültü dünyasında açık kalma",
+  "aday": "YON48",
+  "kontrol": "SABIT48",
+  "basit": "HATA48",
+  "acik_azalma": 15.0,
+  "yakalama_kaybi": 5.0,
+  "gecikme_artisi": 32.0,
+  "basit_yakalama_ustu": 10.0,
+  "basit_acik_fazla": 5.0
+ },
+ "M3": {
+  "birincil": "O2 sonunda yeni görev doğruluğu; ILK ve UYUM ortalaması",
+  "aday": "ONAY",
+  "kontroller": [
+   "RAST",
+   "SABIT"
+  ],
+  "en_az_fark": 2.0,
+  "gurultu_bag_orani": 0.5,
+  "eski": "BUYU10"
+ },
+ "M4": {
+  "birincil": "bakım başladıktan sonra etkin bağ x tur; uzun O sonunda nadir N doğruluğu",
+  "aday": "ONERI",
+  "kontrol": "YOK",
+  "basit": "KUCUK",
+  "bag_tur_orani": 0.8,
+  "nadir_kayip": 2.0,
+  "anlik_fark": 1e-09
+ },
+ "hukum": {
+  "desteklendi": "bütün hedefler ve ortak sınırlar sağlandı, olumlu yön en az 2/3 köken",
+  "olumsuz": "birincil hedef tutmadı ve hiçbir köken çıkarıldığında da tutmuyor",
+  "belirsiz": "birincil hedef yalnız bazı köken alt kümelerinde tutuyor, başka bir hedef veya sınır tutmadı ya da payda sıfır",
+  "gecersiz": "bütünlük, eşlilik veya geri alma sınaması bozuk"
+ },
+ "ustunluk": "hedefler eş maliyetli veya daha ucuz basit kontrolde de sağlanıyorsa üstünlük iddiası yok; M2'de HATA48 hedefleri tutsa bile YON48 en az 10 puan fazla yakalar ve gürültüde en çok 5 puan fazla açık kalırsa üstünlük vardır",
+ "aktarim": "Hiçbir mekanizma ana öğrenciye otomatik aktarılmaz.",
+ "ayarlar": {
+  "ag": {
+   "genislik": 4.0,
+   "p_dogrusal": 0.5,
+   "p_hucre": 1.0,
+   "gurultu": 0.9,
+   "pay": 0.3,
+   "zarar_z": -1.0
+  },
+  "onay": {
+   "demet": 64,
+   "en_cok": 6,
+   "A": 2.5,
+   "geri": 3.0,
+   "ara": 2
+  },
+  "dedektor": {
+   "YON": {
+    "esik": 3.0,
+    "pay": 0.05
+   },
+   "HATA_esik": 0.2,
+   "genisleme": 0.25
+  },
+  "aktarim": {
+   "k": 1.0,
+   "esik": 3.0,
+   "ro": 0.9,
+   "geri": 0.5,
+   "lam": 0.05
+  },
+  "budama": {
+   "grup": 48,
+   "sinama_devresi": 5,
+   "en_az_hucre": {
+    "HEMEN": 64,
+    "ONAY": 16
+   },
+   "yoklama_araligi": 8,
+   "baslangic_devresi": 40
+  }
+ },
+ "takvimler": {
+  "M1": [
+   [
+    96,
+    528,
+    512
+   ],
+   [
+    144,
+    640,
+    576
+   ],
+   [
+    192,
+    752,
+    640
+   ]
+  ],
+  "M2": [
+   [
+    96,
+    576
+   ],
+   [
+    144,
+    640
+   ],
+   [
+    192,
+    704
+   ]
+  ],
+  "M3": [
+   [
+    96,
+    528,
+    352
+   ],
+   [
+    144,
+    640,
+    384
+   ],
+   [
+    192,
+    752,
+    416
+   ]
+  ],
+  "M4": [
+   [
+    96,
+    512,
+    768,
+    256
+   ],
+   [
+    144,
+    576,
+    768,
+    256
+   ],
+   [
+    192,
+    640,
+    768,
+    256
+   ]
+  ]
+ },
+ "asamalar": [
+  "D0_sayilar",
+  "D1_431_A_ILK",
+  "D1_431_A_UYUM",
+  "M3_431_A_0",
+  "M3_431_B_0",
+  "M3_719_A_0",
+  "M3_719_B_0",
+  "M3_1013_A_0",
+  "M3_1013_B_0",
+  "M4_431_A_0",
+  "M4_431_B_0",
+  "M4_719_A_0",
+  "M4_719_B_0",
+  "M4_1013_A_0",
+  "M4_1013_B_0",
+  "M2_431_A_0",
+  "M2_431_B_0",
+  "M2_719_A_0",
+  "M2_719_B_0",
+  "M2_1013_A_0",
+  "M2_1013_B_0",
+  "M1_431_A_0",
+  "M1_431_B_0",
+  "M1_719_A_0",
+  "M1_719_B_0",
+  "M1_1013_A_0",
+  "M1_1013_B_0",
+  "M3_431_A_1",
+  "M3_431_B_1",
+  "M3_719_A_1",
+  "M3_719_B_1",
+  "M3_1013_A_1",
+  "M3_1013_B_1",
+  "M4_431_A_1",
+  "M4_431_B_1",
+  "M4_719_A_1",
+  "M4_719_B_1",
+  "M4_1013_A_1",
+  "M4_1013_B_1",
+  "M2_431_A_1",
+  "M2_431_B_1",
+  "M2_719_A_1",
+  "M2_719_B_1",
+  "M2_1013_A_1",
+  "M2_1013_B_1",
+  "M1_431_A_1",
+  "M1_431_B_1",
+  "M1_719_A_1",
+  "M1_719_B_1",
+  "M1_1013_A_1",
+  "M1_1013_B_1",
+  "M3_431_A_2",
+  "M3_431_B_2",
+  "M3_719_A_2",
+  "M3_719_B_2",
+  "M3_1013_A_2",
+  "M3_1013_B_2",
+  "M4_431_A_2",
+  "M4_431_B_2",
+  "M4_719_A_2",
+  "M4_719_B_2",
+  "M4_1013_A_2",
+  "M4_1013_B_2",
+  "M2_431_A_2",
+  "M2_431_B_2",
+  "M2_719_A_2",
+  "M2_719_B_2",
+  "M2_1013_A_2",
+  "M2_1013_B_2",
+  "M1_431_A_2",
+  "M1_431_B_2",
+  "M1_719_A_2",
+  "M1_719_B_2",
+  "M1_1013_A_2",
+  "M1_1013_B_2"
+ ]
+}

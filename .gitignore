@@ -1,0 +1,24 @@
+# Yerel koşular ve devam kayıtları
+gercek/
+ozel/
+birimler/
+*.npz
+*.npy
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.zip
+TAMAM.json
+kimlik.json
+devam_denetimi.json
+TEST0??_BASLANGIC.json
+QHM_ARSIV.json
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
+# Arşivli çalıştırmanın ürettiği ham ölçümler
+TEST0??.json
+olcumler.csv
+karsilastirma.csv
