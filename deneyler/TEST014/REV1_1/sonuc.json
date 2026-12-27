@@ -1,0 +1,121 @@
+{
+  "deney": "TEST014 REV1.1",
+  "bagimsiz_koken": 3,
+  "dunya_sayisi": 2,
+  "zamanlama_sayisi": 2,
+  "asama": 62,
+  "olcum_satiri": 54245,
+  "cift_olcum": 2916,
+  "kararlar": {
+    "A1": "desteklendi",
+    "A1_YENI": "olumsuz",
+    "A2": "belirsiz",
+    "A2_YENI": "belirsiz",
+    "B": "belirsiz",
+    "C1": "desteklendi",
+    "C2": "olumsuz",
+    "D1": "desteklendi",
+    "D2": "olumsuz",
+    "DEVAM": "desteklendi",
+    "Y": "desteklendi"
+  },
+  "sutunlar": ["ölçüm", "aday", "karşılaştırma", "fark", "alt sınır", "birincil (1/0)", "olumlu köken sayısı", "en yüksek iki köken ortalama farkı"],
+  "karsilastirmalar": {
+    "A1": [
+      ["J farkı, TEST013 devamı", 52.15929, 0.0, 52.15929, 5.0, 1, 3, 70.47119],
+      ["ortak cevaplı kısım, TEST013 devamı", 87.55425, 86.84082, 0.71343, -2.0, 0, 2, 1.10677],
+      ["N doğruluğu, TEST013 devamı", 84.70595, 69.41054, 15.29541, -2.0, 0, 3, 22.30225],
+      ["U doğruluğu, TEST013 devamı", 80.99772, 67.43028, 13.56744, -2.0, 0, 3, 16.33911],
+      ["J farkı, tek büyük ağ", 52.15929, 14.17372, 37.98557, 5.0, 1, 2, 59.00472],
+      ["ortak cevaplı kısım, tek büyük ağ", 87.55425, 80.04015, 7.51411, -2.0, 0, 3, 8.80127],
+      ["N doğruluğu, tek büyük ağ", 84.70595, 62.43218, 22.27376, -2.0, 0, 2, 33.6792],
+      ["U doğruluğu, tek büyük ağ", 80.99772, 76.39431, 4.60341, -2.0, 0, 3, 5.40771]
+    ],
+    "A1_YENI": [
+      ["J farkı, TEST013 devamı", 4.21007, 0.0, 4.21007, 5.0, 1, 3, 5.69661],
+      ["ortak cevaplı kısım, TEST013 devamı", 68.74457, 74.65278, -5.9082, -2.0, 0, 1, -3.22266],
+      ["G doğruluğu, TEST013 devamı", 65.42426, 68.71202, -3.28776, -2.0, 0, 1, -0.78532],
+      ["H doğruluğu, TEST013 devamı", 57.24284, 55.94076, 1.30208, -2.0, 0, 2, 3.59294],
+      ["J farkı, tek büyük ağ", 4.21007, 16.12956, -11.91949, 5.0, 1, 0, -11.53158],
+      ["ortak cevaplı kısım, tek büyük ağ", 68.74457, 63.37891, 5.36567, -2.0, 0, 2, 14.19271],
+      ["G doğruluğu, tek büyük ağ", 65.42426, 58.88943, 6.53483, -2.0, 0, 2, 15.75114],
+      ["H doğruluğu, tek büyük ağ", 57.24284, 67.39366, -10.15082, -2.0, 0, 0, -8.3903]
+    ],
+    "A2": [
+      ["J farkı, TEST013 devamı", 56.80881, 2.49837, 54.31044, 5.0, 1, 3, 72.4528],
+      ["ortak cevaplı kısım, TEST013 devamı", 84.59473, 86.84082, -2.24609, -2.0, 0, 1, 0.28076],
+      ["N doğruluğu, TEST013 devamı", 84.84836, 71.40435, 13.44401, -2.0, 0, 3, 19.35018],
+      ["U doğruluğu, TEST013 devamı", 81.57959, 66.63276, 14.94683, -2.0, 0, 3, 18.30241],
+      ["J farkı, iki sabit seçenek", 56.80881, 49.06413, 7.74468, 5.0, 1, 3, 11.01074],
+      ["ortak cevaplı kısım, iki sabit seçenek", 84.59473, 85.3163, -0.72157, -2.0, 0, 1, 1.35905],
+      ["N doğruluğu, iki sabit seçenek", 84.84836, 84.81852, 0.02984, -2.0, 0, 1, 0.118],
+      ["U doğruluğu, iki sabit seçenek", 81.57959, 78.23622, 3.34337, -2.0, 0, 3, 3.67839]
+    ],
+    "A2_YENI": [
+      ["J farkı, TEST013 devamı", 25.43945, 2.00195, 23.4375, 5.0, 1, 3, 28.11686],
+      ["ortak cevaplı kısım, TEST013 devamı", 57.70942, 73.16623, -15.45681, -2.0, 0, 0, -12.41862],
+      ["G doğruluğu, TEST013 devamı", 70.22298, 68.28885, 1.93414, -2.0, 0, 3, 2.57161],
+      ["H doğruluğu, TEST013 devamı", 60.2322, 57.40017, 2.83203, -2.0, 0, 2, 5.20833],
+      ["J farkı, iki sabit seçenek", 25.43945, 10.8724, 14.56706, 5.0, 1, 3, 18.1071],
+      ["ortak cevaplı kısım, iki sabit seçenek", 57.70942, 62.93403, -5.22461, -2.0, 0, 1, -1.95312],
+      ["G doğruluğu, iki sabit seçenek", 70.22298, 60.81814, 9.40484, -2.0, 0, 2, 15.02686],
+      ["H doğruluğu, iki sabit seçenek", 60.2322, 60.94021, -0.70801, -2.0, 0, 2, 1.95719]
+    ],
+    "B": [
+      ["kapısız okuma, TEST013 yolunun kapısız okumasına göre", 76.10948, 15.09332, 61.01617, 5.0, 1, 3, 84.94466],
+      ["kapısız okuma, adayın kapılı kalıcı okumasına göre", 76.10948, 83.58832, -7.47884, -2.0, 1, 2, 2.80762],
+      ["kapısız okuma, özgün kapılı GERİYE'ye göre", 76.10948, 58.9898, 17.11968, -2.0, 1, 2, 35.94564]
+    ],
+    "C1": [
+      ["doğruluk farkı, TEST013 yolu", 75.32281, 58.33876, 16.98405, 2.0, 1, 3, 22.46501],
+      ["doğruluk farkı, ödül alarmı", 75.32281, 51.42958, 23.89323, 2.0, 1, 3, 32.20622]
+    ],
+    "C2": [
+      ["doğruluk farkı, TEST013 yolu", 86.3227, 72.27376, 14.04894, 2.0, 1, 3, 20.85775],
+      ["doğruluk farkı, iki sabit seçenek", 86.3227, 87.70345, -1.38075, 2.0, 1, 2, 0.5778]
+    ],
+    "Y": [
+      ["nadir dönüş 16 tur, TEST013 devamı", 77.79134, 63.20258, 14.58876, 2.0, 1, 3, 21.70003],
+      ["O, TEST013 devamı", 93.08811, 93.31055, -0.22244, -2.0, 0, 1, -0.07324],
+      ["ödül, TEST013 devamı", 0.47384, 0.42304, 0.05079, -0.02, 0, 2, 0.07622],
+      ["ölümün negatifi, TEST013 devamı", -0.16667, -0.25, 0.08333, -0.5, 0, 1, 0.25],
+      ["nadir dönüş 16 tur, iki sabit seçenek", 77.79134, 72.63726, 5.15408, 2.0, 1, 2, 7.81657],
+      ["O, iki sabit seçenek", 93.08811, 92.64865, 0.43945, -2.0, 0, 3, 0.55339],
+      ["ödül, iki sabit seçenek", 0.47384, 0.46121, 0.01262, -0.02, 0, 3, 0.0189],
+      ["ölümün negatifi, iki sabit seçenek", -0.16667, -0.16667, 0.0, -0.5, 0, 0, 0.0]
+    ],
+    "D1": [
+      ["nadir dönüş 16 tur", 77.79134, 78.18197, -0.39062, -1.0, 1, 1, 0.25228],
+      ["yaşam sonunda geçerli kural", 81.52127, 81.74371, -0.22244, -1.0, 1, 1, 1.05387],
+      ["J, bağlamlı ilk karar", 51.98568, 52.40343, -0.41775, -1.0, 1, 1, 2.62044],
+      ["J, gizli dönüş 64 tur", 56.10894, 51.89887, 4.21007, -1.0, 1, 1, 8.40658]
+    ]
+  },
+  "cpu": {
+    "D1": {"oran": 0.25202, "en_kucuk_tekrar_orani": 0.23843, "en_buyuk_tekrar_orani": 0.28078},
+    "D2": {"oran": 6.26013, "en_kucuk_tekrar_orani": 5.40708, "en_buyuk_tekrar_orani": 7.4851}
+  },
+  "devam": {
+    "esit": 30,
+    "kesme": 30,
+    "son_esit": 6,
+    "son_kayit": 6,
+    "surekli_fark": 0.0,
+    "en_az_tur": 256
+  },
+  "resmi_ek_olcumler": {
+    "tanidik_gizli_J_0_16_64": [0.0, 40.86372, 56.80881],
+    "yeni_gizli_J_64_ilk_kurali_gormeden": 25.3852,
+    "kapisiz_aktarim_kapali": 14.85731,
+    "kapisiz_basit_tekrar": 16.82943,
+    "sabit_gurultu_aday_iki_secenek": [79.78787, 83.74023],
+    "nadir_donus_64_aday_iki_secenek": [80.37923, 80.58811],
+    "aktarim_kalici_kabul_girisim": [9, 12],
+    "aktarim_yasam_kabul_girisim": [3, 25]
+  },
+  "sonradan_tani": {
+    "nadir_donus_16_donuk_secim_tam": [59.38314, 76.63032, 77.79134],
+    "yeni_alarm_320_degisim_sabit_toplam": [12, 11, 12],
+    "tanidik_J_ortak_gruplar_haric": 52.22876
+  }
+}
