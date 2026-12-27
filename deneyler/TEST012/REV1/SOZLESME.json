@@ -1,0 +1,93 @@
+{
+ "surum": "TEST012 REV1",
+ "amac": "keşif taraması; üç köken bağımsız birimdir, A/B dünyaları ve üç takvim aynı kökenin tekrarlarıdır; evrensel sonuç çıkarılmaz",
+ "tohumlar": {
+  "son_sinama": 821971,
+  "gelistirme": [
+   600000,
+   799999
+  ],
+  "prova": 910000,
+  "test011": 111971,
+  "olcekleme": 7018
+ },
+ "toplama": "eşli fark > takvim ortalaması > A/B ortalaması (köken) > üç köken ortalaması; ayrıca en kötü köken ve her köken çıkarıldığında ortalama",
+ "ortak_sinir": {
+  "eski_gorev": -2.0,
+  "ilk_ogrenme": -2.0,
+  "olum_artisi": 0.5,
+  "odul": -0.02,
+  "olumlu_koken": 2
+ },
+ "A": {
+  "soru": "dar bütçe: eş etkin hücre x turda daha iyi mi",
+  "birincil": "izsiz O2 sonunda yeni görev; ILK ve UYUM ortalaması",
+  "aday": "KULLANIM",
+  "kontroller": [
+   "HEMEN_DAR",
+   "RAST_ESIT"
+  ],
+  "en_az_fark": 2.0,
+  "gurultude_eski": -2.0,
+  "not": "İki kontrol de geçilmelidir. HEMEN_DAR hücre x turda eştir; RAST_ESIT aynı sayıda hücreyi aynı anlarda rastgele merkezlerle doğurur. SABIT aynı son boydadır ama daha çok hücre x tur harcar, ek tabloda verilir. HEMEN_DAR CPU'da eş değildir; CPU'da en yakın basit kontrol sınırsız HEMEN'dir ve ayrıca verilir. Hücre bütçesindeki kazanç CPU bütçesinde üstünlük diye sunulmaz."
+ },
+ "A_verim": {
+  "soru": "HEMEN'e yakın kalıp hesaptan tasarruf",
+  "aday": "KULLANIM",
+  "kontrol": "HEMEN",
+  "en_cok_kayip": 1.0,
+  "cpu_orani": 0.75,
+  "basit": "HEMEN_256"
+ },
+ "B": {
+  "soru": "eş etkin kapasitede kanıtla seçim",
+  "birincil": "nadir N dönüşünün ilk 16 turundan sonra doğruluk; 32 hücre",
+  "aday": "KANIT",
+  "kontrol": "KUCUK",
+  "en_az_fark": 2.0
+ },
+ "C": {
+  "soru": "gürültü içinde değişim",
+  "aday": "GUVEN",
+  "kontrol": "SABIT48",
+  "basit": "ODUL",
+  "gurultulu_yakalama": 70.0,
+  "gurultude_acik": 15.0,
+  "temiz_yakalama": 85.0,
+  "bekleme_farki": 0.0,
+  "zor_duzey": "0,55/0,45 hükme girmez, ayrıca gösterilir",
+  "ustunluk": "basit kural hedefleri tutmuyorsa veya GUVEN beklemesi ondan en az 32 tur kısaysa ve gürültüde en çok 5 puan fazla açıksa"
+ },
+ "D": {
+  "soru": "uykuda hangi deneyim kalıcı olmalı",
+  "birincil": "geçici bozulma akışında izsiz uzun O2 sonunda N",
+  "aday": "SECILMIS",
+  "guclu_kontroller": [
+   "RASTGELE",
+   "TEKRARSIZ"
+  ],
+  "en_az_fark": 2.0,
+  "diger_akis_kaybi": -1.0,
+  "basit": [
+   "ODUL",
+   "ODUL_ESIT"
+  ],
+  "not": "Bozulma olmayan akışta seçimin kazancı beklenmez; orada ve kalıcı kural değişiminde yalnız zarar sınırı aranır. ODUL veya onun eş sayıda devre yazan hali ODUL_ESIT aynı hedefleri tutturursa üstünlük iddiası yoktur."
+ },
+ "D_tasarruf": {
+  "soru": "kısa bakımla budama gerçek CPU süresi kazandırıyor mu",
+  "aday": "KANIT",
+  "kontrol": "YOK",
+  "basit": "KUCUK",
+  "cpu_orani": 0.85,
+  "nadir_kayip": -2.0,
+  "olcum": "tek ağ, aynı donanım, üç tekrar, en küçük süre; bakım, arşiv ve gölge dahil"
+ },
+ "hukum": {
+  "desteklendi": "bütün hedefler ve sınırlar tuttu, olumlu yön en az 2/3 köken",
+  "olumsuz": "birincil hedef tutmadı ve hiçbir köken çıkarıldığında da tutmuyor",
+  "belirsiz": "birincil hedef yalnız bazı köken alt kümelerinde tutuyor, başka bir hedef veya sınır tutmadı, hiç aday doğmadı ya da ölçü tanımsız",
+  "gecersiz": "sızıntı, kaynak, eşlilik, bütçe veya geri yükleme sınaması bozuk"
+ },
+ "aktarim": "Hiçbir mekanizma ana öğrenciye aktarılmaz veya otomatik terfi ettirilmez."
+}
