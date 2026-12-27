@@ -1,0 +1,2065 @@
+{
+  "deney": "QHM TEST015 REV1",
+  "hesap": "CPU",
+  "asama": 85,
+  "koken": 3,
+  "eslesme": 12,
+  "ogrenci": 6,
+  "cift": 2880,
+  "kesinti": 24,
+  "devam_tur": 256,
+  "NU": {
+    "IKI": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 21.837022569,
+      "hidden64/J": 58.837890625,
+      "hidden64/ortak": 76.014539931,
+      "old": 84.385850694
+    },
+    "T14": {
+      "cue0/J": 39.046223958,
+      "reversed0/J": 3.656684028,
+      "hidden0/J": 0.0,
+      "hidden16/J": 37.836371528,
+      "hidden64/J": 55.192057292,
+      "hidden64/ortak": 75.119357639,
+      "old": 84.266493056
+    },
+    "TEK": {
+      "cue0/J": 14.398871528,
+      "reversed0/J": 7.541232639,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 83.865017361,
+      "old": 84.016927083
+    },
+    "YALIN": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 85.232204861,
+      "old": 84.375
+    },
+    "flat": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 7.291666667,
+      "hidden64/J": 15.104166667,
+      "hidden64/ortak": 44.270833333,
+      "old": 50.0
+    },
+    "fresh": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 91.493055556,
+      "old": 96.489800347
+    },
+    "full": {
+      "cue0/J": 85.698784722,
+      "reversed0/J": 2.886284722,
+      "hidden0/J": 0.0,
+      "hidden16/J": 79.036458333,
+      "hidden64/J": 87.027994792,
+      "hidden64/ortak": 89.219835069,
+      "old": 96.375868056
+    },
+    "linear": {
+      "cue0/J": 91.509331597,
+      "reversed0/J": 3.461371528,
+      "hidden0/J": 0.0,
+      "hidden16/J": 77.756076389,
+      "hidden64/J": 92.171223958,
+      "hidden64/ortak": 92.296006944,
+      "old": 96.549479167
+    },
+    "missing": {
+      "cue0/J": 46.082899306,
+      "reversed0/J": 1.453993056,
+      "hidden0/J": 0.0,
+      "hidden16/J": 49.951171875,
+      "hidden64/J": 72.688802083,
+      "hidden64/ortak": 89.263237847,
+      "old": 96.375868056
+    },
+    "nocue": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 77.126736111,
+      "hidden64/J": 82.584635417,
+      "hidden64/ortak": 90.576171875,
+      "old": 96.375868056
+    },
+    "nolegacy": {
+      "cue0/J": 93.722873264,
+      "reversed0/J": 3.130425347,
+      "hidden0/J": 0.0,
+      "hidden16/J": 86.659071181,
+      "hidden64/J": 93.722873264,
+      "hidden64/ortak": 87.858072917,
+      "old": 89.192708333
+    },
+    "nosave": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 49.31640625,
+      "hidden64/J": 50.672743056,
+      "hidden64/ortak": 88.953993056,
+      "old": 96.375868056
+    },
+    "plain": {
+      "cue0/J": 29.361979167,
+      "reversed0/J": 30.148654514,
+      "hidden0/J": 0.0,
+      "hidden16/J": 83.843315972,
+      "hidden64/J": 89.16015625,
+      "hidden64/ortak": 92.740885417,
+      "old": 96.375868056
+    },
+    "single": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 93.967013889,
+      "old": 96.489800347
+    },
+    "two": {
+      "cue0/J": 61.480034722,
+      "reversed0/J": 2.05078125,
+      "hidden0/J": 0.0,
+      "hidden16/J": 58.268229167,
+      "hidden64/J": 65.174696181,
+      "hidden64/ortak": 88.053385417,
+      "old": 96.375868056
+    },
+    "unchecked": {
+      "cue0/J": 85.188802083,
+      "reversed0/J": 2.886284722,
+      "hidden0/J": 0.0,
+      "hidden16/J": 76.296657986,
+      "hidden64/J": 85.861545139,
+      "hidden64/ortak": 89.219835069,
+      "old": 96.375868056
+    }
+  },
+  "GH": {
+    "IKI": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 3.824869792,
+      "hidden64/J": 10.942925347,
+      "hidden64/ortak": 63.829210069,
+      "old": 84.337022569
+    },
+    "T14": {
+      "cue0/J": 16.265190972,
+      "reversed0/J": 3.016493056,
+      "hidden0/J": 0.0,
+      "hidden16/J": 19.927300347,
+      "hidden64/J": 30.268012153,
+      "hidden64/ortak": 55.501302083,
+      "old": 84.988064236
+    },
+    "TEK": {
+      "cue0/J": 18.283420139,
+      "reversed0/J": 5.414496528,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 69.780815972,
+      "old": 84.038628472
+    },
+    "YALIN": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 65.028211806,
+      "old": 84.044053819
+    },
+    "flat": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 10.416666667,
+      "hidden64/J": 7.291666667,
+      "hidden64/ortak": 41.145833333,
+      "old": 50.0
+    },
+    "fresh": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 94.118923611,
+      "old": 96.489800347
+    },
+    "full": {
+      "cue0/J": 83.273654514,
+      "reversed0/J": 3.814019097,
+      "hidden0/J": 0.0,
+      "hidden16/J": 72.260199653,
+      "hidden64/J": 83.273654514,
+      "hidden64/ortak": 91.731770833,
+      "old": 96.375868056
+    },
+    "linear": {
+      "cue0/J": 82.541232639,
+      "reversed0/J": 3.461371528,
+      "hidden0/J": 0.0,
+      "hidden16/J": 79.106987847,
+      "hidden64/J": 83.582899306,
+      "hidden64/ortak": 92.241753472,
+      "old": 96.549479167
+    },
+    "missing": {
+      "cue0/J": 47.526041667,
+      "reversed0/J": 4.638671875,
+      "hidden0/J": 0.0,
+      "hidden16/J": 26.519097222,
+      "hidden64/J": 28.814019097,
+      "hidden64/ortak": 69.634331597,
+      "old": 96.375868056
+    },
+    "nocue": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 68.522135417,
+      "hidden64/J": 81.325954861,
+      "hidden64/ortak": 91.254340278,
+      "old": 96.375868056
+    },
+    "nolegacy": {
+      "cue0/J": 87.40234375,
+      "reversed0/J": 4.318576389,
+      "hidden0/J": 0.0,
+      "hidden16/J": 78.249782986,
+      "hidden64/J": 88.959418403,
+      "hidden64/ortak": 91.351996528,
+      "old": 89.192708333
+    },
+    "nosave": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 4.134114583,
+      "hidden64/J": 12.190755208,
+      "hidden64/ortak": 47.368706597,
+      "old": 96.375868056
+    },
+    "plain": {
+      "cue0/J": 16.069878472,
+      "reversed0/J": 15.700954861,
+      "hidden0/J": 0.0,
+      "hidden16/J": 66.303168403,
+      "hidden64/J": 69.146050347,
+      "hidden64/ortak": 90.700954861,
+      "old": 96.375868056
+    },
+    "single": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 95.231119792,
+      "old": 96.489800347
+    },
+    "two": {
+      "cue0/J": 83.794487847,
+      "reversed0/J": 3.814019097,
+      "hidden0/J": 0.0,
+      "hidden16/J": 71.348741319,
+      "hidden64/J": 83.794487847,
+      "hidden64/ortak": 91.270616319,
+      "old": 96.375868056
+    },
+    "unchecked": {
+      "cue0/J": 83.273654514,
+      "reversed0/J": 3.814019097,
+      "hidden0/J": 0.0,
+      "hidden16/J": 72.260199653,
+      "hidden64/J": 83.273654514,
+      "hidden64/ortak": 91.731770833,
+      "old": 96.375868056
+    }
+  },
+  "JK": {
+    "IKI": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 5.555555556,
+      "hidden64/J": 4.947916667,
+      "hidden64/ortak": 69.769965278,
+      "old": 84.299045139
+    },
+    "T14": {
+      "cue0/J": 13.894314236,
+      "reversed0/J": 6.277126736,
+      "hidden0/J": 0.0,
+      "hidden16/J": 14.756944444,
+      "hidden64/J": 21.506076389,
+      "hidden64/ortak": 52.278645833,
+      "old": 84.602864583
+    },
+    "TEK": {
+      "cue0/J": 19.363064236,
+      "reversed0/J": 5.555555556,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 63.416883681,
+      "old": 83.783637153
+    },
+    "YALIN": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 59.331597222,
+      "old": 83.680555556
+    },
+    "flat": {
+      "cue0/J": 40.625,
+      "reversed0/J": 3.125,
+      "hidden0/J": 0.0,
+      "hidden16/J": 39.583333333,
+      "hidden64/J": 49.479166667,
+      "hidden64/ortak": 44.791666667,
+      "old": 50.0
+    },
+    "fresh": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 95.203993056,
+      "old": 96.489800347
+    },
+    "full": {
+      "cue0/J": 78.960503472,
+      "reversed0/J": 0.596788194,
+      "hidden0/J": 0.0,
+      "hidden16/J": 74.951171875,
+      "hidden64/J": 78.960503472,
+      "hidden64/ortak": 93.26171875,
+      "old": 96.375868056
+    },
+    "linear": {
+      "cue0/J": 79.421657986,
+      "reversed0/J": 0.607638889,
+      "hidden0/J": 0.0,
+      "hidden16/J": 76.258680556,
+      "hidden64/J": 78.900824653,
+      "hidden64/ortak": 91.276041667,
+      "old": 96.549479167
+    },
+    "missing": {
+      "cue0/J": 40.456814236,
+      "reversed0/J": 1.806640625,
+      "hidden0/J": 0.0,
+      "hidden16/J": 31.504991319,
+      "hidden64/J": 34.141710069,
+      "hidden64/ortak": 61.431206597,
+      "old": 96.375868056
+    },
+    "nocue": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 59.998914931,
+      "hidden64/J": 65.852864583,
+      "hidden64/ortak": 89.290364583,
+      "old": 96.375868056
+    },
+    "nolegacy": {
+      "cue0/J": 75.520833333,
+      "reversed0/J": 0.515407986,
+      "hidden0/J": 0.0,
+      "hidden16/J": 78.987630208,
+      "hidden64/J": 79.508463542,
+      "hidden64/ortak": 86.485460069,
+      "old": 89.192708333
+    },
+    "nosave": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 4.242621528,
+      "hidden64/J": 7.166883681,
+      "hidden64/ortak": 39.523654514,
+      "old": 96.375868056
+    },
+    "plain": {
+      "cue0/J": 14.724392361,
+      "reversed0/J": 20.827907986,
+      "hidden0/J": 0.0,
+      "hidden16/J": 73.725043403,
+      "hidden64/J": 78.325737847,
+      "hidden64/ortak": 90.180121528,
+      "old": 96.375868056
+    },
+    "single": {
+      "cue0/J": 0.0,
+      "reversed0/J": 0.0,
+      "hidden0/J": 0.0,
+      "hidden16/J": 0.0,
+      "hidden64/J": 0.0,
+      "hidden64/ortak": 95.779079861,
+      "old": 96.489800347
+    },
+    "two": {
+      "cue0/J": 79.443359375,
+      "reversed0/J": 0.596788194,
+      "hidden0/J": 0.0,
+      "hidden16/J": 79.443359375,
+      "hidden64/J": 79.443359375,
+      "hidden64/ortak": 92.740885417,
+      "old": 96.375868056
+    },
+    "unchecked": {
+      "cue0/J": 78.960503472,
+      "reversed0/J": 0.596788194,
+      "hidden0/J": 0.0,
+      "hidden16/J": 74.951171875,
+      "hidden64/J": 78.960503472,
+      "hidden64/ortak": 92.740885417,
+      "old": 96.375868056
+    }
+  },
+  "B": {
+    "IKI": {
+      "keep/before": 71.104600694,
+      "keep/minimal": 19.379340278,
+      "brief/cold": 84.410264757,
+      "none/cold": 83.865017361,
+      "keep/old": 84.494357639
+    },
+    "T14": {
+      "keep/before": 80.406358507,
+      "keep/minimal": 67.198350694,
+      "brief/cold": 82.967122396,
+      "none/cold": 83.170572917,
+      "keep/old": 83.648003472
+    },
+    "YALIN": {
+      "keep/before": 40.215386285,
+      "keep/minimal": 29.435221354,
+      "brief/cold": 74.224175347,
+      "none/cold": 75.512695312,
+      "keep/old": 84.353298611
+    },
+    "full": {
+      "keep/before": 95.429144965,
+      "keep/minimal": 94.647894965,
+      "brief/cold": 95.182291667,
+      "none/cold": 95.884874132,
+      "keep/old": 97.129991319
+    },
+    "linear": {
+      "keep/before": 95.437282986,
+      "keep/minimal": 94.916449653,
+      "brief/cold": 95.195855035,
+      "none/cold": 96.042209201,
+      "keep/old": 97.043185764
+    },
+    "nolegacy": {
+      "keep/before": 95.18500434,
+      "keep/minimal": 94.664171007,
+      "brief/cold": 93.736436632,
+      "none/cold": 96.099175347,
+      "keep/old": 92.127821181
+    },
+    "nosave": {
+      "keep/before": 95.176866319,
+      "keep/minimal": 14.577907986,
+      "brief/cold": 85.422092014,
+      "none/cold": 85.422092014,
+      "keep/old": 97.129991319
+    },
+    "single": {
+      "keep/before": 66.303168403,
+      "keep/minimal": 8.702256944,
+      "brief/cold": 94.390190972,
+      "none/cold": 95.876736111,
+      "keep/old": 96.58203125
+    },
+    "two": {
+      "keep/before": 95.296223958,
+      "keep/minimal": 95.035807292,
+      "brief/cold": 94.938151042,
+      "none/cold": 95.876736111,
+      "keep/old": 96.278211806
+    },
+    "unchecked": {
+      "keep/before": 95.429144965,
+      "keep/minimal": 94.647894965,
+      "brief/cold": 95.182291667,
+      "none/cold": 95.884874132,
+      "keep/old": 97.129991319
+    }
+  },
+  "F": {
+    "IKI": {
+      "first": 51.188151042,
+      "at16": 52.678765191,
+      "at64": 58.093261719,
+      "min64": 50.873480903,
+      "old": 84.120008681
+    },
+    "T14": {
+      "first": 54.298231337,
+      "at16": 58.658175998,
+      "at64": 61.983913845,
+      "min64": 53.559027778,
+      "old": 85.123697917
+    },
+    "four": {
+      "first": 61.249457465,
+      "at16": 86.512586806,
+      "at64": 92.323811849,
+      "min64": 87.063259549,
+      "old": 96.815321181
+    },
+    "full": {
+      "first": 61.353895399,
+      "at16": 86.252170139,
+      "at64": 93.286132812,
+      "min64": 90.486653646,
+      "old": 96.815321181
+    },
+    "guard": {
+      "first": 60.057237413,
+      "at16": 79.519992405,
+      "at64": 90.751817491,
+      "min64": 86.569552951,
+      "old": 97.629123264
+    },
+    "last2": {
+      "first": 61.604817708,
+      "at16": 72.293429905,
+      "at64": 73.815917969,
+      "min64": 48.179796007,
+      "old": 96.815321181
+    },
+    "linear": {
+      "first": 61.029730903,
+      "at16": 84.347195095,
+      "at64": 93.266465929,
+      "min64": 90.467664931,
+      "old": 95.822482639
+    },
+    "nosave": {
+      "first": 47.913953993,
+      "at16": 50.798882378,
+      "at64": 51.539442274,
+      "min64": 43.630642361,
+      "old": 97.450086806
+    },
+    "single": {
+      "first": 61.747233073,
+      "at16": 61.747233073,
+      "at64": 61.747233073,
+      "min64": 45.532226562,
+      "old": 90.961371528
+    },
+    "two": {
+      "first": 61.660427517,
+      "at16": 72.055392795,
+      "at64": 74.437120226,
+      "min64": 48.2421875,
+      "old": 91.297743056
+    }
+  },
+  "Y": {
+    "IKI": {
+      "rare/1": 69.341362847,
+      "rare/2": 75.895182292,
+      "novel/1": 50.382486979,
+      "novel/2": 53.738064236,
+      "beforeO": 84.103732639,
+      "old": 78.119574653,
+      "lost": 8.127170139,
+      "gained": 2.143012153,
+      "reward": 0.363364088,
+      "deaths": 2.583333333
+    },
+    "T14": {
+      "rare/1": 73.312717014,
+      "rare/2": 79.454210069,
+      "novel/1": 55.029296875,
+      "novel/2": 59.828016493,
+      "beforeO": 84.429253472,
+      "old": 85.286458333,
+      "lost": 3.293185764,
+      "gained": 4.150390625,
+      "reward": 0.407653616,
+      "deaths": 1.333333333
+    },
+    "YALIN": {
+      "rare/1": 64.358181424,
+      "rare/2": 64.984809028,
+      "novel/1": 49.631076389,
+      "novel/2": 50.632052951,
+      "beforeO": 84.429253472,
+      "old": 84.412977431,
+      "lost": 2.023654514,
+      "gained": 2.007378472,
+      "reward": 0.276053368,
+      "deaths": 10.583333333
+    },
+    "flat": {
+      "rare/1": 50.0,
+      "rare/2": 50.0,
+      "novel/1": 63.541666667,
+      "novel/2": 71.875,
+      "beforeO": 50.0,
+      "old": 50.0,
+      "lost": 4.329427083,
+      "gained": 4.329427083,
+      "reward": 0.076661735,
+      "deaths": 27.75
+    },
+    "fresh": {
+      "rare/1": 64.404296875,
+      "rare/2": 78.29047309,
+      "novel/1": 64.851888021,
+      "novel/2": 80.729166667,
+      "beforeO": 97.75390625,
+      "old": 91.726345486,
+      "lost": 6.678602431,
+      "gained": 0.651041667,
+      "reward": 0.471043505,
+      "deaths": 0.083333333
+    },
+    "full": {
+      "rare/1": 69.959852431,
+      "rare/2": 92.87109375,
+      "novel/1": 65.59516059,
+      "novel/2": 87.635633681,
+      "beforeO": 97.75390625,
+      "old": 91.124131944,
+      "lost": 7.275390625,
+      "gained": 0.645616319,
+      "reward": 0.504903237,
+      "deaths": 0.083333333
+    },
+    "guard": {
+      "rare/1": 69.742838542,
+      "rare/2": 89.409722222,
+      "novel/1": 69.7265625,
+      "novel/2": 91.821289062,
+      "beforeO": 97.75390625,
+      "old": 97.75390625,
+      "lost": 0.0,
+      "gained": 0.0,
+      "reward": 0.508394866,
+      "deaths": 0.083333333
+    },
+    "linear": {
+      "rare/1": 67.282443576,
+      "rare/2": 92.852105035,
+      "novel/1": 67.51030816,
+      "novel/2": 84.491644965,
+      "beforeO": 97.75390625,
+      "old": 91.50390625,
+      "lost": 6.890190972,
+      "gained": 0.640190972,
+      "reward": 0.504164041,
+      "deaths": 0
+    },
+    "nolegacy": {
+      "rare/1": 66.891818576,
+      "rare/2": 88.666449653,
+      "novel/1": 67.336697049,
+      "novel/2": 91.373697917,
+      "beforeO": 50.0,
+      "old": 90.017361111,
+      "lost": 4.937065972,
+      "gained": 44.954427083,
+      "reward": 0.459348229,
+      "deaths": 0.166666667
+    },
+    "nosave": {
+      "rare/1": 71.856011285,
+      "rare/2": 83.992513021,
+      "novel/1": 65.147569444,
+      "novel/2": 73.301866319,
+      "beforeO": 97.75390625,
+      "old": 97.75390625,
+      "lost": 0.0,
+      "gained": 0.0,
+      "reward": 0.499415493,
+      "deaths": 0
+    },
+    "single": {
+      "rare/1": 68.402777778,
+      "rare/2": 78.559027778,
+      "novel/1": 68.410915799,
+      "novel/2": 80.913628472,
+      "beforeO": 97.75390625,
+      "old": 90.505642361,
+      "lost": 7.942708333,
+      "gained": 0.694444444,
+      "reward": 0.422210349,
+      "deaths": 0.666666667
+    },
+    "two": {
+      "rare/1": 66.281467014,
+      "rare/2": 85.945638021,
+      "novel/1": 72.36328125,
+      "novel/2": 90.52734375,
+      "beforeO": 97.75390625,
+      "old": 90.804036458,
+      "lost": 7.747395833,
+      "gained": 0.797526042,
+      "reward": 0.489855038,
+      "deaths": 0.083333333
+    },
+    "unchecked": {
+      "rare/1": 68.899197049,
+      "rare/2": 90.589735243,
+      "novel/1": 66.099717882,
+      "novel/2": 84.350585938,
+      "beforeO": 97.75390625,
+      "old": 91.124131944,
+      "lost": 7.275390625,
+      "gained": 0.645616319,
+      "reward": 0.501062844,
+      "deaths": 0.083333333
+    }
+  },
+  "C": {
+    "N": {
+      "full": {
+        "320": 91.897243924,
+        "alarm": 0,
+        "bekleme": 320
+      },
+      "T14": {
+        "320": 70.353190104,
+        "alarm": 10,
+        "bekleme": 153.333333333
+      },
+      "two": {
+        "320": 91.897243924
+      }
+    },
+    "T": {
+      "full": {
+        "320": 79.239908854,
+        "alarm": 12,
+        "bekleme": 137.333333333
+      },
+      "T14": {
+        "320": 76.23969184,
+        "alarm": 11,
+        "bekleme": 129.333333333
+      },
+      "two": {
+        "320": 78.719075521
+      }
+    },
+    "J": {
+      "full": {
+        "320": 62.320963542,
+        "alarm": 1,
+        "bekleme": 317.333333333
+      },
+      "T14": {
+        "320": 55.197482639,
+        "alarm": 11,
+        "bekleme": 112
+      },
+      "two": {
+        "320": 62.320963542
+      }
+    },
+    "cue_only": {
+      "full": {
+        "320": 95.616319444,
+        "alarm": 0,
+        "bekleme": 320
+      },
+      "T14": {
+        "320": 84.450954861,
+        "alarm": 10,
+        "bekleme": 141.333333333
+      },
+      "two": {
+        "320": 95.437282986
+      }
+    },
+    "clean": {
+      "full": {
+        "320": 94.957139757,
+        "alarm": 12,
+        "bekleme": 33.333333333
+      },
+      "T14": {
+        "320": 79.13140191,
+        "alarm": 12,
+        "bekleme": 84
+      }
+    },
+    "together": {
+      "full": {
+        "320": 77.425130208,
+        "alarm": 12,
+        "bekleme": 114.666666667
+      },
+      "T14": {
+        "320": 69.127061632,
+        "alarm": 10,
+        "bekleme": 158.666666667
+      }
+    },
+    "later": {
+      "full": {
+        "320": 90.923394097,
+        "alarm": 12,
+        "bekleme": 33.333333333
+      },
+      "T14": {
+        "320": 77.937825521,
+        "alarm": 12,
+        "bekleme": 102.666666667
+      }
+    }
+  },
+  "kararlar": {
+    "B": {
+      "karar": "desteklendi",
+      "kosullar": [
+        {
+          "aday": "full/keep/minimal",
+          "rakip": "T14/keep/minimal",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            50.675455729,
+            9.643554688,
+            22.029622396
+          ],
+          "ortalama": 27.449544271,
+          "ustun": 12
+        },
+        {
+          "aday": "full/keep/minimal",
+          "rakip": "nosave/keep/minimal",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            58.585611979,
+            95.052083333,
+            86.572265625
+          ],
+          "ortalama": 80.069986979,
+          "ustun": 12
+        },
+        {
+          "aday": "full/keep/minimal",
+          "rakip": "full/keep/before",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            -1.5625,
+            -0.78125
+          ],
+          "ortalama": -0.78125,
+          "ustun": 0
+        },
+        {
+          "aday": "full/brief/cold",
+          "rakip": "full/none/cold",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.716145833,
+            -0.78125,
+            -2.042643229
+          ],
+          "ortalama": -0.702582465,
+          "ustun": 1
+        }
+      ]
+    },
+    "C_J": {
+      "karar": "olumsuz",
+      "kosullar": [
+        {
+          "aday": "J/full/320",
+          "rakip": "J/T14/320",
+          "ana": true,
+          "sinir": 2,
+          "yon": 1,
+          "farklar": [
+            12.377929687,
+            8.88671875,
+            0.105794271
+          ],
+          "ortalama": 7.123480903,
+          "ustun": 9
+        },
+        {
+          "aday": "J/full/320",
+          "rakip": "J/two/320",
+          "ana": true,
+          "sinir": 2,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ortalama": 0.0,
+          "ustun": 0
+        }
+      ]
+    },
+    "C_T": {
+      "karar": "olumsuz",
+      "kosullar": [
+        {
+          "aday": "T/full/320",
+          "rakip": "T/T14/320",
+          "ana": true,
+          "sinir": 2,
+          "yon": 1,
+          "farklar": [
+            14.200846354,
+            0.797526042,
+            -5.997721354
+          ],
+          "ortalama": 3.000217014,
+          "ustun": 7
+        },
+        {
+          "aday": "T/full/320",
+          "rakip": "T/two/320",
+          "ana": true,
+          "sinir": 2,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            0.0,
+            1.5625
+          ],
+          "ortalama": 0.520833333,
+          "ustun": 1
+        }
+      ]
+    },
+    "D": {
+      "karar": "desteklendi",
+      "saniye": {
+        "T14": [
+          2.833841671,
+          2.53056129,
+          2.684992146
+        ],
+        "YALIN": [
+          0.152413757,
+          0.245184165,
+          0.156898267
+        ],
+        "full": [
+          0.330646759,
+          0.206568012,
+          0.222868886
+        ]
+      }
+    },
+    "F": {
+      "karar": "desteklendi",
+      "kosullar": [
+        {
+          "aday": "full/at64",
+          "rakip": "two/at64",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            18.579101562,
+            19.950358073,
+            18.017578125
+          ],
+          "ortalama": 18.849012587,
+          "ustun": 12
+        },
+        {
+          "aday": "full/at64",
+          "rakip": "last2/at64",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            18.644205729,
+            20.302327474,
+            19.464111328
+          ],
+          "ortalama": 19.470214844,
+          "ustun": 12
+        },
+        {
+          "aday": "full/old",
+          "rakip": "two/old",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            3.190104167,
+            5.46875,
+            7.893880208
+          ],
+          "ortalama": 5.517578125,
+          "ustun": 11
+        }
+      ]
+    },
+    "GH_cue0": {
+      "karar": "olumsuz",
+      "kosullar": [
+        {
+          "aday": "full/cue0/J",
+          "rakip": "T14/cue0/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            70.524088542,
+            54.150390625,
+            76.350911458
+          ],
+          "ortalama": 67.008463542,
+          "ustun": 11
+        },
+        {
+          "aday": "full/cue0/J",
+          "rakip": "two/cue0/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            -1.5625,
+            0.0,
+            0.0
+          ],
+          "ortalama": -0.520833333,
+          "ustun": 0
+        },
+        {
+          "aday": "full/cue0/J",
+          "rakip": "missing/cue0/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            42.708333333,
+            26.302083333,
+            38.232421875
+          ],
+          "ortalama": 35.747612847,
+          "ustun": 11
+        },
+        {
+          "aday": "full/cue0/ortak",
+          "rakip": "T14/cue0/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            32.291666667,
+            21.695963542,
+            25.406901042
+          ],
+          "ortalama": 26.46484375,
+          "ustun": 11
+        },
+        {
+          "aday": "full/cue0/ilk_dogru",
+          "rakip": "T14/cue0/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            36.189778646,
+            31.778971354,
+            36.5234375
+          ],
+          "ortalama": 34.830729167,
+          "ustun": 12
+        },
+        {
+          "aday": "full/cue0/ikinci_dogru",
+          "rakip": "T14/cue0/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            24.780273438,
+            16.267903646,
+            24.324544271
+          ],
+          "ortalama": 21.790907118,
+          "ustun": 12
+        },
+        {
+          "aday": "full/cue0/ortak",
+          "rakip": "two/cue0/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            1.383463542,
+            -7.8125,
+            0.0
+          ],
+          "ortalama": -2.143012153,
+          "ustun": 1
+        },
+        {
+          "aday": "full/cue0/ilk_dogru",
+          "rakip": "two/cue0/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            -4.622395833,
+            0.0
+          ],
+          "ortalama": -1.540798611,
+          "ustun": 0
+        },
+        {
+          "aday": "full/cue0/ikinci_dogru",
+          "rakip": "two/cue0/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            -0.105794271,
+            0.0,
+            0.0
+          ],
+          "ortalama": -0.035264757,
+          "ustun": 0
+        }
+      ]
+    },
+    "GH_hidden64": {
+      "karar": "olumsuz",
+      "kosullar": [
+        {
+          "aday": "full/hidden64/J",
+          "rakip": "T14/hidden64/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            56.93359375,
+            37.939453125,
+            64.143880208
+          ],
+          "ortalama": 53.005642361,
+          "ustun": 11
+        },
+        {
+          "aday": "full/hidden64/J",
+          "rakip": "two/hidden64/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            -1.5625,
+            0.0,
+            0.0
+          ],
+          "ortalama": -0.520833333,
+          "ustun": 0
+        },
+        {
+          "aday": "full/hidden64/J",
+          "rakip": "missing/hidden64/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            53.108723958,
+            35.546875,
+            74.723307292
+          ],
+          "ortalama": 54.459635417,
+          "ustun": 11
+        },
+        {
+          "aday": "full/hidden64/ortak",
+          "rakip": "T14/hidden64/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            35.091145833,
+            40.625,
+            32.975260417
+          ],
+          "ortalama": 36.23046875,
+          "ustun": 11
+        },
+        {
+          "aday": "full/hidden64/ilk_dogru",
+          "rakip": "T14/hidden64/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            29.524739583,
+            28.230794271,
+            30.965169271
+          ],
+          "ortalama": 29.573567708,
+          "ustun": 11
+        },
+        {
+          "aday": "full/hidden64/ikinci_dogru",
+          "rakip": "T14/hidden64/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            24.015299479,
+            18.448893229,
+            25.301106771
+          ],
+          "ortalama": 22.58843316,
+          "ustun": 12
+        },
+        {
+          "aday": "full/hidden64/ortak",
+          "rakip": "two/hidden64/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            1.383463542,
+            0.0,
+            0.0
+          ],
+          "ortalama": 0.461154514,
+          "ustun": 1
+        },
+        {
+          "aday": "full/hidden64/ilk_dogru",
+          "rakip": "two/hidden64/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ortalama": 0.0,
+          "ustun": 0
+        },
+        {
+          "aday": "full/hidden64/ikinci_dogru",
+          "rakip": "two/hidden64/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            -0.105794271,
+            0.0,
+            0.0
+          ],
+          "ortalama": -0.035264757,
+          "ustun": 0
+        }
+      ]
+    },
+    "JK_cue0": {
+      "karar": "olumsuz",
+      "kosullar": [
+        {
+          "aday": "full/cue0/J",
+          "rakip": "T14/cue0/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            65.608723958,
+            57.486979167,
+            72.102864583
+          ],
+          "ortalama": 65.066189236,
+          "ustun": 11
+        },
+        {
+          "aday": "full/cue0/J",
+          "rakip": "two/cue0/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            0.0,
+            -1.448567708
+          ],
+          "ortalama": -0.482855903,
+          "ustun": 0
+        },
+        {
+          "aday": "full/cue0/J",
+          "rakip": "missing/cue0/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            41.975911458,
+            24.934895833,
+            48.600260417
+          ],
+          "ortalama": 38.503689236,
+          "ustun": 11
+        },
+        {
+          "aday": "full/cue0/ortak",
+          "rakip": "T14/cue0/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            31.770833333,
+            30.289713542,
+            26.725260417
+          ],
+          "ortalama": 29.595269097,
+          "ustun": 12
+        },
+        {
+          "aday": "full/cue0/ilk_dogru",
+          "rakip": "T14/cue0/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            30.428059896,
+            29.207356771,
+            36.645507812
+          ],
+          "ortalama": 32.093641493,
+          "ustun": 12
+        },
+        {
+          "aday": "full/cue0/ikinci_dogru",
+          "rakip": "T14/cue0/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            28.556315104,
+            25.260416667,
+            23.868815104
+          ],
+          "ortalama": 25.895182292,
+          "ustun": 12
+        },
+        {
+          "aday": "full/cue0/ortak",
+          "rakip": "two/cue0/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            1.5625,
+            0.0
+          ],
+          "ortalama": 0.520833333,
+          "ustun": 1
+        },
+        {
+          "aday": "full/cue0/ilk_dogru",
+          "rakip": "two/cue0/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ortalama": 0.0,
+          "ustun": 0
+        },
+        {
+          "aday": "full/cue0/ikinci_dogru",
+          "rakip": "two/cue0/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            0.78125,
+            -0.724283854
+          ],
+          "ortalama": 0.018988715,
+          "ustun": 1
+        }
+      ]
+    },
+    "JK_hidden64": {
+      "karar": "olumsuz",
+      "kosullar": [
+        {
+          "aday": "full/hidden64/J",
+          "rakip": "T14/hidden64/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            55.973307292,
+            43.326822917,
+            73.063151042
+          ],
+          "ortalama": 57.454427083,
+          "ustun": 11
+        },
+        {
+          "aday": "full/hidden64/J",
+          "rakip": "two/hidden64/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            0.0,
+            -1.448567708
+          ],
+          "ortalama": -0.482855903,
+          "ustun": 0
+        },
+        {
+          "aday": "full/hidden64/J",
+          "rakip": "missing/hidden64/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            56.070963542,
+            31.119791667,
+            47.265625
+          ],
+          "ortalama": 44.818793403,
+          "ustun": 11
+        },
+        {
+          "aday": "full/hidden64/ortak",
+          "rakip": "T14/hidden64/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            36.344401042,
+            65.33203125,
+            21.272786458
+          ],
+          "ortalama": 40.983072917,
+          "ustun": 12
+        },
+        {
+          "aday": "full/hidden64/ilk_dogru",
+          "rakip": "T14/hidden64/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            28.629557292,
+            44.067382813,
+            34.480794271
+          ],
+          "ortalama": 35.725911458,
+          "ustun": 12
+        },
+        {
+          "aday": "full/hidden64/ikinci_dogru",
+          "rakip": "T14/hidden64/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            27.197265625,
+            30.403645833,
+            22.884114583
+          ],
+          "ortalama": 26.828342014,
+          "ustun": 12
+        },
+        {
+          "aday": "full/hidden64/ortak",
+          "rakip": "two/hidden64/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            1.5625,
+            0.0
+          ],
+          "ortalama": 0.520833333,
+          "ustun": 1
+        },
+        {
+          "aday": "full/hidden64/ilk_dogru",
+          "rakip": "two/hidden64/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ortalama": 0.0,
+          "ustun": 0
+        },
+        {
+          "aday": "full/hidden64/ikinci_dogru",
+          "rakip": "two/hidden64/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.0,
+            0.78125,
+            -0.724283854
+          ],
+          "ortalama": 0.018988715,
+          "ustun": 1
+        }
+      ]
+    },
+    "NU_cue0": {
+      "karar": "desteklendi",
+      "kosullar": [
+        {
+          "aday": "full/cue0/J",
+          "rakip": "T14/cue0/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            46.923828125,
+            39.632161458,
+            53.401692708
+          ],
+          "ortalama": 46.652560764,
+          "ustun": 11
+        },
+        {
+          "aday": "full/cue0/J",
+          "rakip": "two/cue0/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            44.53125,
+            4.6875,
+            23.4375
+          ],
+          "ortalama": 24.21875,
+          "ustun": 5
+        },
+        {
+          "aday": "full/cue0/J",
+          "rakip": "missing/cue0/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            22.36328125,
+            51.432291667,
+            45.052083333
+          ],
+          "ortalama": 39.615885417,
+          "ustun": 11
+        },
+        {
+          "aday": "full/cue0/ortak",
+          "rakip": "T14/cue0/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            15.608723958,
+            11.409505208,
+            5.46875
+          ],
+          "ortalama": 10.828993056,
+          "ustun": 11
+        },
+        {
+          "aday": "full/cue0/ilk_dogru",
+          "rakip": "T14/cue0/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            24.31640625,
+            20.141601563,
+            19.807942708
+          ],
+          "ortalama": 21.421983507,
+          "ustun": 12
+        },
+        {
+          "aday": "full/cue0/ikinci_dogru",
+          "rakip": "T14/cue0/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            13.395182292,
+            11.800130208,
+            10.913085938
+          ],
+          "ortalama": 12.036132812,
+          "ustun": 11
+        },
+        {
+          "aday": "full/cue0/ortak",
+          "rakip": "two/cue0/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.016276042,
+            4.508463542,
+            -2.213541667
+          ],
+          "ortalama": 0.770399306,
+          "ustun": 4
+        },
+        {
+          "aday": "full/cue0/ilk_dogru",
+          "rakip": "two/cue0/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            21.850585938,
+            1.5625,
+            10.099283854
+          ],
+          "ortalama": 11.170789931,
+          "ustun": 4
+        },
+        {
+          "aday": "full/cue0/ikinci_dogru",
+          "rakip": "two/cue0/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            0.024414062,
+            3.035481771,
+            0.699869792
+          ],
+          "ortalama": 1.253255208,
+          "ustun": 4
+        }
+      ]
+    },
+    "NU_hidden64": {
+      "karar": "desteklendi",
+      "kosullar": [
+        {
+          "aday": "full/hidden64/J",
+          "rakip": "T14/hidden64/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            43.359375,
+            19.254557292,
+            32.893880208
+          ],
+          "ortalama": 31.8359375,
+          "ustun": 12
+        },
+        {
+          "aday": "full/hidden64/J",
+          "rakip": "two/hidden64/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            38.541666667,
+            3.125,
+            23.893229167
+          ],
+          "ortalama": 21.853298611,
+          "ustun": 6
+        },
+        {
+          "aday": "full/hidden64/J",
+          "rakip": "missing/hidden64/J",
+          "ana": true,
+          "sinir": 5,
+          "yon": 1,
+          "farklar": [
+            24.869791667,
+            6.25,
+            11.897786458
+          ],
+          "ortalama": 14.339192708,
+          "ustun": 6
+        },
+        {
+          "aday": "full/hidden64/ortak",
+          "rakip": "T14/hidden64/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            18.636067708,
+            14.74609375,
+            8.919270833
+          ],
+          "ortalama": 14.100477431,
+          "ustun": 10
+        },
+        {
+          "aday": "full/hidden64/ilk_dogru",
+          "rakip": "T14/hidden64/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            27.750651042,
+            11.930338542,
+            11.336263021
+          ],
+          "ortalama": 17.005750868,
+          "ustun": 12
+        },
+        {
+          "aday": "full/hidden64/ikinci_dogru",
+          "rakip": "T14/hidden64/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            11.352539062,
+            11.889648438,
+            10.766601562
+          ],
+          "ortalama": 11.336263021,
+          "ustun": 11
+        },
+        {
+          "aday": "full/hidden64/ortak",
+          "rakip": "two/hidden64/ortak",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            4.1015625,
+            4.508463542,
+            -5.110677083
+          ],
+          "ortalama": 1.166449653,
+          "ustun": 4
+        },
+        {
+          "aday": "full/hidden64/ilk_dogru",
+          "rakip": "two/hidden64/ilk_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            22.989908854,
+            0.78125,
+            8.951822917
+          ],
+          "ortalama": 10.90766059,
+          "ustun": 4
+        },
+        {
+          "aday": "full/hidden64/ikinci_dogru",
+          "rakip": "two/hidden64/ikinci_dogru",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            -2.213541667,
+            3.035481771,
+            0.699869792
+          ],
+          "ortalama": 0.507269965,
+          "ustun": 4
+        }
+      ]
+    },
+    "Y_novel": {
+      "karar": "olumsuz",
+      "kosullar": [
+        {
+          "aday": "full/novel/1",
+          "rakip": "T14/novel/1",
+          "ana": true,
+          "sinir": 2,
+          "yon": 1,
+          "farklar": [
+            14.396158854,
+            11.735026042,
+            5.56640625
+          ],
+          "ortalama": 10.565863715,
+          "ustun": 10
+        },
+        {
+          "aday": "full/novel/1",
+          "rakip": "two/novel/1",
+          "ana": true,
+          "sinir": 2,
+          "yon": 1,
+          "farklar": [
+            -12.630208333,
+            -10.717773438,
+            3.043619792
+          ],
+          "ortalama": -6.76812066,
+          "ustun": 2
+        },
+        {
+          "aday": "full/old",
+          "rakip": "T14/old",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            7.6171875,
+            4.703776042,
+            5.192057292
+          ],
+          "ortalama": 5.837673611,
+          "ustun": 10
+        },
+        {
+          "aday": "full/reward",
+          "rakip": "T14/reward",
+          "ana": false,
+          "sinir": -0.02,
+          "yon": 1,
+          "farklar": [
+            0.141410146,
+            0.090909091,
+            0.059429626
+          ],
+          "ortalama": 0.097249621,
+          "ustun": 12
+        },
+        {
+          "aday": "full/deaths",
+          "rakip": "T14/deaths",
+          "ana": false,
+          "sinir": -0.5,
+          "yon": -1,
+          "farklar": [
+            1.75,
+            1.75,
+            0.25
+          ],
+          "ortalama": 1.25,
+          "ustun": 9
+        },
+        {
+          "aday": "full/old",
+          "rakip": "two/old",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            3.141276042,
+            -1.85546875,
+            -0.325520833
+          ],
+          "ortalama": 0.320095486,
+          "ustun": 6
+        },
+        {
+          "aday": "full/reward",
+          "rakip": "two/reward",
+          "ana": false,
+          "sinir": -0.02,
+          "yon": 1,
+          "farklar": [
+            0.003352923,
+            0.02649289,
+            0.015298783
+          ],
+          "ortalama": 0.015048199,
+          "ustun": 10
+        },
+        {
+          "aday": "full/deaths",
+          "rakip": "two/deaths",
+          "ana": false,
+          "sinir": -0.5,
+          "yon": -1,
+          "farklar": [
+            0,
+            0,
+            0
+          ],
+          "ortalama": 0,
+          "ustun": 1
+        }
+      ]
+    },
+    "Y_rare": {
+      "karar": "olumsuz",
+      "kosullar": [
+        {
+          "aday": "full/rare/1",
+          "rakip": "T14/rare/1",
+          "ana": true,
+          "sinir": 2,
+          "yon": 1,
+          "farklar": [
+            6.4453125,
+            -4.671223958,
+            -11.832682292
+          ],
+          "ortalama": -3.352864583,
+          "ustun": 6
+        },
+        {
+          "aday": "full/rare/1",
+          "rakip": "IKI/rare/1",
+          "ana": true,
+          "sinir": 2,
+          "yon": 1,
+          "farklar": [
+            9.122721354,
+            -1.692708333,
+            -5.574544271
+          ],
+          "ortalama": 0.618489583,
+          "ustun": 8
+        },
+        {
+          "aday": "full/old",
+          "rakip": "T14/old",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            7.6171875,
+            4.703776042,
+            5.192057292
+          ],
+          "ortalama": 5.837673611,
+          "ustun": 10
+        },
+        {
+          "aday": "full/reward",
+          "rakip": "T14/reward",
+          "ana": false,
+          "sinir": -0.02,
+          "yon": 1,
+          "farklar": [
+            0.141410146,
+            0.090909091,
+            0.059429626
+          ],
+          "ortalama": 0.097249621,
+          "ustun": 12
+        },
+        {
+          "aday": "full/deaths",
+          "rakip": "T14/deaths",
+          "ana": false,
+          "sinir": -0.5,
+          "yon": -1,
+          "farklar": [
+            1.75,
+            1.75,
+            0.25
+          ],
+          "ortalama": 1.25,
+          "ustun": 9
+        },
+        {
+          "aday": "full/old",
+          "rakip": "IKI/old",
+          "ana": false,
+          "sinir": -2,
+          "yon": 1,
+          "farklar": [
+            25.211588542,
+            4.378255208,
+            9.423828125
+          ],
+          "ortalama": 13.004557292,
+          "ustun": 12
+        },
+        {
+          "aday": "full/reward",
+          "rakip": "IKI/reward",
+          "ana": false,
+          "sinir": -0.02,
+          "yon": 1,
+          "farklar": [
+            0.140509411,
+            0.150989438,
+            0.133118596
+          ],
+          "ortalama": 0.141539148,
+          "ustun": 12
+        },
+        {
+          "aday": "full/deaths",
+          "rakip": "IKI/deaths",
+          "ana": false,
+          "sinir": -0.5,
+          "yon": -1,
+          "farklar": [
+            0.25,
+            3.5,
+            3.75
+          ],
+          "ortalama": 2.5,
+          "ustun": 9
+        }
+      ]
+    }
+  }
+}

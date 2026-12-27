@@ -4,7 +4,7 @@
 
 ## Araştırmanın amacı
 
-Küçük bir sinir ağının deneyimlerinden ne öğrendiğini ve geçici kayıtlar kaldırıldığında hangi kararları koruduğunu araştırıyoruz. Qwen’in rolü, kullanıldığı deneylerde olay sonrasında anı seçimine yardımcı bir sinyal sağlamakla sınırlı. TEST007–014’te Qwen çağrılmadı. Kapı seçimini yeni ağ yapıyor.
+Küçük bir sinir ağının deneyimlerinden ne öğrendiğini ve geçici kayıtlar kaldırıldığında hangi kararları koruduğunu araştırıyoruz. Qwen’in rolü, kullanıldığı deneylerde olay sonrasında anı seçimine yardımcı bir sinyal sağlamakla sınırlı. TEST007–015’te Qwen çağrılmadı. Kapı seçimini yeni ağ yapıyor.
 
 [Colab’da TEST001’i aç](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/QHM_TEST001_T4.ipynb) · [Çalıştırma kılavuzu](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/README_TEST001.md) · [Deney planı](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/DENEY_PLANI.md)
 
@@ -12,7 +12,11 @@ Tekrar için T4 seçin. Drive ve GitHub sorularına H yanıtını vererek kişis
 
 ## Deney günlüğü
 
-**Son tamamlanan deney [TEST014 REV1.1](deneyler/TEST014/REV1_1/SONUC.md).** Aynı öğrenci, tanıdık iki kuralın çeliştiği örneklerin %52,16’sında her iki dönüşte de doğru yanıt verdi. Yeni kural çiftinde bu oran %4,21 oldu. Nadir görev döndüğünde 16 turda iki seçenekli rakibe göre +5,15 puanlık fark, 64 turda −0,21 puana indi. Bu üç kökenli deneyde açık kalan soru, yeni kuralları eski bilgiye zarar vermeden geri çağırabilmek.
+**Son tamamlanan deney [TEST015 REV1](deneyler/TEST015/REV1/SONUC.md).** Aynı öğrenci dört farklı kurala ayrı ayrı döndüğünde, 64 tur boyunca yalnız yol seçimini güncelleyerek ortalama %93,29 doğruluğa ulaştı. İki yuvalı eş %74,44, TEST014 devamı %61,98 aldı. Tanıdık N/U çiftinin çelişkili örneklerinde iki dalı birlikte doğru yanıtlama oranı %87,03 oldu. Yeni J/K çiftinde iki yuvalı sürüm az farkla önde kaldı. Gürültüde tam tersleme 12/12 kez, kısmi değişim 1/12 kez algılandı.
+
+[TEST015 yapay CPU örneği](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST015/REV1/QHM_TEST015_CPU.ipynb) · [Öğrenme modülü](deneyler/TEST015/REV1/memory15.py) · [Toplu ölçümler](deneyler/TEST015/REV1/sonuc.json) · [13 kararın denetimi](deneyler/TEST015/REV1/dogrula.py) · [Deney planı](deneyler/TEST015/REV1/DENEY_PLANI.md)
+
+**Önceki deney [TEST014 REV1.1](deneyler/TEST014/REV1_1/SONUC.md).** Aynı öğrenci, tanıdık iki kuralın çeliştiği örneklerin %52,16’sında her iki dönüşte de doğru yanıt verdi. Yeni kural çiftinde bu oran %4,21 oldu. Nadir görev döndüğünde 16 turda iki seçenekli rakibe göre +5,15 puanlık fark, 64 turda −0,21 puana indi. Bu üç kökenli deneyde açık kalan soru, yeni kuralları eski bilgiye zarar vermeden geri çağırabilmek.
 
 [TEST014’ü Colab’da denetle](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST014/REV1_1/QHM_TEST014_CPU.ipynb) · [Ölçütler](deneyler/TEST014/REV1_1/DENEY_PLANI.md) · [Toplu veriler](deneyler/TEST014/REV1_1/sonuc.json) · [Yapay CPU deneyi](deneyler/TEST014/REV1_1/ornek_secim.py)
 
@@ -36,6 +40,7 @@ Tekrar için T4 seçin. Drive ve GitHub sorularına H yanıtını vererek kişis
 | [TEST012 REV1](deneyler/TEST012/REV1) | [Sonuç](deneyler/TEST012/REV1/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST012/REV1/QHM_TEST012_CPU.ipynb) | 76/76 aşama. 256 hücreli ağ 384 hücreli ağın 0,50 puan gerisinde kaldı. Gürültüde düzeltilmiş bekleme farkı −47,41 tur. |
 | [TEST013 REV2](deneyler/TEST013/REV2) | [Sonuç](deneyler/TEST013/REV2/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST013/REV2/QHM_TEST013_CPU.ipynb) | 86/86 aşama. Nadir dönüşte +12,76 puan. 24 kesintide tam devam. Gürültü önce başladığında üstünlük yok. |
 | [TEST014 REV1.1](deneyler/TEST014/REV1_1) | [Sonuç](deneyler/TEST014/REV1_1/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST014/REV1_1/QHM_TEST014_CPU.ipynb) | 62/62 aşama. Gürültü sonrası terslemede %75,32. Kapısız kalıcı aktarım belirsiz. 30 kesme ve 6 son kayıt eşleşti. |
+| [TEST015 REV1](deneyler/TEST015/REV1) | [Sonuç](deneyler/TEST015/REV1/SONUC.md) · [Yapay örnek](deneyler/TEST015/REV1/QHM_TEST015_CPU.ipynb) | 85/85 aşama, 24/24 kesinti denetimi. Geçici iz ve yön seçimi olmadan kalıcı ters kural %94,65. Kesintisiz yaşamda erken dönüş hedefleri geçilmedi. |
 
 TEST001–013 klasörlerinde kaynak kodu, çıktı hücreleri temiz Colab defteri, testler, deney planı ve açık sonuçlar bulunur. Yüzdeler farklı görev ve kontrol koşullarına aittir.
 
@@ -47,7 +52,7 @@ Eski temel görev korunurken aynı girdilere farklı cevaplar gerektiren iki kur
 
 ### Tekrarlanabilirlik ve gizlilik
 
-TEST001 ve TEST002 için bağımsız çalışma yolları vardır. TEST003–013’ün birim testleri yapay verilerle çalışır. Özgün koşular doğrulanmış önceki arşivleri gerektirir. TEST009 REV2 ve TEST010–014 açık defterleri toplu sonuçları arşivsiz denetler. TEST013 ve TEST014 defterlerinde ayrıca üretilmiş verilerle küçük bir deney çalışır. TEST014 yayını toplu sonuçlar, karar denetimi ve yapay örnekle sınırlıdır. Özel bağlantılar, öğrenci ağırlıkları, deneyim bankaları ve oturum kayıtları yayımlanmaz.
+TEST001 ve TEST002 için bağımsız çalışma yolları vardır. TEST003–013’ün birim testleri yapay verilerle çalışır. Özgün koşular doğrulanmış önceki arşivleri gerektirir. TEST009 REV2 ve TEST010–014 açık defterleri toplu sonuçları arşivsiz denetler. TEST013 ve TEST014 defterlerinde ayrıca üretilmiş verilerle küçük bir deney çalışır. TEST014 yayını toplu sonuçlar, karar denetimi ve yapay örnekle sınırlıdır. TEST015 ayrıca gerçek öğrenme modülünü içerir. TEST015 defteri yapay bir örnek çalıştırır. Toplu kararları aynı dizindeki dogrula.py yeniden hesaplar. Özel bağlantılar, öğrenci ağırlıkları, deneyim bankaları ve oturum kayıtları yayımlanmaz.
 
 <!-- QHM:TEST001:BASLA -->
 ## TEST001
