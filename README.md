@@ -4,7 +4,7 @@
 
 ## Araştırmanın amacı
 
-Küçük bir sinir ağının deneyimlerinden ne öğrendiğini ve geçici kayıtlar kaldırıldığında hangi kararları koruduğunu araştırıyoruz. Qwen’in rolü, kullanıldığı deneylerde olay sonrasında anı seçimine yardımcı bir sinyal sağlamakla sınırlı. TEST007, TEST008 ve TEST009’da Qwen çağrılmadı. Kapı seçimini yeni ağ yapıyor.
+Küçük bir sinir ağının deneyimlerinden ne öğrendiğini ve geçici kayıtlar kaldırıldığında hangi kararları koruduğunu araştırıyoruz. Qwen’in rolü, kullanıldığı deneylerde olay sonrasında anı seçimine yardımcı bir sinyal sağlamakla sınırlı. TEST007–013’te Qwen çağrılmadı. Kapı seçimini yeni ağ yapıyor.
 
 [Colab’da TEST001’i aç](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/QHM_TEST001_T4.ipynb) · [Çalıştırma kılavuzu](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/README_TEST001.md) · [Deney planı](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/DENEY_PLANI.md)
 
@@ -12,7 +12,9 @@ Tekrar için T4 seçin. Drive ve GitHub sorularına H yanıtını vererek kişis
 
 ## Deney günlüğü
 
-**TEST009 REV2** ile 42 aşamalık planın ilk 12 doğrulamasını tamamladık. Eski ortama dönüşte KAPI iki grupta da yeni beceriyi daha iyi korudu. D1’de unutmayı azaltma, D2’de ilk öğrenme hedefi karşılanmadı. TEST010’da geçici iz erken öğrenmeyi hızlandırdı. Dört mekanizma birlikte geriledi.
+**Son tamamlanan deney TEST013 REV2.** Nadir görev geri geldikten 16 tur sonra birleşik ağ %67,63, yalın ağ %54,87 doğruluğa ulaştı. Birleşik ağın işlemci süresi 11,90 katına çıktı. Kalıcı yön kapısının rolü, önceki kuralın nasıl geri çağrılacağı sorusunu gündeme getirdi.
+
+[TEST013’ü Colab’da incele](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST013/REV2/QHM_TEST013_CPU.ipynb) · [Sonuçlar ve kapı analizi](deneyler/TEST013/REV2/SONUC.md) · [Küçük CPU deneyi](deneyler/TEST013/REV2/ornek_kapi.py)
 
 | Deney | Belgeler | Temel bulgu |
 |---|---|---|
@@ -26,12 +28,21 @@ Tekrar için T4 seçin. Drive ve GitHub sorularına H yanıtını vererek kişis
 | [TEST008](deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c) | [Sonuç](deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c/QHM_TEST008_CPU.ipynb) | Eski ortama dönüşte en büyük değişim GRU çekirdeğinde görüldü. Yeni yöntem iki doğrulamada da üç puanlık üstünlük hedefine ulaşamadı. |
 | [TEST009 REV2](deneyler/TEST009/REV2) | [Ara sonuç](deneyler/TEST009/REV2/SONUC.md) · [Colab doğrulaması](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST009/REV2/QHM_TEST009_REV2_CPU.ipynb) | Eski ortama dönüşte KAPI, sürekli öğrenmeye göre 7,13 ve 6,65 yüzde puan önde. Her grupta dokuz ölçütten sekizi geçti. |
 | [TEST010 REV1](deneyler/TEST010/REV1) | [Sonuç](deneyler/TEST010/REV1/SONUC.md) · [Açık defter](deneyler/TEST010/REV1/QHM_TEST010_CPU.ipynb) | 18/18 birim. Geçici iz erken doğrulukta +1,35 ve +2,02 puan sağladı. |
+| [TEST011 REV1](deneyler/TEST011/REV1) | [Sonuç](deneyler/TEST011/REV1/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST011/REV1/QHM_TEST011_CPU.ipynb) | 75/75 aşama. Budamayla etkin bağ × tur sayısı %25,16 azaldı. Gölge ağ dahil edildiğinde toplam gösterge arttı. |
+| [TEST012 REV1](deneyler/TEST012/REV1) | [Sonuç](deneyler/TEST012/REV1/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST012/REV1/QHM_TEST012_CPU.ipynb) | 76/76 aşama. 256 hücreli ağ 384 hücreli ağın 0,50 puan gerisinde kaldı. Gürültüde düzeltilmiş bekleme farkı −47,41 tur. |
+| [TEST013 REV2](deneyler/TEST013/REV2) | [Sonuç](deneyler/TEST013/REV2/SONUC.md) · [Colab](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/deneyler/TEST013/REV2/QHM_TEST013_CPU.ipynb) | 86/86 aşama. Nadir dönüşte +12,76 puan. 24 kesintide tam devam. Gürültü önce başladığında üstünlük yok. |
 
 Her deneyin klasöründe kaynak kodu, çıktı hücreleri temiz Colab defteri, testler, deney planı ve açık sonuçlar bulunur. Yüzdeler farklı görev ve kontrol koşullarına aittir.
 
+### Kalıcı hafızayı nasıl ölçüyoruz?
+
+TEST013’te geçici izler kaldırıldığında kalıcı kapı çalışmaya devam ediyor. Resmî koşu sonrası ek denetimde tam tersleme görevini aynı ağda iki kez okuduk. Kapı açıkken doğruluk %82,51, kapı nötrken %15,52 oldu. Ayrı bir eğitim kolundaki %22,31, bu müdahalenin kontrolü olarak kullanılamaz. [Ayrıntılar ve dört çapraz okuma](deneyler/TEST013/REV2/SONUC.md)
+
+Eski temel görev korunurken aynı girdilere farklı cevaplar gerektiren iki kuraldan biri güçlendi, diğeri zayıfladı. İki kuralı aynı anda saklamak ve doğru olanı dışarıdan ipucu almadan seçmek ayrı araştırma soruları.
+
 ### Tekrarlanabilirlik ve gizlilik
 
-TEST001 ve TEST002 için bağımsız çalışma yolları vardır. TEST003–010’un birim testleri yapay verilerle çalışır. Bu deneylerin özgün koşuları doğrulanmış önceki arşivleri gerektirir. TEST009 REV2 ve TEST010 açık defterleri arşivsiz olarak yayımlanan sayıları denetler. Özel Drive bağlantıları, öğrenci ağırlıkları, ham deneyim bankaları ve oturum kayıtları yayımlanmaz.
+TEST001 ve TEST002 için bağımsız çalışma yolları vardır. TEST003–013’ün birim testleri yapay verilerle çalışır. Özgün koşular doğrulanmış önceki arşivleri gerektirir. TEST009 REV2 ve TEST010–013 açık defterleri toplu sonuçları arşivsiz denetler. TEST013 defterinde ayrıca üretilmiş verilerle küçük bir deney çalışır. Özel bağlantılar, öğrenci ağırlıkları, deneyim bankaları ve oturum kayıtları yayımlanmaz.
 
 <!-- QHM:TEST001:BASLA -->
 ## TEST001

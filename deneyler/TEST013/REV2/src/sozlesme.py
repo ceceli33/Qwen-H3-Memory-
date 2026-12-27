@@ -1,0 +1,20 @@
+"""Son sınamadan önce kilitlenen karar sözleşmesi. Sonuç görüldükten sonra değişmez; değişirse deney kimliği değişir."""
+SOZLESME = {
+    "surum": "TEST013 REV2",
+    "devam_kosulu": "Kaydedilmiş okur dönüşümleri ve ham olaylarla ayrı süreçte tam son durum özeti, canlı ve izsiz paneller, ayrık ve sürekli izler eşleşmeli.",
+    "dogrulama": "Yapı değişimini yalnız öneriden sonra gelen deneyimle sına. Dış kontrolleri özerk öğrencilerden ayrı yorumla.",
+    "bagimsiz_birim": "köken (431, 719, 1013). Dünya A/B ve iki zamanlama eşli tekrardır. Ortalama sırası: eşli fark, zamanlama, dünya, köken.",
+    "ortak_sinir": {"eski_gorev": -2.0, "odul": -0.02, "olum": 0.5, "olumlu_koken": 2},
+    "A": {"soru": "gürültü önce başlamışken gelen gerçek kural değişiminden 320 tur sonra, görülmemiş örneklerde yeni kural doğruluğu", "aday": "KAPI", "kontrol": "GUVEN", "en_az_fark": 2.0, "sabit_gurultu": -1.0,
+          "basit": ["DONUSSUZ", "ODUL", "SUREKLI"], "not": "Üstünlük ancak üç basit rakibin her birine karşı da +2 sağlanırsa yazılır. KAPI_TANIKSIZ aynı öğrencinin tanık ağı kapatılmış halidir. capraz ve capraz_60, tasarımın en zayıf noktasını çürütmek için kurulmuş, hükme girmeyen akışlardır. KAHIN değişim anını, CIZELGE kolları alarm anını dışarıdan alır; aday değildir."},
+    "B": {"soru": "uzun eski görevden sonra nadir görevin ilk 16 turunda doğruluk; 256 hücre tavanı", "aday": "KANIT", "kontroller": ["DEGISIMSIZ", "RAST_ESIT", "KUCUK"], "en_az_fark": 2.0,
+          "not": "RAST_ESIT aynı anda aynı sayıda değişimi, aynı tür menüsünden rastgele yapar. KUCUK kendi takvimiyle en küçük ağırlığı TEST012 tipi hücreyle değiştirir. TUR_ESIT dış denetimdir: öneri anındaki türleri kullanır ve merkezleri rastgele seçer. Sonraki öğrenme yolları ayrışabileceği için tek başına nedensellik kanıtı sayılmaz ve hükme girmez, ama rapor bunu ilk sayfada yazar."},
+    "B_EK": {"soru": "aynı ölçüm, 32 ek yer (288 tavan)", "aday": "KANIT_288", "kontroller": ["DEGISIMSIZ", "RAST_288", "KUCUK_288"], "en_az_fark": 2.0},
+    "C": {"soru": "geçici terslenmeden sonra uzun eski görevin sonunda izsiz yeni görev doğruluğu", "aday": "GERIYE", "kontroller": ["DOGRUDAN", "ODUL", "SECILMIS"], "en_az_fark": 2.0, "zararsiz": -1.0, "zararsiz_akis": ["DUZ", "KAL", "TEHLIKE"],
+          "not": "ODUL_ESIT ve RASTGELE yazım sayısını SECILMIS'ten alır; dış kontroldür."},
+    "C_KALICI": {"soru": "değişim kalıcıysa izsiz hafıza yeni kuralı taşıyor mu (ikincil, eski görev, ödül ve ölüm sınırları her iki akışa ayrı uygulanır)", "aday": "GERIYE", "kontroller": ["DOGRUDAN", "ODUL", "SECILMIS"], "akislar": ["KAL", "TEHLIKE"], "en_az_fark": 2.0},
+    "Y": {"soru": "aynı öğrenci bütün yaşam dizisinden geçince nadir dönüşün ilk 16 turunda doğruluk", "aday": "BIRLESIK", "kontrol": "YALIN", "en_az_fark": 2.0, "bozma": -1.0,
+          "not": "Bozma sınırı: birleşik öğrenci, tek mekanizması kapatılmış kopyalarının hiçbirinden ortalama 1 puandan fazla geri kalmamalı."},
+    "DEVAM": {"ayrik_fark": 0, "surekli_fark": 1e-9, "en_az_tur": 256, "not": "Her kökenin her dünyasında üç gerçek kesme, ayrıca yaşanırsa tanık ağ varken bir kesme; ayrı Python süreci."},
+    "karar": "desteklendi: birincil ölçütler ve sınırlar tutar, en az iki kökende yön olumlu. olumsuz: birincil hedef ne ortalamada ne de herhangi bir köken çıkarılınca tutar. belirsiz: diğer durumlar. geçersiz: veri akışı veya devam denetimi bozuk.",
+}
