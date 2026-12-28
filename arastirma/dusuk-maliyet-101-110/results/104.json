@@ -1,0 +1,66 @@
+[
+  {
+    "root": 8701,
+    "steps": 1024,
+    "active": 0.53125,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+  },
+  {
+    "root": 8702,
+    "steps": 1024,
+    "active": 0.5,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+  },
+  {
+    "root": 8703,
+    "steps": 1024,
+    "active": 0.515625,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+  },
+  {
+    "root": 8704,
+    "steps": 1024,
+    "active": 0.46875,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+  },
+  {
+    "root": 8705,
+    "steps": 1024,
+    "active": 0.46875,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+  },
+  {
+    "root": 8706,
+    "steps": 1024,
+    "active": 0.40625,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+  },
+  {
+    "root": 8707,
+    "steps": 1024,
+    "active": 0.453125,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+  },
+  {
+    "root": 8708,
+    "steps": 1024,
+    "active": 0.453125,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+  }
+]

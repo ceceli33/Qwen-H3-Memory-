@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="548" viewBox="0 0 1000 548" role="img"><title>Kazanç hangi görevlerde görüldü?</title><desc>T28 + QHM ile T28 arasındaki su bulma farkı   ·   Yüzde puan   ·   Sıfır çizgisi eşitliği gösterir</desc><g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="0.00" y="0.00" width="1000.00" height="548.00" rx="16" fill="#f6fafc"/>
+<text x="32" y="36" fill="#007962" font-size="16" font-weight="700" text-anchor="start">QHM 110    /    02    /    GÖREVLER</text>
+<text x="968" y="36" fill="#415d70" font-size="16" font-weight="700" text-anchor="end">AVUL T40     •     CPU</text>
+<text x="32" y="78" fill="#112c42" font-size="29" font-weight="700" text-anchor="start">Kazanç hangi görevlerde görüldü?</text>
+<text x="32" y="111" fill="#415d70" font-size="18" font-weight="400" text-anchor="start">T28 + QHM ile T28 arasındaki su bulma farkı   ·   Yüzde puan   ·   Sıfır çizgisi eşitliği gösterir</text>
+<path d="M220.00 159.00L220.00 488.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="220" y="145" fill="#415d70" font-size="16" font-weight="400" text-anchor="middle">-1</text>
+<path d="M332.00 159.00L332.00 488.00" fill="none" stroke="#112c42" stroke-width="2" stroke-dasharray="none"/>
+<text x="332" y="145" fill="#415d70" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M444.00 159.00L444.00 488.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="444" y="145" fill="#415d70" font-size="16" font-weight="400" text-anchor="middle">+1</text>
+<path d="M556.00 159.00L556.00 488.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="556" y="145" fill="#415d70" font-size="16" font-weight="400" text-anchor="middle">+2</text>
+<path d="M668.00 159.00L668.00 488.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="668" y="145" fill="#415d70" font-size="16" font-weight="400" text-anchor="middle">+3</text>
+<path d="M780.00 159.00L780.00 488.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="780" y="145" fill="#415d70" font-size="16" font-weight="400" text-anchor="middle">+4</text>
+<text x="870" y="145" fill="#007962" font-size="18" font-weight="700" text-anchor="end">A</text>
+<text x="962" y="145" fill="#295fba" font-size="18" font-weight="700" text-anchor="end">B</text>
+<text x="32" y="186" fill="#112c42" font-size="19" font-weight="700" text-anchor="start">Karma</text>
+<path d="M332.00 173.00L751.73 173.00" fill="none" stroke="#007962" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="751.73" cy="173.00" r="5" fill="#007962"/>
+<text x="870" y="186" fill="#007962" font-size="18" font-weight="700" text-anchor="end">+3,75</text>
+<path d="M332.00 187.00L746.94 187.00" fill="none" stroke="#295fba" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="746.94" cy="187.00" r="5" fill="#295fba"/>
+<text x="962" y="186" fill="#295fba" font-size="18" font-weight="700" text-anchor="end">+3,70</text>
+<text x="32" y="234" fill="#112c42" font-size="19" font-weight="700" text-anchor="start">Zayıf ek ilişki</text>
+<path d="M332.00 221.00L699.77 221.00" fill="none" stroke="#007962" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="699.77" cy="221.00" r="5" fill="#007962"/>
+<text x="870" y="234" fill="#007962" font-size="18" font-weight="700" text-anchor="end">+3,28</text>
+<path d="M332.00 235.00L753.78 235.00" fill="none" stroke="#295fba" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="753.78" cy="235.00" r="5" fill="#295fba"/>
+<text x="962" y="234" fill="#295fba" font-size="18" font-weight="700" text-anchor="end">+3,77</text>
+<text x="32" y="282" fill="#112c42" font-size="19" font-weight="700" text-anchor="start">Güçlü ek ilişki</text>
+<path d="M332.00 269.00L374.38 269.00" fill="none" stroke="#007962" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="374.38" cy="269.00" r="5" fill="#007962"/>
+<text x="870" y="282" fill="#007962" font-size="18" font-weight="700" text-anchor="end">+0,38</text>
+<path d="M332.00 283.00L351.82 283.00" fill="none" stroke="#295fba" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="351.82" cy="283.00" r="5" fill="#295fba"/>
+<text x="962" y="282" fill="#295fba" font-size="18" font-weight="700" text-anchor="end">+0,18</text>
+<text x="32" y="330" fill="#112c42" font-size="19" font-weight="700" text-anchor="start">Sabit</text>
+<path d="M332.00 317.00L344.30 317.00" fill="none" stroke="#007962" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="344.30" cy="317.00" r="5" fill="#007962"/>
+<text x="870" y="330" fill="#007962" font-size="18" font-weight="700" text-anchor="end">+0,11</text>
+<path d="M332.00 331.00L341.57 331.00" fill="none" stroke="#295fba" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="341.57" cy="331.00" r="5" fill="#295fba"/>
+<text x="962" y="330" fill="#295fba" font-size="18" font-weight="700" text-anchor="end">+0,09</text>
+<text x="32" y="378" fill="#112c42" font-size="19" font-weight="700" text-anchor="start">Önceki ilişkiler</text>
+<path d="M332.00 365.00L352.51 365.00" fill="none" stroke="#007962" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="352.51" cy="365.00" r="5" fill="#007962"/>
+<text x="870" y="378" fill="#007962" font-size="18" font-weight="700" text-anchor="end">+0,18</text>
+<path d="M332.00 379.00L319.70 379.00" fill="none" stroke="#295fba" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="319.70" cy="379.00" r="5" fill="#295fba"/>
+<text x="962" y="378" fill="#295fba" font-size="18" font-weight="700" text-anchor="end">−0,11</text>
+<text x="32" y="426" fill="#112c42" font-size="19" font-weight="700" text-anchor="start">Eşit gürültü</text>
+<path d="M332.00 413.00L326.53 413.00" fill="none" stroke="#007962" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="326.53" cy="413.00" r="5" fill="#007962"/>
+<text x="870" y="426" fill="#007962" font-size="18" font-weight="700" text-anchor="end">−0,05</text>
+<path d="M332.00 427.00L341.57 427.00" fill="none" stroke="#295fba" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="341.57" cy="427.00" r="5" fill="#295fba"/>
+<text x="962" y="426" fill="#295fba" font-size="18" font-weight="700" text-anchor="end">+0,09</text>
+<text x="32" y="474" fill="#112c42" font-size="19" font-weight="700" text-anchor="start">Yanlı gürültü</text>
+<path d="M332.00 461.00L336.10 461.00" fill="none" stroke="#007962" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="336.10" cy="461.00" r="5" fill="#007962"/>
+<text x="870" y="474" fill="#007962" font-size="18" font-weight="700" text-anchor="end">+0,04</text>
+<path d="M332.00 475.00L327.90 475.00" fill="none" stroke="#295fba" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="327.90" cy="475.00" r="5" fill="#295fba"/>
+<text x="962" y="474" fill="#295fba" font-size="18" font-weight="700" text-anchor="end">−0,04</text>
+<path d="M32.00 495.00L968.00 495.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="42.00" cy="520.00" r="6" fill="#007962"/>
+<text x="58" y="526" fill="#415d70" font-size="18" font-weight="400" text-anchor="start">A kümesi</text>
+<circle cx="202.00" cy="520.00" r="6" fill="#295fba"/>
+<text x="218" y="526" fill="#415d70" font-size="18" font-weight="400" text-anchor="start">B kümesi</text>
+<text x="966" y="526" fill="#415d70" font-size="16" font-weight="400" text-anchor="end">Pozitif değer QHM ile daha fazla su bulunduğunu gösterir.</text>
+</g></svg>

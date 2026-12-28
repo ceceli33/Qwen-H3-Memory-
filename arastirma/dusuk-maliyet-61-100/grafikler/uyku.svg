@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="355" viewBox="0 0 1000 355" role="img"><title>Tahmin hesabı ne kadar azaldı?</title><desc>48 dünya   ·   A → B → C → A → B → C   ·   Her turda girişlerin ortalama %6,25’i yenileniyor.</desc><g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="0.00" y="0.00" width="1000.00" height="355.00" rx="16" fill="#f6fafc"/>
+<text x="32" y="36" fill="#007962" font-size="16" font-weight="700" text-anchor="start">QHM 100    /    01    /    UYKU</text>
+<text x="968" y="36" fill="#415d70" font-size="16" font-weight="700" text-anchor="end">256 GRUP     •     CPU</text>
+<text x="32" y="78" fill="#112c42" font-size="29" font-weight="700" text-anchor="start">Tahmin hesabı ne kadar azaldı?</text>
+<text x="32" y="111" fill="#415d70" font-size="18" font-weight="400" text-anchor="start">48 dünya   ·   A → B → C → A → B → C   ·   Her turda girişlerin ortalama %6,25’i yenileniyor.</text>
+<text x="32" y="167" fill="#112c42" font-size="21" font-weight="700" text-anchor="start">Tam hesap</text>
+<rect x="220.00" y="145.00" width="537.00" height="30.00" rx="4" fill="#e0e9ef"/>
+<rect x="220.00" y="145.00" width="537.00" height="30.00" rx="4" fill="#295fba"/>
+<text x="968" y="168" fill="#295fba" font-size="23" font-weight="700" text-anchor="end">15.728.640</text>
+<text x="32" y="227" fill="#112c42" font-size="21" font-weight="700" text-anchor="start">Olaylı hesap</text>
+<rect x="220.00" y="205.00" width="537.00" height="30.00" rx="4" fill="#e0e9ef"/>
+<rect x="220.00" y="205.00" width="34.06" height="30.00" rx="4" fill="#007962"/>
+<text x="968" y="228" fill="#007962" font-size="23" font-weight="700" text-anchor="end">997.660</text>
+<path d="M32.00 262.00L968.00 262.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="32" y="305" fill="#007962" font-size="30" font-weight="700" text-anchor="start">%93,66</text>
+<text x="32" y="333" fill="#415d70" font-size="17" font-weight="400" text-anchor="start">daha az tahmin çağrısı</text>
+<text x="372" y="305" fill="#112c42" font-size="30" font-weight="700" text-anchor="start">%83,57</text>
+<text x="372" y="333" fill="#415d70" font-size="17" font-weight="400" text-anchor="start">etkinliksiz grup-tur</text>
+<text x="704" y="305" fill="#112c42" font-size="30" font-weight="700" text-anchor="start">67.330</text>
+<text x="704" y="333" fill="#415d70" font-size="17" font-weight="400" text-anchor="start">iki yöntemde de ek yoklama</text>
+</g></svg>

@@ -1,0 +1,15 @@
+core.c: OK
+red90.c: OK
+retain90.c: OK
+route90.c: OK
+study.c: OK
+local.h: OK
+ARAMA90.md: OK
+KORUMA90.md: OK
+PLAN90.md: OK
+RED90.md: OK
+cpu.awk: OK
+paired.awk: OK
+summary.awk: OK
+verdict.awk: OK
+execute.sh: OK

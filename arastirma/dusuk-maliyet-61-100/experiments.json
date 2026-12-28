@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "series": "QHM CPU",
+  "synthetic": true,
+  "verify": "sh verify_all.sh",
+  "run": "sh run_all.sh",
+  "figures": "python3 grafikler/uret.py",
+  "packages": [
+    {
+      "first": 61,
+      "last": 70,
+      "run": "sh run_all.sh 61-70",
+      "paths": {
+        "guide": "61-70/README.md",
+        "plan": "61-70/PLAN70.md",
+        "report": "61-70/SONUC.md",
+        "audit": "61-70/RED70.md",
+        "notebook": "61-70/QHM_70_CPU.ipynb",
+        "direct": "61-70/final01",
+        "notebook_replay": "61-70/final02",
+        "program": "61-70/execute.sh",
+        "extra": "61-70/extra/run.sh"
+      },
+      "reference_csv": [
+        "61-70/final01/raw1.csv",
+        "61-70/final01/raw2.csv"
+      ]
+    },
+    {
+      "first": 71,
+      "last": 80,
+      "run": "sh run_all.sh 71-80",
+      "paths": {
+        "guide": "71-80/README.md",
+        "plan": "71-80/PLAN80.md",
+        "report": "71-80/SONUC.md",
+        "audit": "71-80/RED80.md",
+        "notebook": "71-80/QHM_80_CPU.ipynb",
+        "direct": "71-80/final01",
+        "notebook_replay": "71-80/final02",
+        "program": "71-80/execute.sh",
+        "extra": "71-80/extra/run.sh"
+      },
+      "reference_csv": [
+        "71-80/final01/raw1.csv",
+        "71-80/final01/raw2.csv"
+      ]
+    },
+    {
+      "first": 81,
+      "last": 90,
+      "run": "sh run_all.sh 81-90",
+      "paths": {
+        "guide": "81-90/README.md",
+        "plan": "81-90/PLAN90.md",
+        "report": "81-90/SONUC.md",
+        "audit": "81-90/RED90.md",
+        "notebook": "81-90/QHM_90_CPU.ipynb",
+        "direct": "81-90/final01",
+        "notebook_replay": "81-90/final02",
+        "program": "81-90/execute.sh",
+        "extra": "81-90/extra/run.sh"
+      },
+      "reference_csv": [
+        "81-90/final01/raw1.csv",
+        "81-90/final01/raw2.csv"
+      ]
+    },
+    {
+      "first": 91,
+      "last": 100,
+      "run": "sh run_all.sh 91-100",
+      "paths": {
+        "guide": "91-100/README.md",
+        "plan": "91-100/PLAN100.md",
+        "report": "91-100/SONUC.md",
+        "audit": "91-100/RED100.md",
+        "notebook": "91-100/QHM_100_CPU.ipynb",
+        "direct": "91-100/final01",
+        "notebook_replay": "91-100/final02",
+        "program": "91-100/execute.sh",
+        "extra": "91-100/extra/run.sh"
+      },
+      "reference_csv": [
+        "91-100/final01/raw1.csv",
+        "91-100/final01/raw2.csv"
+      ]
+    }
+  ]
+}

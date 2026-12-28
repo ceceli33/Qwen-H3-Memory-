@@ -1,0 +1,16 @@
+check.c: OK
+core.c: OK
+grow80.c: OK
+red80.c: OK
+study.c: OK
+window80.c: OK
+learn.h: OK
+PENCERE80.md: OK
+PLAN80.md: OK
+RED80.md: OK
+YAPI80.md: OK
+cpu.awk: OK
+paired.awk: OK
+summary.awk: OK
+verdict.awk: OK
+execute.sh: OK

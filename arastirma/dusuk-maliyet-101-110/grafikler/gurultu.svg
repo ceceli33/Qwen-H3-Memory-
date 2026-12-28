@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="376" viewBox="0 0 1000 376" role="img"><title>Yardımcı ne zaman fazla devreye girdi?</title><desc>En az bir kaynak puanının değiştiği adımların oranı   ·   İki kaynağın ödül olasılığı aynı</desc><g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="0.00" y="0.00" width="1000.00" height="376.00" rx="16" fill="#f6fafc"/>
+<text x="32" y="36" fill="#007962" font-size="16" font-weight="700" text-anchor="start">QHM 110    /    03    /    GÜRÜLTÜ</text>
+<text x="968" y="36" fill="#415d70" font-size="16" font-weight="700" text-anchor="end">AVUL T40     •     CPU</text>
+<text x="32" y="78" fill="#112c42" font-size="29" font-weight="700" text-anchor="start">Yardımcı ne zaman fazla devreye girdi?</text>
+<text x="32" y="111" fill="#415d70" font-size="18" font-weight="400" text-anchor="start">En az bir kaynak puanının değiştiği adımların oranı   ·   İki kaynağın ödül olasılığı aynı</text>
+<path d="M252.00 165.00L252.00 312.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="252" y="151" fill="#415d70" font-size="17" font-weight="400" text-anchor="middle">%0</text>
+<path d="M402.00 165.00L402.00 312.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="402" y="151" fill="#415d70" font-size="17" font-weight="400" text-anchor="middle">%5</text>
+<path d="M552.00 165.00L552.00 312.00" fill="none" stroke="#b74722" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="552" y="151" fill="#b74722" font-size="17" font-weight="700" text-anchor="middle">%10 sınırı</text>
+<path d="M702.00 165.00L702.00 312.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="702" y="151" fill="#415d70" font-size="17" font-weight="400" text-anchor="middle">%15</text>
+<path d="M852.00 165.00L852.00 312.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="852" y="151" fill="#415d70" font-size="17" font-weight="400" text-anchor="middle">%20</text>
+<text x="32" y="202" fill="#112c42" font-size="21" font-weight="700" text-anchor="start">Eşit gürültü</text>
+<text x="32" y="226" fill="#415d70" font-size="17" font-weight="400" text-anchor="start">%50 su olasılığı</text>
+<rect x="252.00" y="178.00" width="134.77" height="18.00" rx="3" fill="#007962"/>
+<text x="398.765625" y="193" fill="#007962" font-size="18" font-weight="700" text-anchor="start">%4,49</text>
+<rect x="252.00" y="208.00" width="158.20" height="18.00" rx="3" fill="#295fba"/>
+<text x="422.203125" y="223" fill="#295fba" font-size="18" font-weight="700" text-anchor="start">%5,27</text>
+<text x="32" y="280" fill="#112c42" font-size="21" font-weight="700" text-anchor="start">Yanlı gürültü</text>
+<text x="32" y="304" fill="#415d70" font-size="17" font-weight="400" text-anchor="start">%80 su olasılığı</text>
+<rect x="252.00" y="256.00" width="503.91" height="18.00" rx="3" fill="#007962"/>
+<text x="767.90625" y="271" fill="#007962" font-size="18" font-weight="700" text-anchor="start">%16,80</text>
+<rect x="252.00" y="286.00" width="439.45" height="18.00" rx="3" fill="#295fba"/>
+<text x="703.453125" y="301" fill="#295fba" font-size="18" font-weight="700" text-anchor="start">%14,65</text>
+<path d="M32.00 325.00L968.00 325.00" fill="none" stroke="#d9e4ea" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="42.00" cy="350.00" r="6" fill="#007962"/>
+<text x="58" y="356" fill="#415d70" font-size="18" font-weight="400" text-anchor="start">A kümesi</text>
+<circle cx="202.00" cy="350.00" r="6" fill="#295fba"/>
+<text x="218" y="356" fill="#415d70" font-size="18" font-weight="400" text-anchor="start">B kümesi</text>
+<text x="966" y="356" fill="#b74722" font-size="18" font-weight="700" text-anchor="end">Yanlı gürültüde iki küme de sınırı aştı.</text>
+</g></svg>

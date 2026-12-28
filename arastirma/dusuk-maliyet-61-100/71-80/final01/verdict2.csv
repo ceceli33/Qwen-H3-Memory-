@@ -1,0 +1,12 @@
+test,value,threshold,decision
+pair_exact_pct,97.5301,80,PASS
+pair_joint_min_lower,3.26135,0,PASS
+pair_two_sides_min_lower,3.94843,0,PASS
+pair_vs_single_lower,1.83643,0,PASS
+pair_vs_split_lower,0.512526,0,PASS
+pair_window_min_lower,-0.00740281,0,FAIL
+hidden_target_within_1pp,0.9753,0,PASS
+guard_none_pp,-0.00197093,-0.1,PASS
+guard_shrink_pp,-0.105667,-0.1,FAIL
+guard_shift_lower,0.960586,0,PASS
+give_ns_over_guard_ns,0.248936,1,FAIL
