@@ -1,6 +1,19 @@
 # Qwen-H3-Memory-
 
-**Qwen-H3-Memory, [Dibekgoz](https://github.com/ceceli33/Dibekgoz) ajan eğitimi araştırmamızın bir yan kolu ve laboratuvarımızın ikinci deney koludur.** Bu çalışma aslında Dibekgoz’un kendi sayfasında yer alacaktı. Ana öğrenciyi korumak ve iki kolun deney kayıtlarının karışmasını önlemek için ayrı bir depo açtık.
+## Çalışma kitabı · Bölüm 1 tamamlandı
+
+**01–110 · 28 Aralık 2026** · [Bölüm özeti ve doğrulama](BOLUM_1.md) · [Sabit arşiv](https://github.com/ceceli33/Qwen-H3-Memory-/tree/53fcd47f9bee5c6f096d0bea3c8cfd983c3e594b/arastirma) · [Birleştirme kaydı #1](https://github.com/ceceli33/Qwen-H3-Memory-/pull/1)
+
+**Bir sinir grubu ne zaman yardım istemeli, ne zaman eski bilgiyi çağırmalı, ne zaman beklemeli?** İlk bölümde küçük grupların bu kararları geçmiş sonuçlarından nasıl öğrenebileceğini araştırdık. Son adımda beş girişli bir nöronu AVUL’un su arayan öğrencisine bağladık.
+
+| Ne kazandık? | Hangi koşulda? |
+|---|---|
+| [Birbirinden öğrenen gruplar](https://github.com/ceceli33/Qwen-H3-Memory-/blob/53fcd47f9bee5c6f096d0bea3c8cfd983c3e594b/arastirma/dusuk-maliyet-61-100/71-80/SONUC.md) | İki grup soru ve yanıt seçmeyi birlikte öğrendi. Sabit ilişkide doğruluk %75,01’den %79,08’e çıktı. |
+| [Gereksiz hesabı durdurma](https://github.com/ceceli33/Qwen-H3-Memory-/blob/53fcd47f9bee5c6f096d0bea3c8cfd983c3e594b/arastirma/dusuk-maliyet-61-100/91-100/SONUC.md) | 256 grupta girişlerin %6,25’i yenilenirken tahmin çağrıları %93,66 azaldı. İşlemci hızlanması 1,30× oldu. |
+| [Eski beceriyi hatırlama](https://github.com/ceceli33/Qwen-H3-Memory-/blob/53fcd47f9bee5c6f096d0bea3c8cfd983c3e594b/arastirma/dusuk-maliyet-61-100/91-100/BECERI100.md) | Üç beceriye dönüşte ilk 64 turun doğruluğu yedeksiz %82,84, iki yedekle %99,21 oldu. |
+| [AVUL’a aktarım](https://github.com/ceceli33/Qwen-H3-Memory-/blob/53fcd47f9bee5c6f096d0bea3c8cfd983c3e594b/arastirma/dusuk-maliyet-101-110/QHM_110_SONUC.md) | Karma görevde su bulma oranı iki ayrı dünya kümesinde 3,75 ve 3,70 yüzde puan arttı. Oylamasız yardımcı da benzer sonuç verdi. |
+
+**Bölümün kararı.** Yardımcı yarar gösterdi. Beşli oylamanın ek katkısı kanıtlanamadı ve yanlı gürültüde yardımcı fazla devreye girdi. AVUL’un kabul edilmiş öğrencisi T28 korundu. Bu bölümün 110 aşaması sabit [`53fcd47f9bee`](https://github.com/ceceli33/Qwen-H3-Memory-/commit/53fcd47f9bee5c6f096d0bea3c8cfd983c3e594b) kaydından izlenebilir.
 
 ## Düşük maliyetli öğrenme · 01–110
 
@@ -164,6 +177,12 @@ Kod: [QHM_TEST001_T4.py](deneyler/TEST001/72faff340e7c14cd/K0001-d210f85a/QHM_TE
 
 Kısıtlar: küçük sentetik panel, üç tohum, işletimsel eşikler. Biyolojik iddia yoktur.
 <!-- QHM:TEST001:BITIR -->
+
+## Aynı çalışmanın üç parçası
+
+[Dibekgöz](https://github.com/ceceli33/Dibekgoz) ajanın hangi ihtiyacı karşılayamadığını davranışlarından araştırıyor. **Qwen-H3-Memory** bu ihtiyaca göre bellek ve bağlantı seçimini, [AVUL](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-) ise kararın sınırlı geri bildirimle nasıl iyileşebildiğini sınıyor. İlk bölümde ortak sınamamız, iki kaynaktan yalnızca seçtiğinin sonucunu gören bir öğrencinin su bulma göreviydi.
+
+[Çalışma kitabı · Bölüm 1](BOLUM_1.md) · [AVUL T40 sonuçları](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/effcac465f4471be2ae4c99c35ffe1689d971c8d/deneyler/5A/SONUC.md) · [QHM 101–110 karşılaştırması](https://github.com/ceceli33/Qwen-H3-Memory-/blob/53fcd47f9bee5c6f096d0bea3c8cfd983c3e594b/arastirma/dusuk-maliyet-101-110/QHM_110_SONUC.md)
 
 ## Lisans
 
