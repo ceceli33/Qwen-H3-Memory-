@@ -1,0 +1,16 @@
+core.c: OK
+red100.c: OK
+skills100.c: OK
+sleep100.c: OK
+study.c: OK
+engine.h: OK
+BECERI100.md: OK
+PLAN100.md: OK
+RED100.md: OK
+UYKU100.md: OK
+cpu.awk: OK
+paired.awk: OK
+sleep.awk: OK
+summary.awk: OK
+verdict.awk: OK
+execute.sh: OK

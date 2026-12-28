@@ -1,0 +1,17 @@
+check.c: OK
+core.c: OK
+forget70.c: OK
+need70.c: OK
+red70.c: OK
+study.c: OK
+local.h: OK
+trace.h: OK
+IHTIYAC70.md: OK
+PLAN70.md: OK
+RED70.md: OK
+UNUTMA70.md: OK
+cpu.awk: OK
+paired.awk: OK
+summary.awk: OK
+verdict.awk: OK
+execute.sh: OK

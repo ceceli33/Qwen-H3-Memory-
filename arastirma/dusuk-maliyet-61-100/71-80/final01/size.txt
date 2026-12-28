@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+   4273	      0	      0	   4273	   10b1	final01/bin/core.o

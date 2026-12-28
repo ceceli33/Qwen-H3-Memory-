@@ -1,0 +1,9 @@
+# QHM 71–80 | Ana deney protokolü
+
+Bağımsız sentetik CPU çalışması. 80501–80524 pilotu sonrası seçildi. İki ayrı ana küme 71810001–71810128 ve 72810001–72810128. Her biri 128 başlangıç × 7 eşli senaryo × 19 yöntem × iki yön. Her örnekte 4.096 öğrenme turu, ardından 1.536 ölçüm turu. Öğrenme frozen ve split dışında ölçümde sürer. Eşlerin yönleri ve aynı başlangıcı paylaşan sahneler bağımsız örnek sayılmaz. Pilotlar ve ayrı tanı deneyleri bunlara eklenmez.
+
+Öncelik pair ortamında değişiyor olabilen yerel işaretleri bulmak. Joint için ölçüm turlarının %80’inden fazlasında iki gizli gecikme doğru olmalı. Kendine yeterli yerel kestiriciye göre iki yön de iyileşmeli, yalnız soran, yalnız veren ve tek gecikme öğrenen kontroller aşılmalı. Etki birimi dört çıktının toplam doğruluğunda yüzde puan. Her kümede dünya bazında eşli farkın ortalaması ±1,96 standart hata. Karşılaştırmanın alt ucu sıfırın üzerindeyse olumlu. Çoklu test düzeltmesi yok, aralıklar betimleyici. Diğer sahneler, maliyet ve ek kontroller keşif amaçlı.
+
+İkinci ölçütler her iki kümede ayrı okunur. Dondurulmuş ortak eğitim aynı süreli iki aşamalı eğitimi, uyarlanan pencere üç sabit seçeneği de geçiyor mu? Tahmini imkânsız hidden ortamında hedefleme %50’ye 1 puandan yakın mı? Guard kaybı hiç yardım olmayan ve yardımın ortadan kalktığı koşullarda ayrı ayrı 0,1 puandan az mı? Değişimden sonra guard yerelin üstünde mi? Aynı mesaj sınırında guard, give kolundan daha az işlemci süresi kullanıyor mu? Süre makineye göre değişir. Bu sınırlar evrensel kabul ölçüsü değildir. Bilimsel başarısızlık bir sonraki aşamayı engellemez. Kaynak, işlem veya bütünlük hatası zinciri durdurur.
+
+Kilit dosyaları yerel bütünlük kaydıdır, dışarıda zaman damgalı bir ön kayıt yoktur. Ayrı tanı sonuçları ana koşudan önce görüldü. Önceki büyük ağın veya eğitilmiş modelin parçası bu çalışmada çalıştırılmadı.

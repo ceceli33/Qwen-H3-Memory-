@@ -1,0 +1,3 @@
+# 90 ek kontrolü
+
+Ana iki kümede 6.144 öğrenicinin 6.108’i 64 seçti. En sık eşik 33 oldu. Dolayısıyla bu iki küme burada geliştirme verisidir. 83910001–83910064 bağımsız başlangıçlarında yalnız 64 grupta kişi başına ayrı kalibrasyonu herkes için aynı 64 gözlemde 33 altı, aynı 64 gözlemde 32 altı, komşu numaralı öğrenicinin eşiği ve eski 16 gözlemde 8 altı ile karşılaştır. Adres defteri ve geri dönüş koşulları aynı kalır. Birincil karşılaştırma bireysel eksi ortak 33 doğruluk farkıdır. Yaklaşık %95 aralıklar dünya bazında eşleştirilir. Eşitlik testi yapılmayacak. Ortak kural tek tek kalibrasyon gerektirmez, ilk seçimi ön araştırmaya dayanır.

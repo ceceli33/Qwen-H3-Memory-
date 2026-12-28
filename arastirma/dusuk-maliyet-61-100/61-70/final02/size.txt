@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+   7463	      0	      0	   7463	   1d27	results/bin/core.o
