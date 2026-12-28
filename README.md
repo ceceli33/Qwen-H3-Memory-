@@ -2,13 +2,51 @@
 
 **Qwen-H3-Memory, [Dibekgoz](https://github.com/ceceli33/Dibekgoz) ajan eğitimi araştırmamızın bir yan kolu ve laboratuvarımızın ikinci deney koludur.** Bu çalışma aslında Dibekgoz’un kendi sayfasında yer alacaktı. Ana öğrenciyi korumak ve iki kolun deney kayıtlarının karışmasını önlemek için ayrı bir depo açtık.
 
-## Düşük maliyetli öğrenme · 01–60
+## Düşük maliyetli öğrenme · 01–100
+
+[İlk 60 aşama](arastirma/dusuk-maliyet-01-60/README.md) · [61–100 araştırma arşivi](arastirma/dusuk-maliyet-61-100/README.md) · [Sonuç raporu](arastirma/dusuk-maliyet-61-100/91-100/SONUC.md) · [QHM 100’ü Colab’da aç](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/2610ff29b017cedb3f511d6fb25fbe9799e8244c/arastirma/dusuk-maliyet-61-100/91-100/QHM_100_CPU.ipynb)
+
+**Bir grup, eski becerisini korurken gereksiz hesapları atlayabilir mi?** 256 gruplu CPU deneyinde ağ, kaynağı değişmeyen grupların son tahminini sakladı. İlgili giriş veya geri bildirim değiştiğinde grup yeniden çalıştı. Bu sayede seyrek girişlerde tam hesapla aynı kararları ve öğrenme durumunu daha kısa sürede elde ettik.
+
+| Araştırma adımı | Temel bulgu |
+|---|---|
+| [61–70 · İhtiyacı keşfetme](arastirma/dusuk-maliyet-61-100/61-70/SONUC.md) | Güçlü yerel ipuçlarıyla ilk istekte doğru adrese ulaşma oranı %90,29 oldu. Dört çıkışın toplam doğruluğu %68,71’den %72,87’ye yükseldi. |
+| [71–80 · Karşılıklı öğrenme](arastirma/dusuk-maliyet-61-100/71-80/SONUC.md) | İki grup ne soracağını ve ne göndereceğini birlikte öğrendi. Sabit ilişkide doğruluk %75,01’den %79,08’e çıktı. |
+| [81–90 · Bağlantı seçimi](arastirma/dusuk-maliyet-61-100/81-90/SONUC.md) | 64 grupta arama sayısı sabitken kararı ilgili gruba bırakmak doğruluğu %83,96’dan %88,31’e taşıdı. Bir yedek bağlantıyla %90,08’e ulaşıldı. |
+| [91–100 · Uyku ve birleşik mimari](arastirma/dusuk-maliyet-61-100/91-100/SONUC.md) | Aynı ağda yerel öğrenmeyi, eski bağlantıları geri çağırmayı ve gereksiz hesapları atlamayı birlikte sınadık. |
+
+### 1 · Ağ ne kadar süre bekleyebildi?
+
+Girişlerin her tur ortalama %6,25’i yenilendiğinde tahmin çağrıları **%93,66 azaldı**. Grup ve tur çiftlerinin %83,57’sinde grup hesaplama, öğrenme, yanıt verme veya aracılık yapmadı. Bu deneyde “uyku” bu dört işin de durması anlamına geliyor.
+
+![Tam hesapta 15.728.640, olaylı hesapta 997.660 tahmin çağrısı yapıldı. Her iki yöntemde ayrıca 67.330 yoklama vardı.](arastirma/dusuk-maliyet-61-100/grafikler/uyku.svg)
+
+### 2 · İşlemci ne zaman hızlandı?
+
+Giriş değişimlerini bulmak ve çıkışları okumak da zaman alıyor. Altı yeni dünyada seyrek girişle **1,30× hızlanma** ölçtük. Aynı koşunun yerel defter tekrarında oran 1,44× oldu. Her tur tüm girişler yenilendiğinde tam hesap daha hızlıydı.
+
+![Yüzde 6,25, 25 ve 100 giriş yenilenmesinde ilk koşunun hız oranları sırasıyla 1,30, 1,13 ve 0,92. Tekrarda 1,44, 1,12 ve 0,91.](arastirma/dusuk-maliyet-61-100/grafikler/hiz.svg)
+
+### 3 · Eski beceri geri geldiğinde ne oldu?
+
+Ağ önce A, B ve C becerilerini öğrendi. Aynı sıra tekrarlandığında, değişen grupların her dönüşteki ilk 64 turunu ölçtük. Ortalama doğruluk iki yedekle **%99,21**, yedeksiz **%82,84** oldu. Dördüncü beceri eklendiğinde aynı bellek kapasitesi yetersiz kaldı.
+
+![A, B ve C tekrarlandığında iki yedekli gruplar yaklaşık yüzde 99 doğruluğa döndü. Yedeksiz gruplar yaklaşık yüzde 83’te kaldı.](arastirma/dusuk-maliyet-61-100/grafikler/bellek.svg)
+
+[Grafiklerin verileri ve tekrar adımları](arastirma/dusuk-maliyet-61-100/README.md) · [Grafik üretim kodu](arastirma/dusuk-maliyet-61-100/grafikler/uret.py) · [Kırmızı takım incelemesi](arastirma/dusuk-maliyet-61-100/91-100/RED100.md)
+
+Bu yan kol sentetik CPU görevlerini kapsıyor. Görevler ve ölçüler paketlere göre değişiyor. Sonuçlar Qwen, T40 veya enerji tüketimi için bir performans ölçümü sunmuyor.
+
+<details>
+<summary>01–60 · İlk altı paketin özeti ve defter bağlantısı</summary>
 
 [Altı CPU araştırma paketi](arastirma/dusuk-maliyet-01-60/README.md) · [Aşama dizini](arastirma/dusuk-maliyet-01-60/GECMIS.md) · [51–60 sonuçları](arastirma/dusuk-maliyet-01-60/51-60/SONUC.md) · [Colab 60](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/arastirma/dusuk-maliyet-01-60/51-60/QHM_60_CPU.ipynb)
 
 Ayrı araştırma kolunda eski hafızayı ne zaman susturacağımızı, uzak grupların birbirini nasıl bulduğunu ve hangi eşe önce başvurulacağını sınadık. 51–60'ta tekrarlanan ihtiyaç ve %85 güvenilir ipucuyla ilk isabet %76,72, rastgele seçimde %6,23 oldu. Her tur bağımsız seçilen hedefte öğrenen yöntem %6,30'a indi. Kural değişiminden sonra toparlanma hedefi iki kümeden birinde kaçtı.
 
 Bu deneyler sentetik CPU sınamalarıdır. Her paket plan, kod, ham veri, tekrar, kırmızı takım notları ve defter içerir. Ağırlık gerektirmez. Ana TEST serisinden ayrı tutulur.
+
+</details>
 
 ## Araştırmanın amacı
 
