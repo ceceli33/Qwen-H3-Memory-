@@ -2,7 +2,37 @@
 
 **Qwen-H3-Memory, [Dibekgoz](https://github.com/ceceli33/Dibekgoz) ajan eğitimi araştırmamızın bir yan kolu ve laboratuvarımızın ikinci deney koludur.** Bu çalışma aslında Dibekgoz’un kendi sayfasında yer alacaktı. Ana öğrenciyi korumak ve iki kolun deney kayıtlarının karışmasını önlemek için ayrı bir depo açtık.
 
-## Düşük maliyetli öğrenme · 01–100
+## Düşük maliyetli öğrenme · 01–110
+
+[01–60](arastirma/dusuk-maliyet-01-60/README.md) · [61–100](arastirma/dusuk-maliyet-61-100/README.md) · [101–110 deney paketi](arastirma/dusuk-maliyet-101-110/README.md) · [Sonuç raporu](arastirma/dusuk-maliyet-101-110/QHM_110_SONUC.md) · [QHM 110’u Colab’da aç](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/ffffde5c062fa97be8afd554da6cf5409821b5c1/arastirma/dusuk-maliyet-101-110/QHM_101_110_CPU.ipynb)
+
+### 101–110 · QHM, AVUL’un su bulmasına yardım etti mi?
+
+**Karma görevde sekiz öğrencinin sekizi de her iki dünya kümesinde daha sık su buldu.** [AVUL T40](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/effcac465f4471be2ae4c99c35ffe1689d971c8d/deneyler/5A/SONUC.md) sınamasında son kabul edilen T28 öğrencilerinin geçici kopyalarını kullandık. QHM 100’ün beş girişli nöronu, geçmiş seçimlerin sonuçlarına bakarak hangi ipucunun kullanılacağını belirlemeye yardım etti. Öğrenci her adımda yalnızca seçtiği kaynağın sonucunu gördü.
+
+![Karma görevde T28, QHM ve oylamasız yardımcı için A kümesinde sırasıyla %57,32, %61,07 ve %61,11, B kümesinde %58,48, %62,18 ve %62,15 su bulundu.](arastirma/dusuk-maliyet-101-110/grafikler/karma.svg)
+
+**Beşli oylamanın ek katkısını gösteremedik.** Aynı geçmiş verisini oylama olmadan kullanan yardımcıyla karşılaştırınca QHM’nin farkı A’da −0,043, B’de +0,037 yüzde puandı. Bu yüzden T28’i koruduk.
+
+#### Kazanç hangi görevlerde sürdü?
+
+En büyük artışlar karma görevde ve zayıf ek ilişkide görüldü. Daha önce öğrenilmiş ilişkilerde en büyük ortalama kayıp 0,11 yüzde puandı. İki kümede aynı sekiz öğrenci farklı dünyaları denedi. Yedi görev ve üç yöntemdeki 491.520 karar, birbirinden bağımsız 491.520 deney anlamına gelmiyor.
+
+![T28’e göre kazanç karma görevde 3,75 ve 3,70, zayıf ek ilişkide 3,28 ve 3,77 yüzde puan. Diğer beş görevde farkların mutlak değeri 0,4 puanın altında.](arastirma/dusuk-maliyet-101-110/grafikler/gorevler.svg)
+
+#### Yardımcı ne zaman sessiz kalmalıydı?
+
+İki kaynak da %80 olasılıkla su verdiğinde birini seçmenin beklenen avantajı yoktu. Yardımcı bu koşulda adımların %16,80 ve %14,65’inde en az bir kaynak puanını değiştirdi. Önceden belirlenen sınır %10’du. Seçilen eylem ise adımların %6,46 ve %5,64’ünde T28’den farklıydı.
+
+![Puan değişimi eşit gürültüde %4,49 ve %5,27 ile sınırın altında, yanlı gürültüde %16,80 ve %14,65 ile sınırın üzerinde.](arastirma/dusuk-maliyet-101-110/grafikler/gurultu.svg)
+
+[Beş ölçütten üçü geçti](arastirma/dusuk-maliyet-101-110/results/110.json). Karma görev, eski beceriler ve maliyet hedefleri karşılandı. Yardımcının C durum alanı 128 bayt tuttu. Karma görevde eşleştirilmiş CPU süre oranının ortancası yaklaşık 1,016 oldu. Bu, karar ve öğrenme döngüsünde yaklaşık %1,6 ek süre demek. QHM 100’ün tüm uyku ve yedek bellek sistemi bu pilotta kullanılmadı.
+
+[Ölçüm planı](arastirma/dusuk-maliyet-101-110/PLAN110.md) · [Öğrenci bazında sonuçlar](arastirma/dusuk-maliyet-101-110/results/roots.csv) · [Özet tablo](arastirma/dusuk-maliyet-101-110/results/summary.csv) · [Grafik kodu](arastirma/dusuk-maliyet-101-110/grafikler/uret.py)
+
+Herkese açık defter Drive erişimi istemez. Özel arşiv olmadan 102. aşamadaki nöron kontrolü çalışır. [Tam tekrar kılavuzu](arastirma/dusuk-maliyet-101-110/README.md) gerekli AVUL durumlarını ve ağırlık gerektirmeyen sonuç denetimini açıklar.
+
+## Önceki çalışmalar · 01–100
 
 [İlk 60 aşama](arastirma/dusuk-maliyet-01-60/README.md) · [61–100 araştırma arşivi](arastirma/dusuk-maliyet-61-100/README.md) · [Sonuç raporu](arastirma/dusuk-maliyet-61-100/91-100/SONUC.md) · [QHM 100’ü Colab’da aç](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/2610ff29b017cedb3f511d6fb25fbe9799e8244c/arastirma/dusuk-maliyet-61-100/91-100/QHM_100_CPU.ipynb)
 
