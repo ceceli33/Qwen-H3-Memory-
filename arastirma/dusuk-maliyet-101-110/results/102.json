@@ -1,0 +1,22 @@
+{
+  "state_bytes": 128,
+  "truth_table": 1024,
+  "hits_active_of_384": {
+    "constant": [
+      384,
+      384
+    ],
+    "invert": [
+      384,
+      384
+    ],
+    "return": [
+      384,
+      384
+    ],
+    "noise": [
+      195,
+      16
+    ]
+  }
+}

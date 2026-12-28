@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "signal": true,
+    "retained": true,
+    "quiet": false,
+    "budget": true,
+    "unique_vote": false
+  },
+  "all_pass": false,
+  "cpu_ratio": 1.01587781387851,
+  "unchanged": true,
+  "steps": 491520
+}
