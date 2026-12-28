@@ -1,0 +1,14 @@
+check60.c: OK
+core.c: OK
+main60.c: OK
+red60.c: OK
+sleep60.c: OK
+route.h: OK
+PLAN60.md: OK
+RED60.md: OK
+UYKU60.md: OK
+compare.awk: OK
+cpu.awk: OK
+summary.awk: OK
+verdict.awk: OK
+execute.sh: OK

@@ -1,0 +1,16 @@
+test,value,decision
+first,76.745605,PASS
+over_random,70.5261,PASS
+over_global,54.3549,PASS
+over_relay,57.782,PASS
+over_peer,55.2185,PASS
+sham,6.350708,PASS
+reward_gain,19.6045,PASS
+weak,75.942993,PASS
+fresh,6.256104,PASS
+blind_difference,-0.888061,PASS
+one_vs_four,46.9788,PASS
+noise_open,5.886841,PASS
+new_relay,76.818848,PASS
+late_shift,57.714844,FAIL
+cost_ratio,0.241878,PASS

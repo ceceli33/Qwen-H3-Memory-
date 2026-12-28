@@ -1,0 +1,5 @@
+arm,n,mean_requests_per_block,mean_unique_per_block,peak,mean_all,covered_all_120,met,mean_first_capped,mean_unique_at_first_if_met,ever_live,mean_live_capped,final
+DENSE,192,81.0104,66.1342,120,120,192,192,64,120,192,198.333,192
+FIXED,192,18.9424,12.103,16,16,0,0,4056.33,NA,0,4056.33,0
+DIRECT,192,17.3142,16.1608,32,119.938,181,192,404.333,65.75,192,537.333,192
+LOCAL,192,17.9739,16.5122,31,118.76,62,190,1606.33,90.8579,190,1737,190

@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+  11788	      0	      0	  11788	   2e0c	final01/bin/k.o

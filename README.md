@@ -2,6 +2,14 @@
 
 **Qwen-H3-Memory, [Dibekgoz](https://github.com/ceceli33/Dibekgoz) ajan eğitimi araştırmamızın bir yan kolu ve laboratuvarımızın ikinci deney koludur.** Bu çalışma aslında Dibekgoz’un kendi sayfasında yer alacaktı. Ana öğrenciyi korumak ve iki kolun deney kayıtlarının karışmasını önlemek için ayrı bir depo açtık.
 
+## Düşük maliyetli öğrenme · 01–60
+
+[Altı CPU araştırma paketi](arastirma/dusuk-maliyet-01-60/README.md) · [Aşama dizini](arastirma/dusuk-maliyet-01-60/GECMIS.md) · [51–60 sonuçları](arastirma/dusuk-maliyet-01-60/51-60/SONUC.md) · [Colab 60](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/arastirma/dusuk-maliyet-01-60/51-60/QHM_60_CPU.ipynb)
+
+Ayrı araştırma kolunda eski hafızayı ne zaman susturacağımızı, uzak grupların birbirini nasıl bulduğunu ve hangi eşe önce başvurulacağını sınadık. 51–60'ta tekrarlanan ihtiyaç ve %85 güvenilir ipucuyla ilk isabet %76,72, rastgele seçimde %6,23 oldu. Her tur bağımsız seçilen hedefte öğrenen yöntem %6,30'a indi. Kural değişiminden sonra toparlanma hedefi iki kümeden birinde kaçtı.
+
+Bu deneyler sentetik CPU sınamalarıdır. Her paket plan, kod, ham veri, tekrar, kırmızı takım notları ve defter içerir. Ağırlık gerektirmez. Ana TEST serisinden ayrı tutulur.
+
 ## Araştırmanın amacı
 
 Küçük bir sinir ağının deneyimlerinden ne öğrendiğini ve geçici kayıtlar kaldırıldığında hangi kararları koruduğunu araştırıyoruz. Qwen’in rolü, kullanıldığı deneylerde olay sonrasında anı seçimine yardımcı bir sinyal sağlamakla sınırlı. TEST007–015’te Qwen çağrılmadı. Kapı seçimini yeni ağ yapıyor.

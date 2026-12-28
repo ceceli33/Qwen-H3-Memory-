@@ -1,0 +1,12 @@
+test,status,count
+feature_truth_table,PASS,160
+popcount,PASS,65536
+unseen_outcome_flip,PASS,40960
+mirror_and_tie_coin,PASS,40960
+in_memory_continuation,PASS,40960
+packed_scalar_reference,PASS,131072
+all_input_scores,PASS,65536
+sleep_exclusion,PASS,320
+external_structural_guard,PASS,100
+identity_reentry_and_flip,PASS,20
+selection_alias_detected,COUNTEREXAMPLE,8

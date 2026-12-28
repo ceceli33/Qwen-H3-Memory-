@@ -1,0 +1,17 @@
+./alias.c: OK
+./arena.c: OK
+./core_build.c: OK
+./fuse.c: OK
+./red.c: OK
+./scale.c: OK
+./tri.c: OK
+./edge.h: OK
+./fuse.h: OK
+./scale.h: OK
+./tri.h: OK
+./chain.sh: OK
+./judge.awk: OK
+./tri_summary.awk: OK
+./verdict.awk: OK
+PLAN.md: OK
+TRI_PLAN.md: OK

@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+  14641	      0	      0	  14641	   3931	sonuclar/bin/core.o
