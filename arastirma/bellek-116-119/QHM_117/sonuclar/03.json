@@ -1,0 +1,288 @@
+{
+ "egitim_dunya": 40,
+ "gruplar": {
+  "pilot": {
+   "durgun": {
+    "bolge": 540,
+    "dunya": 20,
+    "eski": 2160,
+    "gecis": true,
+    "kapasite": 4860,
+    "kollar": {
+     "ag": {
+      "aktif": 5.0,
+      "buyuyen": 0,
+      "degisen_agirlik": 0,
+      "dolu": 2700,
+      "ek": 0,
+      "hasar": 0,
+      "maliyet": 0,
+      "maliyet_yuzde": 0.0,
+      "onemli_hasar": 0,
+      "yeni_dogru": 1080,
+      "yeni_yuzde": 100.0
+     },
+     "basit": {
+      "aktif": 5.0,
+      "buyuyen": 0,
+      "degisen_agirlik": 0,
+      "dolu": 2700,
+      "ek": 0,
+      "hasar": 0,
+      "maliyet": 0,
+      "maliyet_yuzde": 0.0,
+      "onemli_hasar": 0,
+      "yeni_dogru": 1080,
+      "yeni_yuzde": 100.0
+     },
+     "esit_onem": {
+      "aktif": 5.0,
+      "buyuyen": 0,
+      "degisen_agirlik": 0,
+      "dolu": 2700,
+      "ek": 0,
+      "hasar": 0,
+      "maliyet": 0,
+      "maliyet_yuzde": 0.0,
+      "onemli_hasar": 0,
+      "yeni_dogru": 1080,
+      "yeni_yuzde": 100.0
+     },
+     "rastgele": {
+      "aktif": 5.0,
+      "buyuyen": 0,
+      "degisen_agirlik": 0,
+      "dolu": 2700,
+      "ek": 0,
+      "hasar": 0,
+      "maliyet": 0,
+      "maliyet_yuzde": 0.0,
+      "onemli_hasar": 0,
+      "yeni_dogru": 1080,
+      "yeni_yuzde": 100.0
+     },
+     "sabit": {
+      "aktif": 5.0,
+      "buyuyen": 0,
+      "degisen_agirlik": 0,
+      "dolu": 2700,
+      "ek": 0,
+      "hasar": 0,
+      "maliyet": 0,
+      "maliyet_yuzde": 0.0,
+      "onemli_hasar": 0,
+      "yeni_dogru": 1080,
+      "yeni_yuzde": 100.0
+     },
+     "tam": {
+      "aktif": 9.0,
+      "buyuyen": 540,
+      "degisen_agirlik": 0,
+      "dolu": 4860,
+      "ek": 2160,
+      "hasar": 0,
+      "maliyet": 0,
+      "maliyet_yuzde": 0.0,
+      "onemli_hasar": 0,
+      "yeni_dogru": 1080,
+      "yeni_yuzde": 100.0
+     }
+    },
+    "maliyet_tavan": 3780,
+    "onemli": 540,
+    "uyuyan": 540,
+    "yeni": 1080
+   },
+   "olagan": {
+    "bolge": 540,
+    "dunya": 20,
+    "eski": 2160,
+    "gecis": true,
+    "kapasite": 4860,
+    "kollar": {
+     "ag": {
+      "aktif": 5.24815,
+      "buyuyen": 134,
+      "degisen_agirlik": 2164,
+      "dolu": 2834,
+      "ek": 134,
+      "hasar": 2,
+      "maliyet": 2,
+      "maliyet_yuzde": 0.0529,
+      "onemli_hasar": 0,
+      "yeni_dogru": 1032,
+      "yeni_yuzde": 95.5556
+     },
+     "basit": {
+      "aktif": 5.24815,
+      "buyuyen": 134,
+      "degisen_agirlik": 2164,
+      "dolu": 2834,
+      "ek": 134,
+      "hasar": 2,
+      "maliyet": 2,
+      "maliyet_yuzde": 0.0529,
+      "onemli_hasar": 0,
+      "yeni_dogru": 1032,
+      "yeni_yuzde": 95.5556
+     },
+     "esit_onem": {
+      "aktif": 5.24815,
+      "buyuyen": 134,
+      "degisen_agirlik": 2164,
+      "dolu": 2834,
+      "ek": 134,
+      "hasar": 3,
+      "maliyet": 9,
+      "maliyet_yuzde": 0.2381,
+      "onemli_hasar": 2,
+      "yeni_dogru": 1030,
+      "yeni_yuzde": 95.3704
+     },
+     "rastgele": {
+      "aktif": 5.24815,
+      "buyuyen": 134,
+      "degisen_agirlik": 2164,
+      "dolu": 2834,
+      "ek": 134,
+      "hasar": 30,
+      "maliyet": 30,
+      "maliyet_yuzde": 0.7937,
+      "onemli_hasar": 0,
+      "yeni_dogru": 1029,
+      "yeni_yuzde": 95.2778
+     },
+     "sabit": {
+      "aktif": 5.0,
+      "buyuyen": 0,
+      "degisen_agirlik": 2030,
+      "dolu": 2700,
+      "ek": 0,
+      "hasar": 137,
+      "maliyet": 137,
+      "maliyet_yuzde": 3.6243,
+      "onemli_hasar": 0,
+      "yeni_dogru": 1006,
+      "yeni_yuzde": 93.1481
+     },
+     "tam": {
+      "aktif": 9.0,
+      "buyuyen": 540,
+      "degisen_agirlik": 3654,
+      "dolu": 4860,
+      "ek": 2160,
+      "hasar": 0,
+      "maliyet": 0,
+      "maliyet_yuzde": 0.0,
+      "onemli_hasar": 0,
+      "yeni_dogru": 1030,
+      "yeni_yuzde": 95.3704
+     }
+    },
+    "maliyet_tavan": 3780,
+    "onemli": 540,
+    "uyuyan": 134,
+    "yeni": 1080
+   },
+   "yogun": {
+    "bolge": 540,
+    "dunya": 20,
+    "eski": 2160,
+    "gecis": true,
+    "kapasite": 4860,
+    "kollar": {
+     "ag": {
+      "aktif": 5.68148,
+      "buyuyen": 314,
+      "degisen_agirlik": 3018,
+      "dolu": 3068,
+      "ek": 368,
+      "hasar": 188,
+      "maliyet": 191,
+      "maliyet_yuzde": 5.0529,
+      "onemli_hasar": 1,
+      "yeni_dogru": 2494,
+      "yeni_yuzde": 92.3704
+     },
+     "basit": {
+      "aktif": 5.68148,
+      "buyuyen": 314,
+      "degisen_agirlik": 3018,
+      "dolu": 3068,
+      "ek": 368,
+      "hasar": 190,
+      "maliyet": 193,
+      "maliyet_yuzde": 5.1058,
+      "onemli_hasar": 1,
+      "yeni_dogru": 2494,
+      "yeni_yuzde": 92.3704
+     },
+     "esit_onem": {
+      "aktif": 5.68148,
+      "buyuyen": 314,
+      "degisen_agirlik": 3018,
+      "dolu": 3068,
+      "ek": 368,
+      "hasar": 127,
+      "maliyet": 178,
+      "maliyet_yuzde": 4.709,
+      "onemli_hasar": 17,
+      "yeni_dogru": 2468,
+      "yeni_yuzde": 91.4074
+     },
+     "rastgele": {
+      "aktif": 5.68148,
+      "buyuyen": 314,
+      "degisen_agirlik": 3018,
+      "dolu": 3068,
+      "ek": 368,
+      "hasar": 331,
+      "maliyet": 343,
+      "maliyet_yuzde": 9.0741,
+      "onemli_hasar": 4,
+      "yeni_dogru": 2396,
+      "yeni_yuzde": 88.7407
+     },
+     "sabit": {
+      "aktif": 5.0,
+      "buyuyen": 0,
+      "degisen_agirlik": 2650,
+      "dolu": 2700,
+      "ek": 0,
+      "hasar": 443,
+      "maliyet": 467,
+      "maliyet_yuzde": 12.3545,
+      "onemli_hasar": 8,
+      "yeni_dogru": 2272,
+      "yeni_yuzde": 84.1481
+     },
+     "tam": {
+      "aktif": 9.0,
+      "buyuyen": 540,
+      "degisen_agirlik": 4770,
+      "dolu": 4860,
+      "ek": 2160,
+      "hasar": 32,
+      "maliyet": 32,
+      "maliyet_yuzde": 0.8466,
+      "onemli_hasar": 0,
+      "yeni_dogru": 2549,
+      "yeni_yuzde": 94.4074
+     }
+    },
+    "maliyet_tavan": 3780,
+    "onemli": 540,
+    "uyuyan": 10,
+    "yeni": 2700
+   }
+  }
+ },
+ "karar": {
+  "ana": true,
+  "durgun": true,
+  "olagan": true,
+  "yogun": true
+ },
+ "oturum": 3,
+ "secici_katsayi": 5
+}

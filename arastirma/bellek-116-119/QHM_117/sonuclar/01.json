@@ -1,0 +1,33 @@
+{
+ "eslesme": true,
+ "kapasite": {
+  "24": {
+   "hareket": 32,
+   "ortanca_norm": 2.942292,
+   "toplam": 32
+  },
+  "48": {
+   "hareket": 32,
+   "ortanca_norm": 7.025103,
+   "toplam": 32
+  },
+  "60": {
+   "hareket": 32,
+   "ortanca_norm": 19.174553,
+   "toplam": 32
+  },
+  "64": {
+   "hareket": 0,
+   "ortanca_norm": null,
+   "toplam": 32
+  },
+  "80": {
+   "hareket": 0,
+   "ortanca_norm": null,
+   "toplam": 32
+  }
+ },
+ "karar": "eslesti",
+ "kayit": "1316cbc68d87b7489446f909d9959992a2d6072a3f91f4644ac863a9aab307d3",
+ "oturum": 1
+}

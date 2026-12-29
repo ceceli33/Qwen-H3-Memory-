@@ -1,0 +1,202 @@
+{
+ "dunya": 8,
+ "gruplar": {
+  "A": {
+   "0.03": {
+    "dis": 848,
+    "eski": 787,
+    "ic": 880,
+    "yeni": 941,
+    "yon": 1944
+   },
+   "0.1": {
+    "dis": 745,
+    "eski": 693,
+    "ic": 776,
+    "yeni": 828,
+    "yon": 1944
+   },
+   "gorsel": {
+    "dis": 577,
+    "eski": 533,
+    "ic": 614,
+    "yeni": 658,
+    "yon": 1944
+   },
+   "gorsel_halka": {
+    "dis": 573,
+    "dis_tamamlama": 79,
+    "eski": 526,
+    "ic": 1006,
+    "ic_dogru_ozet": 1008,
+    "ic_tamamlama": 1008,
+    "yeni": 1053,
+    "yon": 1944
+   },
+   "gorsel_kesin": {
+    "dis": 577,
+    "dis_tamamlama": 0,
+    "eski": 533,
+    "ic": 1006,
+    "ic_dogru_ozet": 1008,
+    "ic_tamamlama": 1008,
+    "yeni": 1050,
+    "yon": 1944
+   },
+   "gorsel_sapma": {
+    "dis": 579,
+    "dis_tamamlama": 0,
+    "eski": 535,
+    "ic": 620,
+    "ic_dogru_ozet": 14,
+    "ic_tamamlama": 14,
+    "yeni": 664,
+    "yon": 1944
+   },
+   "ret": 0,
+   "ses": {
+    "dis": 641,
+    "eski": 597,
+    "ic": 680,
+    "yeni": 724,
+    "yon": 1944
+   },
+   "ses_halka": {
+    "dis": 638,
+    "dis_tamamlama": 44,
+    "eski": 595,
+    "ic": 1006,
+    "ic_dogru_ozet": 1008,
+    "ic_tamamlama": 1008,
+    "yeni": 1049,
+    "yon": 1944
+   },
+   "ses_kesin": {
+    "dis": 641,
+    "dis_tamamlama": 0,
+    "eski": 597,
+    "ic": 1006,
+    "ic_dogru_ozet": 1008,
+    "ic_tamamlama": 1008,
+    "yeni": 1050,
+    "yon": 1944
+   },
+   "ses_sapma": {
+    "dis": 649,
+    "dis_tamamlama": 0,
+    "eski": 605,
+    "ic": 668,
+    "ic_dogru_ozet": 2,
+    "ic_tamamlama": 2,
+    "yeni": 712,
+    "yon": 1944
+   },
+   "tam": {
+    "dis": 936,
+    "eski": 864,
+    "ic": 1006,
+    "yeni": 1078,
+    "yon": 1944
+   }
+  },
+  "B": {
+   "0.03": {
+    "dis": 876,
+    "eski": 810,
+    "ic": 896,
+    "yeni": 962,
+    "yon": 1944
+   },
+   "0.1": {
+    "dis": 778,
+    "eski": 723,
+    "ic": 795,
+    "yeni": 850,
+    "yon": 1944
+   },
+   "gorsel": {
+    "dis": 573,
+    "eski": 529,
+    "ic": 647,
+    "yeni": 691,
+    "yon": 1944
+   },
+   "gorsel_halka": {
+    "dis": 566,
+    "dis_tamamlama": 85,
+    "eski": 523,
+    "ic": 1006,
+    "ic_dogru_ozet": 1008,
+    "ic_tamamlama": 1008,
+    "yeni": 1049,
+    "yon": 1944
+   },
+   "gorsel_kesin": {
+    "dis": 573,
+    "dis_tamamlama": 0,
+    "eski": 529,
+    "ic": 1006,
+    "ic_dogru_ozet": 1008,
+    "ic_tamamlama": 1008,
+    "yeni": 1050,
+    "yon": 1944
+   },
+   "gorsel_sapma": {
+    "dis": 573,
+    "dis_tamamlama": 0,
+    "eski": 530,
+    "ic": 655,
+    "ic_dogru_ozet": 11,
+    "ic_tamamlama": 11,
+    "yeni": 698,
+    "yon": 1944
+   },
+   "ret": 0,
+   "ses": {
+    "dis": 635,
+    "eski": 588,
+    "ic": 623,
+    "yeni": 670,
+    "yon": 1944
+   },
+   "ses_halka": {
+    "dis": 633,
+    "dis_tamamlama": 44,
+    "eski": 586,
+    "ic": 1006,
+    "ic_dogru_ozet": 1008,
+    "ic_tamamlama": 1008,
+    "yeni": 1053,
+    "yon": 1944
+   },
+   "ses_kesin": {
+    "dis": 635,
+    "dis_tamamlama": 0,
+    "eski": 588,
+    "ic": 1006,
+    "ic_dogru_ozet": 1008,
+    "ic_tamamlama": 1008,
+    "yeni": 1053,
+    "yon": 1944
+   },
+   "ses_sapma": {
+    "dis": 633,
+    "dis_tamamlama": 0,
+    "eski": 583,
+    "ic": 621,
+    "ic_dogru_ozet": 1,
+    "ic_tamamlama": 1,
+    "yeni": 671,
+    "yon": 1944
+   },
+   "tam": {
+    "dis": 936,
+    "eski": 864,
+    "ic": 1006,
+    "yeni": 1078,
+    "yon": 1944
+   }
+  }
+ },
+ "oturum": 7
+}

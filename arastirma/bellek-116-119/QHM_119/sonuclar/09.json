@@ -1,0 +1,132 @@
+{
+ "sonuc": {
+  "bolge": 27,
+  "esitlik_kontrolu": 5,
+  "kosullar": {
+   "0": {
+    "esit": true,
+    "tarama": {
+     "bag": 181,
+     "bayt": 7764,
+     "cozum": 432,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    },
+    "tek": {
+     "bag": 181,
+     "bayt": 7764,
+     "cozum": 0,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    },
+    "yerel": {
+     "bag": 181,
+     "bayt": 7764,
+     "cozum": 0,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    }
+   },
+   "1": {
+    "esit": true,
+    "tarama": {
+     "bag": 182,
+     "bayt": 7769,
+     "cozum": 432,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    },
+    "tek": {
+     "bag": 182,
+     "bayt": 7769,
+     "cozum": 5,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    },
+    "yerel": {
+     "bag": 182,
+     "bayt": 7769,
+     "cozum": 16,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    }
+   },
+   "13": {
+    "esit": true,
+    "tarama": {
+     "bag": 192,
+     "bayt": 7819,
+     "cozum": 432,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    },
+    "tek": {
+     "bag": 188,
+     "bayt": 7799,
+     "cozum": 65,
+     "hedef_uyumu": 105,
+     "yanit_farki": 3
+    },
+    "yerel": {
+     "bag": 192,
+     "bayt": 7819,
+     "cozum": 208,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    }
+   },
+   "27": {
+    "esit": true,
+    "tarama": {
+     "bag": 193,
+     "bayt": 7824,
+     "cozum": 432,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    },
+    "tek": {
+     "bag": 189,
+     "bayt": 7804,
+     "cozum": 135,
+     "hedef_uyumu": 100,
+     "yanit_farki": 8
+    },
+    "yerel": {
+     "bag": 193,
+     "bayt": 7824,
+     "cozum": 432,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    }
+   },
+   "4": {
+    "esit": true,
+    "tarama": {
+     "bag": 184,
+     "bayt": 7779,
+     "cozum": 432,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    },
+    "tek": {
+     "bag": 182,
+     "bayt": 7769,
+     "cozum": 20,
+     "hedef_uyumu": 107,
+     "yanit_farki": 1
+    },
+    "yerel": {
+     "bag": 184,
+     "bayt": 7779,
+     "cozum": 64,
+     "hedef_uyumu": 108,
+     "yanit_farki": 0
+    }
+   }
+  },
+  "sorgu": 108,
+  "tohum": 929119,
+  "yapay_ayrisma": 11
+ },
+ "tur": 9
+}

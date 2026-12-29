@@ -1,0 +1,31 @@
+{
+ "dosyalar": {
+  "BUYUME.md": "ebe59aa170f96eab4d68539cb0adc892be174464a98fe34bbc821d35b27f66ea",
+  "DUYU.md": "e40e5537cf908b04194d65ba1e78687f0ca043d0234c0276c8eb96d9a63622ad",
+  "PLAN.md": "e522900982f038e7a8f9a2f7540c248d884f4500503b7fe50b4fdc49f7141168",
+  "UYKU.md": "1830af4a471ee92ffbe68e44573be907173f75682f53d7a4706ebd5e9ac200ce",
+  "ana117/10.json": "f05fa00229718dccfbfd71105bf79aeb416535f95cf2a1e3abc845f692904d33",
+  "birlesim.py": "33070b3da075f01ad889d85f6a397b9012d288dfc96aa8dc7ed460c32feab045",
+  "buyume118.py": "ceb8be329a20141e8186aa07891aa82fedd7425130e96683ab15c8d19dc01158",
+  "duyu118.py": "cc408d6057a4a8d6570bcc7db2c711c20b7d47a68b858383746fc144647d0f36",
+  "temel/deney.py": "7cb484bb25b43710162dec14486c3ed81419eb069ababa5a6085962a0cf7d235",
+  "temel/kopru.py": "f90218ee8531fcf4e7b747d977b9e2d33e299244299192677dbac7521b60cacb",
+  "temel/ornek/ag.b3d": "f74083d7ecfbad74a6118b65118fb23c7fcb4450ef7e4f725edf9baaa26a58ed",
+  "temel/ornek/olay.avb": "89fc88c194b6d34b11ac6bf0481bd4097be53c42f67c031a39a88da574c66503",
+  "temel/src/DUYU.md": "41fdb114ebcfdc3ef11ceca28eebf82e95235c8c4abf9c2b0ba3215afc23773f",
+  "temel/src/KAFES.md": "e2635dfb8c93bdfa399a2aa3c54c7ef925459989892b3f67a5610f10639b84a5",
+  "temel/src/RED.md": "7421375395221b030214d7e878a9ebe24deb679b23b7f3185150056c254ea035",
+  "temel/src/duyu.py": "ce724878620eaccefeec302fd01b303b1c268fe5e525f1663a8a0f56ffd4aa8f",
+  "temel/src/kafes.py": "fa68955c8b3e8a2ce9ebac8a29538d6f64bdd31f8a673435120a859c3dd69ded",
+  "temel/src/red.py": "0ec466cc2b512123949daf7478829b083b60bd1ae26d07b03c27781a976e6c4a",
+  "temel/temel/07.json": "d7d0c91a678fb44b27b5882c1ba579e1b953b6e32613bba5343e95830988b275",
+  "temel/temel/LICENSE.md": "6b5d00344bc1ad455d710e4fb5746dd44001154bd96e24d37df9e885f7941f8f",
+  "temel/temel/bellek.py": "d76dc905b8aadf2f30339c6f154bd4c99f8c773814bee7a23abd5fed4e2604e5",
+  "temel/temel/yerel117.py": "3a2751f6935cbde12f36bb372339597ce523adef2c7742d7fd296c94e2279745",
+  "tur.py": "32dcce75817fe05b1217f0703256aa1863fc55e4a9c3b0ff41072fc9f7f349e4",
+  "uyku118.py": "89df5600d9cadb033727c878dbf4dd03a6a0ecc8944d968e2c64f711f9418069",
+  "yonet.py": "ba94fea1d1b37f8a718e1b97d2f0022f3fac8f7ba48c14a24a3bcac59f18e221"
+ },
+ "numpy": "2.3.5",
+ "python": "3.12.16"
+}

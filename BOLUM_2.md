@@ -2,9 +2,9 @@
 
 ## Yeni bilgi öğrenirken eski anıyı nasıl koruyabiliriz?
 
-**QHM 111–115 · 29 Aralık 2026 · Araştırma sürüyor**
+**QHM 111–119 · 29 Aralık 2026 · Araştırma sürüyor**
 
-[Birinci bölüm](BOLUM_1.md) · [Deney dizini](arastirma/bellek-111-115/README.md) · [Son deney](arastirma/bellek-111-115/QHM_115/README.md)
+[Birinci bölüm](BOLUM_1.md) · [111–115](arastirma/bellek-111-115/README.md) · [116–119](arastirma/bellek-116-119/README.md) · [Son deney · QHM 119](arastirma/bellek-116-119/QHM_119/README.md)
 
 Bir gözlem değiştiğinde iki olasılık var. Dünya gerçekten değişmiş olabilir. Ya da kaynaklar aynı yanlışı tekrarlıyor olabilir. Yeni cevabı hemen kaydetmek ilk durumda işe yarıyor, ikinci durumda doğru anıyı bozabiliyor.
 
@@ -49,3 +49,35 @@ Aşağıdaki üç satır da QHM 115’in yeni dünyalarında ölçüldü. Her gr
 [Kırmızı takım](arastirma/bellek-111-115/QHM_115/red/paket/README.md) kısmi değişimde yerel yedeğin hata süresini kısaltabildiğini gördü. [Yuva değişimi sınamasında](arastirma/bellek-111-115/QHM_115/baglarca/devrim/README.md) bir adresin eski sahibinden kalmış 378 işlemin tamamı durduruldu. Bu denetimler ana sinir ağının kendiliğinden geri alma öğrendiğini göstermez.
 
 **Açık sorular** ortak ağırlıklara yazarken diğer anılara verilen zararı azaltmak ve birbirini kopyalayan kaynaklardan bağımsız kanıt bulmaktır. [Tekrar komutları ve önkoşullar](arastirma/bellek-111-115/README.md) her deneyin hangi verilerle yeniden çalıştırılabileceğini açıklar.
+
+## 116–119 · Bir yanlışı düzeltirken neleri korumalıyız?
+
+[Deneyler ve tekrar komutları](arastirma/bellek-116-119/README.md) · [Önceki çalışmalardan gelen fikirler](arastirma/bellek-116-119/README.md#gecmis)
+
+[QHM 116](arastirma/bellek-116-119/QHM_116/README.md) ortak ağırlıklara yeni bilgi eklerken eski yanıtları korudu. Ancak ek görevde sekiz koşulun hiçbirinde %85 doğruluk eşiğini geçemedi. [QHM 117](arastirma/bellek-116-119/QHM_117/README.md) kapasiteyi 64 birimden 96’ya kadar artırabildi. Yeni sorularda 11.456 / 11.520 doğru verdi. Basit büyüme kuralı tüm soruları doğru yanıtladı. Başlangıçta her şey doğruyken öğrenilmiş seçici 64 dünyanın 63’ünde gereksiz büyüdü.
+
+### Bağlarca ortak kaydı
+
+[Ayrı bir 3B deneyde](arastirma/bellek-116-119/QHM_117_Baglarca_3B/README.md) görüntü ve ses özetini 27 bölgeye bağladık. **12 bayt görüntü ve 16 bayt ses, toplam 28 bayt** tutar. Zaman ve duyu bilgisiyle her olay 32 bayttır. 126 olay ve 64 bayt başlık birlikte 4.096 bayt tutar. Ağın kendisi ayrıca saklanır.
+
+[QHM 118](arastirma/bellek-116-119/QHM_118/README.md) geçici bağlantıları iki ek gözlemden sonra yeniden seçti. Yalnız büyüyen ağın 5.107 / 5.400 doğrusuna 507 daha az ek bağlantıyla ulaştı. Bunun için geçmiş örnekleri yeniden işledi.
+
+### QHM 119 · Geçmişi yeniden okumadan tek düzeltme
+
+Ağ, önceden koruyacağı girdilere bir kez bakarak hangi yönde değişebileceğini hesapladı. Sonraki düzeltmede güncel ağı, 2.376 baytlık yön özetini, son 108 Bağlarca kodunu ve yeni bildirimleri kullandı. Önceki deneyden farklı olarak her bölgede yeni olaylardan biri de korumaya alındı. Bu yüzden aşağıdaki sayımların paydası 4.320’dir.
+
+| Aynı 40 dünyadaki yöntem | Doğru yanıt | Doğruluk |
+|---|---:|---:|
+| İlk gözlemden sonra | 3.209 | %74,28 |
+| Yalnız bağlantı kapatma | 3.399 | %78,68 |
+| Tek bağlantı değişikliği | 3.944 | %91,30 |
+| 118 yöntemiyle tam geçmiş | 4.077 | %94,38 |
+| 119 ile yerel düzeltme | 4.080 | %94,44 |
+
+[40 dünyanın toplu sonuçları](arastirma/bellek-116-119/QHM_119/denetim/OZET.csv) · [A grubu](arastirma/bellek-116-119/QHM_119/sonuclar/06.json) · [B grubu](arastirma/bellek-116-119/QHM_119/sonuclar/07.json)
+
+Yerel düzeltme 913 yanlışı düzeltti, 42 doğruyu bozdu. 503 ek bağlantıyı kapattı, 561 bağlantı açtı. Korunan 5.398 doğru yanıtın tümü aynı kaldı. İki yanlış yanıt da kilitli kaldı. Tam geçmiş yöntemi farklı koruma koşulları kullandığı için üç yanıtlık fark üstünlük göstermiyor.
+
+[İşlem ölçümünde](arastirma/bellek-116-119/QHM_119/MALIYET.md) aynı yerel yöntemi her bölgede çalıştırmak yerine yalnız uyuşmazlık olan bölgelerde çalıştırınca çözüm sayısı 17.280’den 11.024’e indi. Tüm bölgeler değiştiğinde hız artışı görülmedi. Elektrik tüketimi ölçülmedi. [Uyku deneyinde](arastirma/bellek-116-119/QHM_119/denetim/UYKU.csv) aynı kanıtı aynı sırayla uyanıkken işlemek de 856 / 1.024 doğru verdi.
+
+**Açık soru.** Bağımsız gözlemler korunan bir yanıtla çeliştiğinde yalnız o yanıtın koruması geçici olarak kaldırılabilir mi? Bu denetimin çok sayıda düzeltmeden sonra eski anıları koruyup koruyamayacağı henüz bilinmiyor.

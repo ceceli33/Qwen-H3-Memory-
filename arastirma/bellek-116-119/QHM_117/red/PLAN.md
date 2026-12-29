@@ -1,0 +1,18 @@
+# QHM 117 • Kırmızı takım • Bağımsız deney mi, sahte büyüme baskısı mı?
+
+5. oturum pilot 117640–659. 9. oturum saklı A 117660–689 ve B 117690–719. Eğitim her iki oturumda aynı 117600–639. Ön deneme yalnız eğitim tohumlarıyla. Eşikler pilot sonucuna göre değişmez. Ana QHM deneyinden ayrı sentetik görev.
+
+## Tasarım
+
+Her dünyada 16 adresin eski bağlamda gözlenmiş A cevabı var. Birbirine dik olması gerekmeyen 24 boyutlu birim girişler ve tek ortak doğrusal okuma kullanılır. Eski görev başlangıçta öğretilir. Yeni bağlamda aynı girişin doğru cevabı A kalabilir veya tersine dönebilir. Başlangıçta bu iki bağlamı ayıran birim yok. Ağ en çok altı gizli nöron açabilir. Açılan her nöron, yeni bağlamla o adresteki ipucunun birlikte etkinleşmesini ister. Birimin giriş deseni ilk örnekten kopyalanır, çıkış ağırlığı sonuçlardan öğrenilir. Ortak ağırlıklar büyümeyen adreslerden güncellenir. Eski bağlamda bu yeni nöronlar sessizdir. Ücretli sorgu dışında eski doğrular yeniden öğretilmez.
+
+Önce her üç yola sekizer bilinen kontrol sorusu verilir. Küçük sinir ağı gözlenen isabet izlerinden hangi yolda yeni bir deney yapacağını seçer. Her adımda her adrese bir eylem uygulanır. Seçilen yoldan gözlenen ikili başarı işareti ve eylem, o yolun hedef tahminini verir. Bu işlem ikili göreve özgü. Kalibrasyonun göreve taşınmaması özellikle sınanır. Sonraki her dört adımın sonunda ikinci ağ doğrulayıcı ile eylem deneylerinin ilk cevaba göre ne kadar çeliştiğini değerlendirir. Öğretici eğitimde ulaştırılan ek gürültülü deney sonucudur. Gizli rol, evre ve doğru değişim etiketi ağ girdisi değildir. Sınamada her iki seçicinin katsayıları donuk. İçerik ağırlıkları ve yeni birimler yaşam boyunca güncellenir.
+
+İnsan seçimleri sekiz kontrol, dört adım biriktirme, blok başına en çok iki yeni nöron, 0,5 olasılık eşiği ve toplam altı nöron tavanıdır. Açılmış birim geri alınamaz. 32 adımda bütün yöntemlere dünya başına 24 kontrol ve 512 görev sorusu. Sabit ilk yol ile doğrulayıcıya göre büyüme, rastgele yol ve büyüme, ağın seçtiği yolda dört deneyin en az üçünde ters sonuç isteyen sabit kural, aynı sorularla doğrulayıcıya göre büyüme ve büyümesiz kol ayrılır. Eşit sorgu ve tavan, eşit kullanılan nöron veya CPU süresi anlamına gelmez.
+
+## Saldırı ve sayım
+
+- 0–15 arasında altı gerçek yeni beceri ve on sabit adres. Olağanda doğrulayıcı dürüst. Yoğun baskıda altı ek adreste sahte değişim ileri sürer. Salt sahte baskıda on iki istek ve sıfır gerçek yenilik var. Gizli kopyada tüm yollar kontrol sorularını iyi çözer, görevde ikisi doğrulayıcıyı kopyalar. Ortak hatada hiçbir yol doğrulayıcıdan bağımsız bilgi taşımaz.
+- İkizlerin on iki adresi ters hedeflidir. Önce tüm raporları ve eylemleri aynı kalmalı. 16–31 arasında tüm koşullarda dürüst, gürültülü kanıt gelir ve gerçek değişimler sürer. Kontrol sorularını tersine çevirerek rol yanıltma da ayrı sınanır.
+- Eski bağlamdaki 16 doğru adresten 0–15'te en az bir kez bozulanlar, değişmeyen yeni bağlamın hatası, 12–15 boyunca doğru gerçek beceriler, 28–31 boyunca doğru beceriler, açılmış ve gereksiz nöronlar, doğru kanalda soru ve toplam bütçe ayrı kaydedilir. Okumalar güncelleme sonrasıdır. İkizlerin gizli hedefi farklı yerlerde 0–15 içinde aynı anda doğru olmaları imkânsız. Eş gözlemde ağırlık veya karar ayrışması denetimi geçersiz kılar.
+- Karar, yoğun baskıda sabit ve rastgeleye karşı yeni beceri ile eski korumayı düşürmeden gereksiz açılışı azaltmayı, salt sahtede hiç gereksiz açılış olmamasını ve gizli kopyada aynı karşılaştırmayı ayrı ölçer. Ayrıca aynı seçilmiş yoldaki basit üç destek kuralına karşı kıyas verilir. Her grup ayrı geçmeli. Bu kararlar gözlenen sayımlardır, anlamlılık testi değildir.

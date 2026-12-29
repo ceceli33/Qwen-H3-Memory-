@@ -1,0 +1,88 @@
+[
+ {
+  "baslangic": "2026-12-29T16:35:57.798+03:00",
+  "bitis": "2026-12-29T16:35:58.144+03:00",
+  "onceki": "3b78d4dc44d80b9511d105fde1042fe25e09a279605e721383b165b345acb592",
+  "sha": "5bf7032c75efcee686433fc9f5fdc90820cbaf951a6a40d88b96e84ac194a23e",
+  "sn": 0.347,
+  "tur": 1
+ },
+ {
+  "baslangic": "2026-12-29T16:35:58.148+03:00",
+  "bitis": "2026-12-29T16:36:05.261+03:00",
+  "onceki": "5bf7032c75efcee686433fc9f5fdc90820cbaf951a6a40d88b96e84ac194a23e",
+  "sha": "b7ba872684da14bf750c53d63a87ef694dc93ae7231b16e486b7e96958b84b35",
+  "sn": 7.113,
+  "tur": 2
+ },
+ {
+  "baslangic": "2026-12-29T16:36:05.269+03:00",
+  "bitis": "2026-12-29T16:36:09.755+03:00",
+  "onceki": "b7ba872684da14bf750c53d63a87ef694dc93ae7231b16e486b7e96958b84b35",
+  "sha": "200da29760bf9ea8eea0525a5ce51b65e754035409e77c546d2d883581d81735",
+  "sn": 4.486,
+  "tur": 3
+ },
+ {
+  "baslangic": "2026-12-29T16:36:09.760+03:00",
+  "bitis": "2026-12-29T16:36:10.538+03:00",
+  "onceki": "200da29760bf9ea8eea0525a5ce51b65e754035409e77c546d2d883581d81735",
+  "sha": "fef29f734b1c9523e58411300db3c0f3fc9334a0aaa849e589a3ee7811f85ca9",
+  "sn": 0.777,
+  "tur": 4
+ },
+ {
+  "baslangic": "2026-12-29T16:36:10.541+03:00",
+  "bitis": "2026-12-29T16:36:12.835+03:00",
+  "onceki": "fef29f734b1c9523e58411300db3c0f3fc9334a0aaa849e589a3ee7811f85ca9",
+  "sha": "73e0f7e06549e13045160e6645ac63a47ddad54f01fd09f4e1a24e5255f6aff8",
+  "sn": 2.294,
+  "tur": 5
+ },
+ {
+  "baslangic": "2026-12-29T16:36:12.841+03:00",
+  "bitis": "2026-12-29T16:36:18.993+03:00",
+  "onceki": "73e0f7e06549e13045160e6645ac63a47ddad54f01fd09f4e1a24e5255f6aff8",
+  "ornek": {
+   "gece.b3d": "57ae30a2f3461bd1c8d876a17ff27c70fc51ed79d6f051e2282c1f62f3537e48",
+   "gunduz.b3d": "da2df8ca52e1de264e3d5de3a86120d6a7f7d7cd2dce459a1d262e4101fd544d",
+   "iz.npz": "f7d47a376e1e0359c6130ed4d4310c74f1e4629f62e93f4eeec53d03390b9899",
+   "olay.avb": "4a5a204d8b25a1dc9d9710b19de193eae2b5963dc095eabf656e70c312e79e36"
+  },
+  "sha": "d1a5c6fb80d93023ab3a6d4beac9876ae242c08507f802a554196954a4a69c63",
+  "sn": 6.152,
+  "tur": 6
+ },
+ {
+  "baslangic": "2026-12-29T16:36:18.998+03:00",
+  "bitis": "2026-12-29T16:36:26.323+03:00",
+  "onceki": "d1a5c6fb80d93023ab3a6d4beac9876ae242c08507f802a554196954a4a69c63",
+  "sha": "1aa4c0b972b4903e759d65b09552f157b67fd966f2ad1ab64c9c84d607f0241d",
+  "sn": 7.325,
+  "tur": 7
+ },
+ {
+  "baslangic": "2026-12-29T16:36:26.326+03:00",
+  "bitis": "2026-12-29T16:36:33.536+03:00",
+  "onceki": "1aa4c0b972b4903e759d65b09552f157b67fd966f2ad1ab64c9c84d607f0241d",
+  "sha": "3272d0de8f40fec3846a2516daa2da19243d77a47783f34756fc3e7ae7191c61",
+  "sn": 7.21,
+  "tur": 8
+ },
+ {
+  "baslangic": "2026-12-29T16:36:33.540+03:00",
+  "bitis": "2026-12-29T16:36:41.342+03:00",
+  "onceki": "3272d0de8f40fec3846a2516daa2da19243d77a47783f34756fc3e7ae7191c61",
+  "sha": "c3f319a81f3a5ad75b06f1f3a13d9dbcda4ccbef8b60ce7d162af13e7fe224cf",
+  "sn": 7.801,
+  "tur": 9
+ },
+ {
+  "baslangic": "2026-12-29T16:36:41.346+03:00",
+  "bitis": "2026-12-29T16:36:42.205+03:00",
+  "onceki": "c3f319a81f3a5ad75b06f1f3a13d9dbcda4ccbef8b60ce7d162af13e7fe224cf",
+  "sha": "018e37aa2df813bd1a5db81637f9672f50305f15dc08a6ae6c6a60156b2ec2d1",
+  "sn": 0.859,
+  "tur": 10
+ }
+]

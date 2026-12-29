@@ -1,0 +1,18 @@
+{
+ "sonuc": {
+  "ag": 7759,
+  "bellek": 4096,
+  "cevap": 126,
+  "dkav": 2,
+  "icerik": 28,
+  "olay": 32,
+  "referans": {
+   "ag": 63,
+   "dunya": 64,
+   "kaynak": "QHM 117 arşiv sayımı",
+   "kural": 0
+  },
+  "yanit_sha": "03713165b2c56b1b8c25db1562693c9bf6928296c555cde8aabf45fb76f3b8c5"
+ },
+ "tur": 1
+}

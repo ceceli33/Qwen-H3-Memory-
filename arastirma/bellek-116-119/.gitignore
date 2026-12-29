@@ -1,0 +1,13 @@
+# Sadece bu deneylerin ürettiği yerel kayıtlar
+*.b3d
+*.avb
+*.npz
+*.npy
+/QHM_118/sonuclar/02.json
+/QHM_119/ornek118/02.json
+/QHM_119/sonuclar/05.json
+yeni/
+yeni_kosu/
+# Başka adla açılan yerel koşularda da katsayı dosyalarını dışarıda bırak.
+/QHM_118/*/02.json
+/QHM_119/*/05.json

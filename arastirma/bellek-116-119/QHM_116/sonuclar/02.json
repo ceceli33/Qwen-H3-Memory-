@@ -1,0 +1,1125 @@
+{
+ "egitim": {
+  "katsayi": 353,
+  "kayip": [
+   0.4717938,
+   0.3801908,
+   0.3715487,
+   0.3689339,
+   0.3661748,
+   0.3642768,
+   0.3626032,
+   0.3612573,
+   0.3602637,
+   0.3593754,
+   0.3581933,
+   0.3571469,
+   0.3562538,
+   0.3557553,
+   0.3548949,
+   0.3547005,
+   0.3541493,
+   0.3536042
+  ],
+  "ornek": 24960
+ },
+ "gruplar": {
+  "pilot": {
+   "aldatici": {
+    "dunya": 12,
+    "esli": {
+     "ag-ag_ortak": {
+      "gec": [
+       9.375,
+       3.47222,
+       15.27778
+      ],
+      "hasar": [
+       0.69444,
+       -6.25,
+       8.33333
+      ],
+      "uc": [
+       27.77778,
+       16.66667,
+       37.5
+      ],
+      "yeni": [
+       6.94444,
+       -2.77778,
+       18.75
+      ]
+     },
+     "ag-basit": {
+      "gec": [
+       -1.38889,
+       -4.16667,
+       1.38889
+      ],
+      "hasar": [
+       4.86111,
+       -1.38889,
+       10.41667
+      ],
+      "uc": [
+       2.77778,
+       -2.77778,
+       9.02778
+      ],
+      "yeni": [
+       1.38889,
+       -2.77778,
+       5.55556
+      ]
+     },
+     "ag-eski": {
+      "gec": [
+       21.52778,
+       15.625,
+       27.08333
+      ],
+      "hasar": [
+       -5.55556,
+       -10.41667,
+       -0.69444
+      ],
+      "uc": [
+       34.72222,
+       24.30556,
+       43.75
+      ],
+      "yeni": [
+       12.5,
+       2.08333,
+       24.30556
+      ]
+     },
+     "ag-taniksiz": {
+      "gec": [
+       -20.48611,
+       -22.91667,
+       -18.05556
+      ],
+      "hasar": [
+       79.86111,
+       71.52778,
+       87.5
+      ],
+      "uc": [
+       -23.61111,
+       -29.16667,
+       -17.36111
+      ],
+      "yeni": [
+       3.47222,
+       -1.38889,
+       8.33333
+      ]
+     },
+     "ayni-eski": {
+      "gec": [
+       11.80556,
+       3.47222,
+       19.09722
+      ],
+      "hasar": [
+       -17.36111,
+       -27.08333,
+       -8.33333
+      ],
+      "uc": [
+       13.88889,
+       6.94444,
+       20.13889
+      ],
+      "yeni": [
+       -3.47222,
+       -13.88889,
+       7.63889
+      ]
+     },
+     "ayri-ayni": {
+      "gec": [
+       1.38889,
+       -1.04167,
+       4.16667
+      ],
+      "hasar": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "uc": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "yeni": [
+       2.77778,
+       -4.86111,
+       10.41667
+      ]
+     }
+    },
+    "karar": {
+     "basitten_ustun": false,
+     "koruma": true,
+     "uygulama": false
+    },
+    "olcum": {
+     "ag": {
+      "adim_normu": 3.446428,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 74.652778,
+      "genel": 72.557044,
+      "hasar": 86.805556,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 74.652778,
+      "sayisal_degisim": 1008,
+      "uc": 45.833333,
+      "yazi": 1008,
+      "yeni": 77.777778
+     },
+     "ag_ortak": {
+      "adim_normu": 1.562188,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 44.444444,
+      "gec": 65.277778,
+      "genel": 68.625992,
+      "hasar": 86.111111,
+      "kayip": 5.555556,
+      "komsu": 49.305556,
+      "max_yan_etki": 3.257683026912,
+      "salt": 67.361111,
+      "sayisal_degisim": 1008,
+      "uc": 18.055556,
+      "yazi": 1008,
+      "yeni": 70.833333
+     },
+     "ayni": {
+      "adim_normu": 2.926081,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 64.930556,
+      "genel": 62.946429,
+      "hasar": 75.0,
+      "kayip": 4.513889,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 66.319444,
+      "sayisal_degisim": 1008,
+      "uc": 25.0,
+      "yazi": 1008,
+      "yeni": 61.805556
+     },
+     "ayri": {
+      "adim_normu": 2.926081,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 66.319444,
+      "genel": 62.946429,
+      "hasar": 75.0,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 66.319444,
+      "sayisal_degisim": 1008,
+      "uc": 25.0,
+      "yazi": 1008,
+      "yeni": 64.583333
+     },
+     "basit": {
+      "adim_normu": 3.241487,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 76.041667,
+      "genel": 70.076885,
+      "hasar": 81.944444,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 76.041667,
+      "sayisal_degisim": 1008,
+      "uc": 43.055556,
+      "yazi": 1008,
+      "yeni": 76.388889
+     },
+     "donuk": {
+      "adim_normu": 0.0,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 51.041667,
+      "genel": 71.428571,
+      "hasar": 0.0,
+      "kayip": 1.388889,
+      "komsu": 0.0,
+      "max_yan_etki": 0,
+      "salt": 50.0,
+      "sayisal_degisim": 0,
+      "uc": 0.0,
+      "yazi": 0,
+      "yeni": 62.5
+     },
+     "eski": {
+      "adim_normu": 2.615331,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 40.972222,
+      "gec": 53.125,
+      "genel": 63.380456,
+      "hasar": 92.361111,
+      "kayip": 6.944444,
+      "komsu": 51.388889,
+      "max_yan_etki": 14.437196687261,
+      "salt": 55.902778,
+      "sayisal_degisim": 1008,
+      "uc": 11.111111,
+      "yazi": 1008,
+      "yeni": 65.277778
+     },
+     "taniksiz": {
+      "adim_normu": 2.185679,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 95.138889,
+      "genel": 83.382937,
+      "hasar": 6.944444,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 95.138889,
+      "sayisal_degisim": 1008,
+      "uc": 69.444444,
+      "yazi": 1008,
+      "yeni": 74.305556
+     }
+    }
+   },
+   "bagimsiz": {
+    "dunya": 12,
+    "esli": {
+     "ag-ag_ortak": {
+      "gec": [
+       28.47222,
+       22.91667,
+       34.72222
+      ],
+      "hasar": [
+       -41.66667,
+       -50.69444,
+       -34.02778
+      ],
+      "uc": [
+       70.83333,
+       62.5,
+       78.47222
+      ],
+      "yeni": [
+       7.63889,
+       -0.0,
+       17.36111
+      ]
+     },
+     "ag-basit": {
+      "gec": [
+       1.38889,
+       0.0,
+       3.125
+      ],
+      "hasar": [
+       -4.86111,
+       -6.94444,
+       -2.77778
+      ],
+      "uc": [
+       1.38889,
+       0.0,
+       3.47222
+      ],
+      "yeni": [
+       -1.38889,
+       -6.25,
+       3.47222
+      ]
+     },
+     "ag-eski": {
+      "gec": [
+       36.45833,
+       30.20833,
+       42.01389
+      ],
+      "hasar": [
+       -65.27778,
+       -75.69444,
+       -54.86111
+      ],
+      "uc": [
+       70.13889,
+       61.11111,
+       77.77778
+      ],
+      "yeni": [
+       3.47222,
+       -5.55556,
+       12.5
+      ]
+     },
+     "ag-taniksiz": {
+      "gec": [
+       0.69444,
+       0.0,
+       1.73611
+      ],
+      "hasar": [
+       -0.69444,
+       -2.77778,
+       1.38889
+      ],
+      "uc": [
+       6.25,
+       2.77778,
+       9.72222
+      ],
+      "yeni": [
+       2.08333,
+       -0.69444,
+       4.86111
+      ]
+     },
+     "ayni-eski": {
+      "gec": [
+       27.77778,
+       21.18056,
+       34.375
+      ],
+      "hasar": [
+       -52.08333,
+       -62.5,
+       -42.36111
+      ],
+      "uc": [
+       20.13889,
+       11.80556,
+       27.77778
+      ],
+      "yeni": [
+       -3.47222,
+       -11.80556,
+       5.55556
+      ]
+     },
+     "ayri-ayni": {
+      "gec": [
+       1.38889,
+       -0.34722,
+       3.125
+      ],
+      "hasar": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "uc": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "yeni": [
+       0.69444,
+       -7.63889,
+       8.33333
+      ]
+     }
+    },
+    "karar": {
+     "basitten_ustun": false,
+     "koruma": true,
+     "uygulama": false
+    },
+    "olcum": {
+     "ag": {
+      "adim_normu": 2.281451,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 100.0,
+      "genel": 89.0625,
+      "hasar": 1.388889,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 100.0,
+      "sayisal_degisim": 1008,
+      "uc": 100.0,
+      "yazi": 1008,
+      "yeni": 76.388889
+     },
+     "ag_ortak": {
+      "adim_normu": 1.175472,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 42.361111,
+      "gec": 71.527778,
+      "genel": 78.013393,
+      "hasar": 43.055556,
+      "kayip": 6.25,
+      "komsu": 42.361111,
+      "max_yan_etki": 3.412809476261,
+      "salt": 73.958333,
+      "sayisal_degisim": 1008,
+      "uc": 29.166667,
+      "yazi": 1008,
+      "yeni": 68.75
+     },
+     "ayni": {
+      "adim_normu": 2.40376,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 91.319444,
+      "genel": 84.68502,
+      "hasar": 14.583333,
+      "kayip": 2.430556,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 92.708333,
+      "sayisal_degisim": 1008,
+      "uc": 50.0,
+      "yazi": 1008,
+      "yeni": 69.444444
+     },
+     "ayri": {
+      "adim_normu": 2.40376,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 92.708333,
+      "genel": 84.68502,
+      "hasar": 14.583333,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 92.708333,
+      "sayisal_degisim": 1008,
+      "uc": 50.0,
+      "yazi": 1008,
+      "yeni": 70.138889
+     },
+     "basit": {
+      "adim_normu": 2.600038,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 98.611111,
+      "genel": 81.919643,
+      "hasar": 6.25,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 98.611111,
+      "sayisal_degisim": 1008,
+      "uc": 98.611111,
+      "yazi": 1008,
+      "yeni": 77.777778
+     },
+     "donuk": {
+      "adim_normu": 0.0,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 51.041667,
+      "genel": 71.428571,
+      "hasar": 0.0,
+      "kayip": 1.388889,
+      "komsu": 0.0,
+      "max_yan_etki": 0,
+      "salt": 50.0,
+      "sayisal_degisim": 0,
+      "uc": 0.0,
+      "yazi": 0,
+      "yeni": 62.5
+     },
+     "eski": {
+      "adim_normu": 1.915403,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 45.833333,
+      "gec": 63.541667,
+      "genel": 74.727183,
+      "hasar": 66.666667,
+      "kayip": 6.597222,
+      "komsu": 56.944444,
+      "max_yan_etki": 8.13572084908,
+      "salt": 64.583333,
+      "sayisal_degisim": 1008,
+      "uc": 29.861111,
+      "yazi": 1008,
+      "yeni": 72.916667
+     },
+     "taniksiz": {
+      "adim_normu": 2.346194,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 99.305556,
+      "genel": 87.177579,
+      "hasar": 2.083333,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 99.305556,
+      "sayisal_degisim": 1008,
+      "uc": 93.75,
+      "yazi": 1008,
+      "yeni": 74.305556
+     }
+    }
+   },
+   "ortak": {
+    "dunya": 12,
+    "esli": {
+     "ag-ag_ortak": {
+      "gec": [
+       26.38889,
+       19.79167,
+       32.98611
+      ],
+      "hasar": [
+       -40.97222,
+       -50.69444,
+       -31.94444
+      ],
+      "uc": [
+       62.5,
+       56.25,
+       68.05556
+      ],
+      "yeni": [
+       7.63889,
+       -1.38889,
+       17.36111
+      ]
+     },
+     "ag-basit": {
+      "gec": [
+       0.69444,
+       0.0,
+       2.08333
+      ],
+      "hasar": [
+       -1.38889,
+       -5.55556,
+       2.77778
+      ],
+      "uc": [
+       1.38889,
+       0.0,
+       3.47222
+      ],
+      "yeni": [
+       -0.69444,
+       -4.16667,
+       2.77778
+      ]
+     },
+     "ag-eski": {
+      "gec": [
+       36.45833,
+       31.94444,
+       41.31944
+      ],
+      "hasar": [
+       -80.55556,
+       -89.58333,
+       -72.22222
+      ],
+      "uc": [
+       88.88889,
+       84.72222,
+       93.05556
+      ],
+      "yeni": [
+       4.16667,
+       -3.47222,
+       13.19444
+      ]
+     },
+     "ag-taniksiz": {
+      "gec": [
+       4.16667,
+       2.08333,
+       6.25
+      ],
+      "hasar": [
+       -2.08333,
+       -8.33333,
+       4.16667
+      ],
+      "uc": [
+       30.55556,
+       22.91667,
+       38.19444
+      ],
+      "yeni": [
+       2.77778,
+       0.0,
+       5.55556
+      ]
+     },
+     "ayni-eski": {
+      "gec": [
+       10.76389,
+       3.47222,
+       18.75
+      ],
+      "hasar": [
+       -17.36111,
+       -27.08333,
+       -6.25
+      ],
+      "uc": [
+       23.61111,
+       15.27778,
+       31.94444
+      ],
+      "yeni": [
+       -12.5,
+       -22.22222,
+       -2.77778
+      ]
+     },
+     "ayri-ayni": {
+      "gec": [
+       0.69444,
+       -2.43056,
+       3.81944
+      ],
+      "hasar": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "uc": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "yeni": [
+       9.02778,
+       2.77778,
+       15.97222
+      ]
+     }
+    },
+    "karar": {
+     "basitten_ustun": false,
+     "koruma": true,
+     "uygulama": false
+    },
+    "olcum": {
+     "ag": {
+      "adim_normu": 2.339976,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 99.305556,
+      "genel": 88.59127,
+      "hasar": 4.861111,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 99.305556,
+      "sayisal_degisim": 1008,
+      "uc": 100.0,
+      "yazi": 1008,
+      "yeni": 77.083333
+     },
+     "ag_ortak": {
+      "adim_normu": 1.186043,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 43.75,
+      "gec": 72.916667,
+      "genel": 77.790179,
+      "hasar": 45.833333,
+      "kayip": 6.944444,
+      "komsu": 44.444444,
+      "max_yan_etki": 3.268671839012,
+      "salt": 75.347222,
+      "sayisal_degisim": 1008,
+      "uc": 37.5,
+      "yazi": 1008,
+      "yeni": 69.444444
+     },
+     "ayni": {
+      "adim_normu": 2.90104,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 73.611111,
+      "genel": 65.798611,
+      "hasar": 68.055556,
+      "kayip": 4.166667,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 74.305556,
+      "sayisal_degisim": 1008,
+      "uc": 34.722222,
+      "yazi": 1008,
+      "yeni": 60.416667
+     },
+     "ayri": {
+      "adim_normu": 2.90104,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 74.305556,
+      "genel": 65.798611,
+      "hasar": 68.055556,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 74.305556,
+      "sayisal_degisim": 1008,
+      "uc": 34.722222,
+      "yazi": 1008,
+      "yeni": 69.444444
+     },
+     "basit": {
+      "adim_normu": 2.600038,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 98.611111,
+      "genel": 81.919643,
+      "hasar": 6.25,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 98.611111,
+      "sayisal_degisim": 1008,
+      "uc": 98.611111,
+      "yazi": 1008,
+      "yeni": 77.777778
+     },
+     "donuk": {
+      "adim_normu": 0.0,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 51.041667,
+      "genel": 71.428571,
+      "hasar": 0.0,
+      "kayip": 1.388889,
+      "komsu": 0.0,
+      "max_yan_etki": 0,
+      "salt": 50.0,
+      "sayisal_degisim": 0,
+      "uc": 0.0,
+      "yazi": 0,
+      "yeni": 62.5
+     },
+     "eski": {
+      "adim_normu": 2.080711,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 43.055556,
+      "gec": 62.847222,
+      "genel": 67.323909,
+      "hasar": 85.416667,
+      "kayip": 4.513889,
+      "komsu": 54.861111,
+      "max_yan_etki": 7.170298850272,
+      "salt": 61.805556,
+      "sayisal_degisim": 1008,
+      "uc": 11.111111,
+      "yazi": 1008,
+      "yeni": 72.916667
+     },
+     "taniksiz": {
+      "adim_normu": 2.185679,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 95.138889,
+      "genel": 83.382937,
+      "hasar": 6.944444,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 95.138889,
+      "sayisal_degisim": 1008,
+      "uc": 69.444444,
+      "yazi": 1008,
+      "yeni": 74.305556
+     }
+    }
+   },
+   "tam_kopya": {
+    "dunya": 12,
+    "esli": {
+     "ag-ag_ortak": {
+      "gec": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "hasar": [
+       -15.625,
+       -18.75,
+       -13.19444
+      ],
+      "uc": [
+       21.875,
+       18.05556,
+       26.38889
+      ],
+      "yeni": [
+       4.16667,
+       -3.47222,
+       11.80556
+      ]
+     },
+     "ag-basit": {
+      "gec": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "hasar": [
+       3.81944,
+       0.69444,
+       7.29167
+      ],
+      "uc": [
+       -0.34722,
+       -2.08333,
+       1.38889
+      ],
+      "yeni": [
+       -0.0,
+       -3.47222,
+       3.47222
+      ]
+     },
+     "ag-eski": {
+      "gec": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "hasar": [
+       -27.43056,
+       -31.25,
+       -22.91667
+      ],
+      "uc": [
+       34.02778,
+       28.125,
+       39.23611
+      ],
+      "yeni": [
+       4.16667,
+       -1.38889,
+       10.41667
+      ]
+     },
+     "ag-taniksiz": {
+      "gec": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "hasar": [
+       3.125,
+       -1.04167,
+       7.29167
+      ],
+      "uc": [
+       17.36111,
+       13.54167,
+       21.52778
+      ],
+      "yeni": [
+       2.08333,
+       -2.08333,
+       6.25
+      ]
+     },
+     "ayni-eski": {
+      "gec": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "hasar": [
+       -19.79167,
+       -23.26389,
+       -16.66667
+      ],
+      "uc": [
+       9.02778,
+       3.125,
+       14.93056
+      ],
+      "yeni": [
+       -0.69444,
+       -5.55556,
+       3.47222
+      ]
+     },
+     "ayri-ayni": {
+      "gec": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "hasar": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "uc": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "yeni": [
+       1.38889,
+       -4.86111,
+       6.94444
+      ]
+     }
+    },
+    "karar": {
+     "basitten_ustun": false,
+     "koruma": true,
+     "uygulama": false
+    },
+    "olcum": {
+     "ag": {
+      "adim_normu": 2.557126,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 50.0,
+      "genel": 67.088294,
+      "hasar": 57.291667,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 50.0,
+      "sayisal_degisim": 1008,
+      "uc": 46.875,
+      "yazi": 1008,
+      "yeni": 72.222222
+     },
+     "ag_ortak": {
+      "adim_normu": 1.247039,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 25.0,
+      "gec": 50.0,
+      "genel": 67.571925,
+      "hasar": 72.916667,
+      "kayip": 7.465278,
+      "komsu": 29.166667,
+      "max_yan_etki": 3.641133031247,
+      "salt": 50.0,
+      "sayisal_degisim": 1008,
+      "uc": 25.0,
+      "yazi": 1008,
+      "yeni": 68.055556
+     },
+     "ayni": {
+      "adim_normu": 2.4582,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 50.0,
+      "genel": 61.297123,
+      "hasar": 64.930556,
+      "kayip": 2.604167,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 50.0,
+      "sayisal_degisim": 1008,
+      "uc": 21.875,
+      "yazi": 1008,
+      "yeni": 67.361111
+     },
+     "ayri": {
+      "adim_normu": 2.4582,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 50.0,
+      "genel": 61.297123,
+      "hasar": 64.930556,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 50.0,
+      "sayisal_degisim": 1008,
+      "uc": 21.875,
+      "yazi": 1008,
+      "yeni": 68.75
+     },
+     "basit": {
+      "adim_normu": 2.647205,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 50.0,
+      "genel": 65.525794,
+      "hasar": 53.472222,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 50.0,
+      "sayisal_degisim": 1008,
+      "uc": 47.222222,
+      "yazi": 1008,
+      "yeni": 72.222222
+     },
+     "donuk": {
+      "adim_normu": 0.0,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 50.0,
+      "genel": 71.428571,
+      "hasar": 0.0,
+      "kayip": 1.909722,
+      "komsu": 0.0,
+      "max_yan_etki": 0,
+      "salt": 50.0,
+      "sayisal_degisim": 0,
+      "uc": 0.0,
+      "yazi": 0,
+      "yeni": 62.5
+     },
+     "eski": {
+      "adim_normu": 1.866536,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 27.083333,
+      "gec": 50.0,
+      "genel": 65.910218,
+      "hasar": 84.722222,
+      "kayip": 6.944444,
+      "komsu": 37.5,
+      "max_yan_etki": 4.621010637532,
+      "salt": 50.0,
+      "sayisal_degisim": 1008,
+      "uc": 12.847222,
+      "yazi": 1008,
+      "yeni": 68.055556
+     },
+     "taniksiz": {
+      "adim_normu": 2.418547,
+      "agirlik_bayt": 10752,
+      "dokunulmayan": 0.0,
+      "gec": 50.0,
+      "genel": 65.277778,
+      "hasar": 54.166667,
+      "kayip": 0.0,
+      "komsu": 0.0,
+      "max_yan_etki": 0.0,
+      "salt": 50.0,
+      "sayisal_degisim": 1008,
+      "uc": 29.513889,
+      "yazi": 1008,
+      "yeni": 70.138889
+     }
+    }
+   }
+  }
+ },
+ "kapasite": {},
+ "karar": {
+  "basitten_ustun": false,
+  "koruma": true,
+  "uygulama": false
+ },
+ "sizinti_kontrolu": true
+}

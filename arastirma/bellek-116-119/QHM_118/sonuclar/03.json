@@ -1,0 +1,434 @@
+{
+ "sonuc": {
+  "dunya": 16,
+  "limit96": 36,
+  "sonuclar": {
+   "audio": {
+    "0": {
+     "benzer": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 0,
+       "yanlis": 432
+      }
+     },
+     "dis": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 1772,
+       "yanlis": 100
+      }
+     },
+     "eski": {
+      "esnek": {
+       "dogru": 1728,
+       "ret": 0,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 1728,
+       "ret": 0,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 1728,
+       "ret": 0,
+       "yanlis": 0
+      }
+     },
+     "yeni": {
+      "esnek": {
+       "dogru": 2016,
+       "ret": 0,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 2016,
+       "ret": 0,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 2016,
+       "ret": 0,
+       "yanlis": 0
+      }
+     }
+    },
+    "0.03": {
+     "benzer": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 0,
+       "yanlis": 432
+      }
+     },
+     "dis": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 1769,
+       "yanlis": 103
+      }
+     },
+     "eski": {
+      "esnek": {
+       "dogru": 1727,
+       "ret": 1,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 3,
+       "ret": 1725,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 1728,
+       "ret": 0,
+       "yanlis": 0
+      }
+     },
+     "yeni": {
+      "esnek": {
+       "dogru": 2016,
+       "ret": 0,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 8,
+       "ret": 2008,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 2016,
+       "ret": 0,
+       "yanlis": 0
+      }
+     }
+    },
+    "0.1": {
+     "benzer": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 13,
+       "yanlis": 419
+      }
+     },
+     "dis": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 1781,
+       "yanlis": 91
+      }
+     },
+     "eski": {
+      "esnek": {
+       "dogru": 50,
+       "ret": 1678,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 1728,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 1728,
+       "ret": 0,
+       "yanlis": 0
+      }
+     },
+     "yeni": {
+      "esnek": {
+       "dogru": 51,
+       "ret": 1965,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 2016,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 2016,
+       "ret": 0,
+       "yanlis": 0
+      }
+     }
+    }
+   },
+   "image": {
+    "0": {
+     "benzer": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 0,
+       "yanlis": 432
+      }
+     },
+     "dis": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 1722,
+       "yanlis": 150
+      }
+     },
+     "eski": {
+      "esnek": {
+       "dogru": 1728,
+       "ret": 0,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 1728,
+       "ret": 0,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 1728,
+       "ret": 0,
+       "yanlis": 0
+      }
+     },
+     "yeni": {
+      "esnek": {
+       "dogru": 2016,
+       "ret": 0,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 2016,
+       "ret": 0,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 2016,
+       "ret": 0,
+       "yanlis": 0
+      }
+     }
+    },
+    "0.03": {
+     "benzer": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 0,
+       "yanlis": 432
+      }
+     },
+     "dis": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 1730,
+       "yanlis": 142
+      }
+     },
+     "eski": {
+      "esnek": {
+       "dogru": 1718,
+       "ret": 10,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 21,
+       "ret": 1707,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 1728,
+       "ret": 0,
+       "yanlis": 0
+      }
+     },
+     "yeni": {
+      "esnek": {
+       "dogru": 2012,
+       "ret": 4,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 21,
+       "ret": 1995,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 2016,
+       "ret": 0,
+       "yanlis": 0
+      }
+     }
+    },
+    "0.1": {
+     "benzer": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 432,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 19,
+       "yanlis": 413
+      }
+     },
+     "dis": {
+      "esnek": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 1872,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 0,
+       "ret": 1723,
+       "yanlis": 149
+      }
+     },
+     "eski": {
+      "esnek": {
+       "dogru": 69,
+       "ret": 1659,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 1728,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 1728,
+       "ret": 0,
+       "yanlis": 0
+      }
+     },
+     "yeni": {
+      "esnek": {
+       "dogru": 111,
+       "ret": 1905,
+       "yanlis": 0
+      },
+      "kati": {
+       "dogru": 0,
+       "ret": 2016,
+       "yanlis": 0
+      },
+      "oran": {
+       "dogru": 2016,
+       "ret": 0,
+       "yanlis": 0
+      }
+     }
+    }
+   }
+  },
+  "tohum": 518300
+ },
+ "tur": 3
+}

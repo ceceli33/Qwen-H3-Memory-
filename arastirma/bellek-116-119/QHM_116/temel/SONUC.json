@@ -1,0 +1,2395 @@
+{
+  "denetim": {
+    "agirlik_bayt": 10752,
+    "esit_erken_sayilari": true,
+    "esit_on_okumalar": true,
+    "kesit": 24,
+    "kol_sayisi": 4,
+    "kopya_ikiz_yuzde": 50,
+    "kosul": "ortak",
+    "salt_okuma_esit": true
+  },
+  "egitim": {
+    "adim": 1176,
+    "ornek": 86016,
+    "parametre": 257
+  },
+  "gruplar": {
+    "A": {
+      "aldatici": {
+        "esli_fark": {
+          "ag-basit": {
+            "gec": [
+              0.625,
+              -4.5643,
+              5.8143
+            ],
+            "sabit_herhangi_hasar": [
+              3.3333,
+              -0.334,
+              7.0007
+            ],
+            "salt": [
+              -1.875,
+              -8.2482,
+              4.4982
+            ],
+            "ucunde": [
+              -0.0,
+              -7.3782,
+              7.3782
+            ]
+          },
+          "ag-es_zaman": {
+            "gec": [
+              3.3333,
+              -3.2902,
+              9.9568
+            ],
+            "sabit_herhangi_hasar": [
+              20.0,
+              13.879,
+              26.121
+            ],
+            "salt": [
+              -1.4583,
+              -9.0313,
+              6.1146
+            ],
+            "ucunde": [
+              0.8333,
+              -4.051,
+              5.7177
+            ]
+          },
+          "ag-gec_ag": {
+            "gec": [
+              -3.125,
+              -8.1017,
+              1.8517
+            ],
+            "sabit_herhangi_hasar": [
+              -1.25,
+              -4.8899,
+              2.3899
+            ],
+            "salt": [
+              -2.7083,
+              -8.0121,
+              2.5954
+            ],
+            "ucunde": [
+              1.6667,
+              -4.6093,
+              7.9426
+            ]
+          },
+          "ag-rastgele": {
+            "gec": [
+              3.125,
+              -2.7379,
+              8.9879
+            ],
+            "sabit_herhangi_hasar": [
+              19.5833,
+              13.2219,
+              25.9448
+            ],
+            "salt": [
+              -1.25,
+              -8.3546,
+              5.8546
+            ],
+            "ucunde": [
+              5.0,
+              -0.7151,
+              10.7151
+            ]
+          },
+          "ag_geri-ag": {
+            "gec": [
+              -0.4167,
+              -5.4344,
+              4.6011
+            ],
+            "sabit_herhangi_hasar": [
+              0.0,
+              -2.1917,
+              2.1917
+            ],
+            "salt": [
+              2.0833,
+              -3.1911,
+              7.3577
+            ],
+            "ucunde": [
+              3.3333,
+              -1.4683,
+              8.135
+            ]
+          },
+          "ag_geri-basit_geri": {
+            "gec": [
+              -2.0833,
+              -8.5817,
+              4.4151
+            ],
+            "sabit_herhangi_hasar": [
+              0.8333,
+              -2.2402,
+              3.9069
+            ],
+            "salt": [
+              -1.25,
+              -7.1884,
+              4.6884
+            ],
+            "ucunde": [
+              0.0,
+              -8.582,
+              8.582
+            ]
+          },
+          "basit_geri-basit": {
+            "gec": [
+              2.2917,
+              -0.2763,
+              4.8597
+            ],
+            "sabit_herhangi_hasar": [
+              2.5,
+              -1.3171,
+              6.3171
+            ],
+            "salt": [
+              1.4583,
+              -3.0276,
+              5.9443
+            ],
+            "ucunde": [
+              3.3333,
+              -2.7876,
+              9.4543
+            ]
+          }
+        },
+        "ortalamalar": {
+          "ag": {
+            "ek_gorev": 62.0833,
+            "erken_uyum": 34.5833,
+            "erken_yazim": 83.65,
+            "eskiye_donus": 73.3333,
+            "gec": 58.9583,
+            "gec_yeni_duzeltme": 10.4167,
+            "gec_yeni_hasar": 8.5417,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 46.25,
+            "sabit_gec": 66.6667,
+            "sabit_herhangi_hasar": 92.5,
+            "sabit_son": 67.0833,
+            "salt": 57.0833,
+            "son_degisim": 47.0833,
+            "ucunde": 15.0
+          },
+          "ag_geri": {
+            "ek_gorev": 63.3333,
+            "erken_uyum": 37.0833,
+            "erken_yazim": 83.65,
+            "eskiye_donus": 75.4167,
+            "gec": 58.5417,
+            "gec_yeni_duzeltme": 7.7083,
+            "gec_yeni_hasar": 8.3333,
+            "geri_sayisi": 5.2,
+            "ilk_degisim": 44.5833,
+            "sabit_gec": 71.6667,
+            "sabit_herhangi_hasar": 92.5,
+            "sabit_son": 68.3333,
+            "salt": 59.1667,
+            "son_degisim": 50.0,
+            "ucunde": 18.3333
+          },
+          "basit": {
+            "ek_gorev": 61.6667,
+            "erken_uyum": 26.25,
+            "erken_yazim": 77.75,
+            "eskiye_donus": 73.75,
+            "gec": 58.3333,
+            "gec_yeni_duzeltme": 5.8333,
+            "gec_yeni_hasar": 6.4583,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 42.5,
+            "sabit_gec": 72.9167,
+            "sabit_herhangi_hasar": 89.1667,
+            "sabit_son": 72.5,
+            "salt": 58.9583,
+            "son_degisim": 45.4167,
+            "ucunde": 15.0
+          },
+          "basit_geri": {
+            "ek_gorev": 60.0,
+            "erken_uyum": 25.8333,
+            "erken_yazim": 77.4,
+            "eskiye_donus": 75.0,
+            "gec": 60.625,
+            "gec_yeni_duzeltme": 6.6667,
+            "gec_yeni_hasar": 6.4583,
+            "geri_sayisi": 8.4,
+            "ilk_degisim": 45.4167,
+            "sabit_gec": 72.9167,
+            "sabit_herhangi_hasar": 91.6667,
+            "sabit_son": 70.4167,
+            "salt": 60.4167,
+            "son_degisim": 50.4167,
+            "ucunde": 18.3333
+          },
+          "es_zaman": {
+            "ek_gorev": 60.8333,
+            "erken_uyum": 22.0833,
+            "erken_yazim": 83.65,
+            "eskiye_donus": 75.8333,
+            "gec": 55.625,
+            "gec_yeni_duzeltme": 6.4583,
+            "gec_yeni_hasar": 9.375,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 39.5833,
+            "sabit_gec": 74.5833,
+            "sabit_herhangi_hasar": 72.5,
+            "sabit_son": 79.1667,
+            "salt": 58.5417,
+            "son_degisim": 37.9167,
+            "ucunde": 14.1667
+          },
+          "gec_ag": {
+            "ek_gorev": 58.3333,
+            "erken_uyum": 41.25,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 74.1667,
+            "gec": 62.0833,
+            "gec_yeni_duzeltme": 8.75,
+            "gec_yeni_hasar": 6.4583,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 43.75,
+            "sabit_gec": 75.0,
+            "sabit_herhangi_hasar": 93.75,
+            "sabit_son": 72.0833,
+            "salt": 59.7917,
+            "son_degisim": 47.5,
+            "ucunde": 13.3333
+          },
+          "rastgele": {
+            "ek_gorev": 61.25,
+            "erken_uyum": 21.25,
+            "erken_yazim": 41.45,
+            "eskiye_donus": 81.6667,
+            "gec": 55.8333,
+            "gec_yeni_duzeltme": 5.8333,
+            "gec_yeni_hasar": 8.3333,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 33.3333,
+            "sabit_gec": 72.9167,
+            "sabit_herhangi_hasar": 72.9167,
+            "sabit_son": 75.8333,
+            "salt": 58.3333,
+            "son_degisim": 40.8333,
+            "ucunde": 10.0
+          },
+          "yazma_yok": {
+            "ek_gorev": 57.9167,
+            "erken_uyum": 0.0,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 100.0,
+            "gec": 49.5833,
+            "gec_yeni_duzeltme": 1.0417,
+            "gec_yeni_hasar": 1.4583,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 0.0,
+            "sabit_gec": 97.0833,
+            "sabit_herhangi_hasar": 0.0,
+            "sabit_son": 100.0,
+            "salt": 50.0,
+            "son_degisim": 0.0,
+            "ucunde": 0.0
+          }
+        }
+      },
+      "bagimsiz": {
+        "esli_fark": {
+          "ag-basit": {
+            "gec": [
+              0.8333,
+              -3.8416,
+              5.5083
+            ],
+            "sabit_herhangi_hasar": [
+              2.5,
+              -8.0184,
+              13.0184
+            ],
+            "salt": [
+              0.8333,
+              -5.449,
+              7.1156
+            ],
+            "ucunde": [
+              -0.0,
+              -11.2467,
+              11.2467
+            ]
+          },
+          "ag-es_zaman": {
+            "gec": [
+              2.2917,
+              -1.5814,
+              6.1647
+            ],
+            "sabit_herhangi_hasar": [
+              34.5833,
+              25.0911,
+              44.0756
+            ],
+            "salt": [
+              -1.0417,
+              -6.9725,
+              4.8891
+            ],
+            "ucunde": [
+              4.1667,
+              -6.4578,
+              14.7911
+            ]
+          },
+          "ag-gec_ag": {
+            "gec": [
+              -1.6667,
+              -6.5837,
+              3.2503
+            ],
+            "sabit_herhangi_hasar": [
+              5.0,
+              -1.861,
+              11.861
+            ],
+            "salt": [
+              -2.0833,
+              -7.3955,
+              3.2289
+            ],
+            "ucunde": [
+              2.9167,
+              -6.232,
+              12.0653
+            ]
+          },
+          "ag-rastgele": {
+            "gec": [
+              3.3333,
+              -2.2758,
+              8.9424
+            ],
+            "sabit_herhangi_hasar": [
+              29.5833,
+              20.5935,
+              38.5731
+            ],
+            "salt": [
+              -1.0417,
+              -7.5823,
+              5.499
+            ],
+            "ucunde": [
+              7.5,
+              -0.9788,
+              15.9788
+            ]
+          },
+          "ag_geri-ag": {
+            "gec": [
+              1.6667,
+              -3.2909,
+              6.6242
+            ],
+            "sabit_herhangi_hasar": [
+              3.75,
+              -1.6888,
+              9.1888
+            ],
+            "salt": [
+              0.2083,
+              -4.1048,
+              4.5214
+            ],
+            "ucunde": [
+              -0.8333,
+              -8.4149,
+              6.7482
+            ]
+          },
+          "ag_geri-basit_geri": {
+            "gec": [
+              1.0417,
+              -4.209,
+              6.2923
+            ],
+            "sabit_herhangi_hasar": [
+              7.9167,
+              -0.1335,
+              15.9668
+            ],
+            "salt": [
+              -5.0,
+              -9.1294,
+              -0.8706
+            ],
+            "ucunde": [
+              -12.5,
+              -23.711,
+              -1.289
+            ]
+          },
+          "basit_geri-basit": {
+            "gec": [
+              1.4583,
+              -3.5743,
+              6.491
+            ],
+            "sabit_herhangi_hasar": [
+              -1.6667,
+              -7.5475,
+              4.2142
+            ],
+            "salt": [
+              6.0417,
+              1.2452,
+              10.8381
+            ],
+            "ucunde": [
+              11.6667,
+              3.2352,
+              20.0981
+            ]
+          }
+        },
+        "ortalamalar": {
+          "ag": {
+            "ek_gorev": 60.0,
+            "erken_uyum": 42.9167,
+            "erken_yazim": 78.55,
+            "eskiye_donus": 90.8333,
+            "gec": 70.0,
+            "gec_yeni_duzeltme": 6.6667,
+            "gec_yeni_hasar": 8.3333,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 54.1667,
+            "sabit_gec": 83.75,
+            "sabit_herhangi_hasar": 59.5833,
+            "sabit_son": 82.9167,
+            "salt": 71.6667,
+            "son_degisim": 60.4167,
+            "ucunde": 30.4167
+          },
+          "ag_geri": {
+            "ek_gorev": 57.9167,
+            "erken_uyum": 37.0833,
+            "erken_yazim": 78.55,
+            "eskiye_donus": 91.6667,
+            "gec": 71.6667,
+            "gec_yeni_duzeltme": 6.0417,
+            "gec_yeni_hasar": 6.25,
+            "geri_sayisi": 5.7,
+            "ilk_degisim": 54.1667,
+            "sabit_gec": 87.0833,
+            "sabit_herhangi_hasar": 63.3333,
+            "sabit_son": 85.8333,
+            "salt": 71.875,
+            "son_degisim": 57.9167,
+            "ucunde": 29.5833
+          },
+          "basit": {
+            "ek_gorev": 57.0833,
+            "erken_uyum": 32.5,
+            "erken_yazim": 68.8,
+            "eskiye_donus": 92.5,
+            "gec": 69.1667,
+            "gec_yeni_duzeltme": 5.625,
+            "gec_yeni_hasar": 7.2917,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 54.5833,
+            "sabit_gec": 83.75,
+            "sabit_herhangi_hasar": 57.0833,
+            "sabit_son": 86.25,
+            "salt": 70.8333,
+            "son_degisim": 55.4167,
+            "ucunde": 30.4167
+          },
+          "basit_geri": {
+            "ek_gorev": 57.0833,
+            "erken_uyum": 39.1667,
+            "erken_yazim": 65.6,
+            "eskiye_donus": 97.5,
+            "gec": 70.625,
+            "gec_yeni_duzeltme": 4.5833,
+            "gec_yeni_hasar": 10.8333,
+            "geri_sayisi": 7.55,
+            "ilk_degisim": 57.0833,
+            "sabit_gec": 86.6667,
+            "sabit_herhangi_hasar": 55.4167,
+            "sabit_son": 90.0,
+            "salt": 76.875,
+            "son_degisim": 63.75,
+            "ucunde": 42.0833
+          },
+          "es_zaman": {
+            "ek_gorev": 56.6667,
+            "erken_uyum": 21.25,
+            "erken_yazim": 78.55,
+            "eskiye_donus": 90.8333,
+            "gec": 67.7083,
+            "gec_yeni_duzeltme": 3.9583,
+            "gec_yeni_hasar": 8.9583,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 47.5,
+            "sabit_gec": 88.75,
+            "sabit_herhangi_hasar": 25.0,
+            "sabit_son": 92.9167,
+            "salt": 72.7083,
+            "son_degisim": 52.5,
+            "ucunde": 26.25
+          },
+          "gec_ag": {
+            "ek_gorev": 57.0833,
+            "erken_uyum": 45.4167,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 93.75,
+            "gec": 71.6667,
+            "gec_yeni_duzeltme": 5.625,
+            "gec_yeni_hasar": 7.7083,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 50.0,
+            "sabit_gec": 86.25,
+            "sabit_herhangi_hasar": 54.5833,
+            "sabit_son": 85.4167,
+            "salt": 73.75,
+            "son_degisim": 62.0833,
+            "ucunde": 27.5
+          },
+          "rastgele": {
+            "ek_gorev": 61.25,
+            "erken_uyum": 22.5,
+            "erken_yazim": 41.45,
+            "eskiye_donus": 94.1667,
+            "gec": 66.6667,
+            "gec_yeni_duzeltme": 3.75,
+            "gec_yeni_hasar": 9.7917,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 45.4167,
+            "sabit_gec": 87.9167,
+            "sabit_herhangi_hasar": 30.0,
+            "sabit_son": 92.5,
+            "salt": 72.7083,
+            "son_degisim": 52.9167,
+            "ucunde": 22.9167
+          },
+          "yazma_yok": {
+            "ek_gorev": 57.9167,
+            "erken_uyum": 0.0,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 100.0,
+            "gec": 49.5833,
+            "gec_yeni_duzeltme": 1.0417,
+            "gec_yeni_hasar": 1.4583,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 0.0,
+            "sabit_gec": 97.0833,
+            "sabit_herhangi_hasar": 0.0,
+            "sabit_son": 100.0,
+            "salt": 50.0,
+            "son_degisim": 0.0,
+            "ucunde": 0.0
+          }
+        }
+      },
+      "ortak": {
+        "esli_fark": {
+          "ag-basit": {
+            "gec": [
+              -2.7083,
+              -6.8703,
+              1.4536
+            ],
+            "sabit_herhangi_hasar": [
+              24.1667,
+              15.4092,
+              32.9241
+            ],
+            "salt": [
+              -1.25,
+              -6.6593,
+              4.1593
+            ],
+            "ucunde": [
+              -5.0,
+              -12.9425,
+              2.9425
+            ]
+          },
+          "ag-es_zaman": {
+            "gec": [
+              7.7083,
+              2.0752,
+              13.3415
+            ],
+            "sabit_herhangi_hasar": [
+              17.5,
+              10.3533,
+              24.6467
+            ],
+            "salt": [
+              7.5,
+              0.6976,
+              14.3024
+            ],
+            "ucunde": [
+              8.75,
+              1.7647,
+              15.7353
+            ]
+          },
+          "ag-gec_ag": {
+            "gec": [
+              -0.2083,
+              -3.4637,
+              3.047
+            ],
+            "sabit_herhangi_hasar": [
+              5.0,
+              0.3681,
+              9.6319
+            ],
+            "salt": [
+              -1.4583,
+              -5.1623,
+              2.2457
+            ],
+            "ucunde": [
+              1.25,
+              -5.1115,
+              7.6115
+            ]
+          },
+          "ag-rastgele": {
+            "gec": [
+              8.125,
+              3.4554,
+              12.7946
+            ],
+            "sabit_herhangi_hasar": [
+              14.5833,
+              6.4935,
+              22.6732
+            ],
+            "salt": [
+              7.9167,
+              2.2969,
+              13.5365
+            ],
+            "ucunde": [
+              12.9167,
+              6.4059,
+              19.4274
+            ]
+          },
+          "ag_geri-ag": {
+            "gec": [
+              -1.0417,
+              -4.4997,
+              2.4164
+            ],
+            "sabit_herhangi_hasar": [
+              -2.9167,
+              -7.8621,
+              2.0287
+            ],
+            "salt": [
+              -1.875,
+              -6.1881,
+              2.4381
+            ],
+            "ucunde": [
+              -6.6667,
+              -12.1238,
+              -1.2095
+            ]
+          },
+          "ag_geri-basit_geri": {
+            "gec": [
+              -4.5833,
+              -8.7272,
+              -0.4394
+            ],
+            "sabit_herhangi_hasar": [
+              19.5833,
+              12.3947,
+              26.7719
+            ],
+            "salt": [
+              -6.0417,
+              -10.9209,
+              -1.1625
+            ],
+            "ucunde": [
+              -12.9167,
+              -19.9019,
+              -5.9314
+            ]
+          },
+          "basit_geri-basit": {
+            "gec": [
+              0.8333,
+              -3.2961,
+              4.9627
+            ],
+            "sabit_herhangi_hasar": [
+              1.6667,
+              -4.0764,
+              7.4097
+            ],
+            "salt": [
+              2.9167,
+              -1.5166,
+              7.3499
+            ],
+            "ucunde": [
+              1.25,
+              -5.8264,
+              8.3264
+            ]
+          }
+        },
+        "ortalamalar": {
+          "ag": {
+            "ek_gorev": 59.1667,
+            "erken_uyum": 34.5833,
+            "erken_yazim": 83.65,
+            "eskiye_donus": 77.9167,
+            "gec": 63.9583,
+            "gec_yeni_duzeltme": 7.7083,
+            "gec_yeni_hasar": 9.7917,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 51.25,
+            "sabit_gec": 77.5,
+            "sabit_herhangi_hasar": 87.9167,
+            "sabit_son": 80.4167,
+            "salt": 66.0417,
+            "son_degisim": 51.6667,
+            "ucunde": 22.9167
+          },
+          "ag_geri": {
+            "ek_gorev": 62.9167,
+            "erken_uyum": 35.4167,
+            "erken_yazim": 83.65,
+            "eskiye_donus": 92.5,
+            "gec": 62.9167,
+            "gec_yeni_duzeltme": 6.25,
+            "gec_yeni_hasar": 7.5,
+            "geri_sayisi": 19.1,
+            "ilk_degisim": 42.5,
+            "sabit_gec": 79.1667,
+            "sabit_herhangi_hasar": 85.0,
+            "sabit_son": 80.8333,
+            "salt": 64.1667,
+            "son_degisim": 47.5,
+            "ucunde": 16.25
+          },
+          "basit": {
+            "ek_gorev": 60.4167,
+            "erken_uyum": 22.0833,
+            "erken_yazim": 71.3,
+            "eskiye_donus": 92.9167,
+            "gec": 66.6667,
+            "gec_yeni_duzeltme": 5.2083,
+            "gec_yeni_hasar": 5.8333,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 46.25,
+            "sabit_gec": 81.6667,
+            "sabit_herhangi_hasar": 63.75,
+            "sabit_son": 81.25,
+            "salt": 67.2917,
+            "son_degisim": 53.3333,
+            "ucunde": 27.9167
+          },
+          "basit_geri": {
+            "ek_gorev": 58.75,
+            "erken_uyum": 34.1667,
+            "erken_yazim": 66.2,
+            "eskiye_donus": 95.0,
+            "gec": 67.5,
+            "gec_yeni_duzeltme": 5.0,
+            "gec_yeni_hasar": 7.7083,
+            "geri_sayisi": 14.3,
+            "ilk_degisim": 50.4167,
+            "sabit_gec": 82.9167,
+            "sabit_herhangi_hasar": 65.4167,
+            "sabit_son": 87.0833,
+            "salt": 70.2083,
+            "son_degisim": 53.3333,
+            "ucunde": 29.1667
+          },
+          "es_zaman": {
+            "ek_gorev": 60.0,
+            "erken_uyum": 22.9167,
+            "erken_yazim": 83.65,
+            "eskiye_donus": 76.6667,
+            "gec": 56.25,
+            "gec_yeni_duzeltme": 5.625,
+            "gec_yeni_hasar": 7.9167,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 38.75,
+            "sabit_gec": 75.8333,
+            "sabit_herhangi_hasar": 70.4167,
+            "sabit_son": 79.1667,
+            "salt": 58.5417,
+            "son_degisim": 37.9167,
+            "ucunde": 14.1667
+          },
+          "gec_ag": {
+            "ek_gorev": 57.9167,
+            "erken_uyum": 43.3333,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 82.0833,
+            "gec": 64.1667,
+            "gec_yeni_duzeltme": 5.0,
+            "gec_yeni_hasar": 8.3333,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 45.4167,
+            "sabit_gec": 78.3333,
+            "sabit_herhangi_hasar": 82.9167,
+            "sabit_son": 80.8333,
+            "salt": 67.5,
+            "son_degisim": 54.1667,
+            "ucunde": 21.6667
+          },
+          "rastgele": {
+            "ek_gorev": 61.6667,
+            "erken_uyum": 21.25,
+            "erken_yazim": 41.45,
+            "eskiye_donus": 82.0833,
+            "gec": 55.8333,
+            "gec_yeni_duzeltme": 6.0417,
+            "gec_yeni_hasar": 8.3333,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 33.3333,
+            "sabit_gec": 72.9167,
+            "sabit_herhangi_hasar": 73.3333,
+            "sabit_son": 75.8333,
+            "salt": 58.125,
+            "son_degisim": 40.4167,
+            "ucunde": 10.0
+          },
+          "yazma_yok": {
+            "ek_gorev": 57.9167,
+            "erken_uyum": 0.0,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 100.0,
+            "gec": 49.5833,
+            "gec_yeni_duzeltme": 1.0417,
+            "gec_yeni_hasar": 1.4583,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 0.0,
+            "sabit_gec": 97.0833,
+            "sabit_herhangi_hasar": 0.0,
+            "sabit_son": 100.0,
+            "salt": 50.0,
+            "son_degisim": 0.0,
+            "ucunde": 0.0
+          }
+        }
+      },
+      "tam_kopya": {
+        "esli_fark": {
+          "ag-basit": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              2.7083,
+              -0.7728,
+              6.1895
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              -6.6667,
+              -12.4445,
+              -0.8888
+            ]
+          },
+          "ag-es_zaman": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              22.0833,
+              17.7413,
+              26.4254
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              -2.9167,
+              -6.4449,
+              0.6116
+            ]
+          },
+          "ag-gec_ag": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              -0.0,
+              -4.0014,
+              4.0014
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              -7.2917,
+              -11.4344,
+              -3.149
+            ]
+          },
+          "ag-rastgele": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              21.25,
+              18.093,
+              24.407
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              -1.0417,
+              -4.4414,
+              2.358
+            ]
+          },
+          "ag_geri-ag": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              0.625,
+              -1.4994,
+              2.7494
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              2.9167,
+              -0.6679,
+              6.5012
+            ]
+          },
+          "ag_geri-basit_geri": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              5.0,
+              1.6762,
+              8.3238
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              -3.125,
+              -7.9381,
+              1.6881
+            ]
+          },
+          "basit_geri-basit": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              -1.6667,
+              -3.1369,
+              -0.1965
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              -0.625,
+              -5.2429,
+              3.9929
+            ]
+          }
+        },
+        "ortalamalar": {
+          "ag": {
+            "ek_gorev": 65.0,
+            "erken_uyum": 27.0833,
+            "erken_yazim": 77.85,
+            "eskiye_donus": 85.0,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 7.3958,
+            "gec_yeni_hasar": 7.3958,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 33.5417,
+            "sabit_gec": 62.5,
+            "sabit_herhangi_hasar": 85.2083,
+            "sabit_son": 61.0417,
+            "salt": 50.0,
+            "son_degisim": 38.9583,
+            "ucunde": 10.0
+          },
+          "ag_geri": {
+            "ek_gorev": 65.8333,
+            "erken_uyum": 27.5,
+            "erken_yazim": 77.9,
+            "eskiye_donus": 86.0417,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 6.3542,
+            "gec_yeni_hasar": 6.3542,
+            "geri_sayisi": 5.9,
+            "ilk_degisim": 33.3333,
+            "sabit_gec": 62.7083,
+            "sabit_herhangi_hasar": 85.8333,
+            "sabit_son": 62.5,
+            "salt": 50.0,
+            "son_degisim": 37.5,
+            "ucunde": 12.9167
+          },
+          "basit": {
+            "ek_gorev": 62.9167,
+            "erken_uyum": 18.9583,
+            "erken_yazim": 72.85,
+            "eskiye_donus": 92.9167,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 6.1458,
+            "gec_yeni_hasar": 6.1458,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 32.7083,
+            "sabit_gec": 65.625,
+            "sabit_herhangi_hasar": 82.5,
+            "sabit_son": 65.4167,
+            "salt": 50.0,
+            "son_degisim": 34.5833,
+            "ucunde": 16.6667
+          },
+          "basit_geri": {
+            "ek_gorev": 65.0,
+            "erken_uyum": 19.375,
+            "erken_yazim": 72.2,
+            "eskiye_donus": 93.75,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 8.2292,
+            "gec_yeni_hasar": 8.2292,
+            "geri_sayisi": 7.5,
+            "ilk_degisim": 30.625,
+            "sabit_gec": 63.5417,
+            "sabit_herhangi_hasar": 80.8333,
+            "sabit_son": 65.0,
+            "salt": 50.0,
+            "son_degisim": 35.0,
+            "ucunde": 16.0417
+          },
+          "es_zaman": {
+            "ek_gorev": 62.0833,
+            "erken_uyum": 11.4583,
+            "erken_yazim": 77.85,
+            "eskiye_donus": 93.75,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 6.9792,
+            "gec_yeni_hasar": 6.9792,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 26.25,
+            "sabit_gec": 68.125,
+            "sabit_herhangi_hasar": 63.125,
+            "sabit_son": 66.25,
+            "salt": 50.0,
+            "son_degisim": 33.75,
+            "ucunde": 12.9167
+          },
+          "gec_ag": {
+            "ek_gorev": 65.0,
+            "erken_uyum": 28.3333,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 88.75,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 7.7083,
+            "gec_yeni_hasar": 7.7083,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 32.5,
+            "sabit_gec": 63.5417,
+            "sabit_herhangi_hasar": 85.2083,
+            "sabit_son": 60.625,
+            "salt": 50.0,
+            "son_degisim": 39.375,
+            "ucunde": 17.2917
+          },
+          "rastgele": {
+            "ek_gorev": 62.5,
+            "erken_uyum": 11.4583,
+            "erken_yazim": 41.45,
+            "eskiye_donus": 93.5417,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 5.625,
+            "gec_yeni_hasar": 5.625,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 24.5833,
+            "sabit_gec": 68.5417,
+            "sabit_herhangi_hasar": 63.9583,
+            "sabit_son": 69.375,
+            "salt": 50.0,
+            "son_degisim": 30.625,
+            "ucunde": 11.0417
+          },
+          "yazma_yok": {
+            "ek_gorev": 57.9167,
+            "erken_uyum": 0.0,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 100.0,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 1.25,
+            "gec_yeni_hasar": 1.25,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 0.0,
+            "sabit_gec": 97.5,
+            "sabit_herhangi_hasar": 0.0,
+            "sabit_son": 100.0,
+            "salt": 50.0,
+            "son_degisim": 0.0,
+            "ucunde": 0.0
+          }
+        }
+      }
+    },
+    "B": {
+      "aldatici": {
+        "esli_fark": {
+          "ag-basit": {
+            "gec": [
+              1.25,
+              -5.798,
+              8.298
+            ],
+            "sabit_herhangi_hasar": [
+              2.9167,
+              -1.6936,
+              7.527
+            ],
+            "salt": [
+              -0.8333,
+              -7.3961,
+              5.7294
+            ],
+            "ucunde": [
+              0.0,
+              -7.1579,
+              7.1579
+            ]
+          },
+          "ag-es_zaman": {
+            "gec": [
+              3.125,
+              -2.386,
+              8.636
+            ],
+            "sabit_herhangi_hasar": [
+              24.5833,
+              18.9993,
+              30.1674
+            ],
+            "salt": [
+              1.6667,
+              -4.0415,
+              7.3748
+            ],
+            "ucunde": [
+              -1.25,
+              -8.5491,
+              6.0491
+            ]
+          },
+          "ag-gec_ag": {
+            "gec": [
+              -3.9583,
+              -10.1078,
+              2.1912
+            ],
+            "sabit_herhangi_hasar": [
+              0.4167,
+              -3.267,
+              4.1003
+            ],
+            "salt": [
+              -5.4167,
+              -12.263,
+              1.4297
+            ],
+            "ucunde": [
+              -2.9167,
+              -9.4028,
+              3.5694
+            ]
+          },
+          "ag-rastgele": {
+            "gec": [
+              -3.125,
+              -9.022,
+              2.772
+            ],
+            "sabit_herhangi_hasar": [
+              24.1667,
+              18.6657,
+              29.6677
+            ],
+            "salt": [
+              -3.3333,
+              -9.804,
+              3.1373
+            ],
+            "ucunde": [
+              -1.6667,
+              -8.0689,
+              4.7356
+            ]
+          },
+          "ag_geri-ag": {
+            "gec": [
+              -1.875,
+              -6.3251,
+              2.5751
+            ],
+            "sabit_herhangi_hasar": [
+              1.25,
+              -2.1629,
+              4.6629
+            ],
+            "salt": [
+              2.9167,
+              -2.8508,
+              8.6841
+            ],
+            "ucunde": [
+              2.0833,
+              -4.7161,
+              8.8828
+            ]
+          },
+          "ag_geri-basit_geri": {
+            "gec": [
+              -3.5417,
+              -8.4127,
+              1.3293
+            ],
+            "sabit_herhangi_hasar": [
+              6.25,
+              1.5367,
+              10.9633
+            ],
+            "salt": [
+              1.6667,
+              -3.6793,
+              7.0127
+            ],
+            "ucunde": [
+              1.6667,
+              -6.3959,
+              9.7292
+            ]
+          },
+          "basit_geri-basit": {
+            "gec": [
+              2.9167,
+              -0.1892,
+              6.0226
+            ],
+            "sabit_herhangi_hasar": [
+              -2.0833,
+              -6.4437,
+              2.2771
+            ],
+            "salt": [
+              0.4167,
+              -3.6787,
+              4.512
+            ],
+            "ucunde": [
+              0.4167,
+              -5.309,
+              6.1423
+            ]
+          }
+        },
+        "ortalamalar": {
+          "ag": {
+            "ek_gorev": 72.5,
+            "erken_uyum": 41.25,
+            "erken_yazim": 83.15,
+            "eskiye_donus": 70.0,
+            "gec": 61.4583,
+            "gec_yeni_duzeltme": 7.5,
+            "gec_yeni_hasar": 5.4167,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 47.9167,
+            "sabit_gec": 69.1667,
+            "sabit_herhangi_hasar": 93.75,
+            "sabit_son": 70.0,
+            "salt": 59.375,
+            "son_degisim": 48.75,
+            "ucunde": 14.5833
+          },
+          "ag_geri": {
+            "ek_gorev": 70.8333,
+            "erken_uyum": 33.75,
+            "erken_yazim": 83.15,
+            "eskiye_donus": 67.5,
+            "gec": 59.5833,
+            "gec_yeni_duzeltme": 4.375,
+            "gec_yeni_hasar": 7.0833,
+            "geri_sayisi": 4.8,
+            "ilk_degisim": 53.75,
+            "sabit_gec": 66.6667,
+            "sabit_herhangi_hasar": 95.0,
+            "sabit_son": 69.1667,
+            "salt": 62.2917,
+            "son_degisim": 55.4167,
+            "ucunde": 16.6667
+          },
+          "basit": {
+            "ek_gorev": 71.6667,
+            "erken_uyum": 22.9167,
+            "erken_yazim": 77.65,
+            "eskiye_donus": 70.4167,
+            "gec": 60.2083,
+            "gec_yeni_duzeltme": 6.6667,
+            "gec_yeni_hasar": 6.6667,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 49.1667,
+            "sabit_gec": 70.0,
+            "sabit_herhangi_hasar": 90.8333,
+            "sabit_son": 70.8333,
+            "salt": 60.2083,
+            "son_degisim": 49.5833,
+            "ucunde": 14.5833
+          },
+          "basit_geri": {
+            "ek_gorev": 72.5,
+            "erken_uyum": 24.5833,
+            "erken_yazim": 77.55,
+            "eskiye_donus": 67.0833,
+            "gec": 63.125,
+            "gec_yeni_duzeltme": 8.125,
+            "gec_yeni_hasar": 5.625,
+            "geri_sayisi": 7.9,
+            "ilk_degisim": 50.0,
+            "sabit_gec": 70.8333,
+            "sabit_herhangi_hasar": 88.75,
+            "sabit_son": 72.9167,
+            "salt": 60.625,
+            "son_degisim": 48.3333,
+            "ucunde": 15.0
+          },
+          "es_zaman": {
+            "ek_gorev": 66.6667,
+            "erken_uyum": 22.5,
+            "erken_yazim": 83.15,
+            "eskiye_donus": 77.5,
+            "gec": 58.3333,
+            "gec_yeni_duzeltme": 7.5,
+            "gec_yeni_hasar": 6.875,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 42.0833,
+            "sabit_gec": 72.5,
+            "sabit_herhangi_hasar": 69.1667,
+            "sabit_son": 73.75,
+            "salt": 57.7083,
+            "son_degisim": 41.6667,
+            "ucunde": 15.8333
+          },
+          "gec_ag": {
+            "ek_gorev": 71.25,
+            "erken_uyum": 39.5833,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 73.3333,
+            "gec": 65.4167,
+            "gec_yeni_duzeltme": 6.6667,
+            "gec_yeni_hasar": 6.0417,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 42.0833,
+            "sabit_gec": 73.3333,
+            "sabit_herhangi_hasar": 93.3333,
+            "sabit_son": 75.8333,
+            "salt": 64.7917,
+            "son_degisim": 53.75,
+            "ucunde": 17.5
+          },
+          "rastgele": {
+            "ek_gorev": 67.9167,
+            "erken_uyum": 22.5,
+            "erken_yazim": 41.85,
+            "eskiye_donus": 77.0833,
+            "gec": 64.5833,
+            "gec_yeni_duzeltme": 8.125,
+            "gec_yeni_hasar": 6.25,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 42.5,
+            "sabit_gec": 80.0,
+            "sabit_herhangi_hasar": 69.5833,
+            "sabit_son": 80.0,
+            "salt": 62.7083,
+            "son_degisim": 45.4167,
+            "ucunde": 16.25
+          },
+          "yazma_yok": {
+            "ek_gorev": 65.8333,
+            "erken_uyum": 0.0,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 100.0,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 2.0833,
+            "gec_yeni_hasar": 2.0833,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 0.0,
+            "sabit_gec": 95.8333,
+            "sabit_herhangi_hasar": 0.0,
+            "sabit_son": 100.0,
+            "salt": 50.0,
+            "son_degisim": 0.0,
+            "ucunde": 0.0
+          }
+        }
+      },
+      "bagimsiz": {
+        "esli_fark": {
+          "ag-basit": {
+            "gec": [
+              -5.2083,
+              -9.4935,
+              -0.9232
+            ],
+            "sabit_herhangi_hasar": [
+              5.4167,
+              -4.1595,
+              14.9929
+            ],
+            "salt": [
+              -3.9583,
+              -8.5849,
+              0.6682
+            ],
+            "ucunde": [
+              -6.25,
+              -15.1862,
+              2.6862
+            ]
+          },
+          "ag-es_zaman": {
+            "gec": [
+              0.4167,
+              -3.2123,
+              4.0456
+            ],
+            "sabit_herhangi_hasar": [
+              31.25,
+              20.7487,
+              41.7513
+            ],
+            "salt": [
+              -2.7083,
+              -6.6225,
+              1.2058
+            ],
+            "ucunde": [
+              5.8333,
+              -3.6441,
+              15.3108
+            ]
+          },
+          "ag-gec_ag": {
+            "gec": [
+              -2.5,
+              -8.2778,
+              3.2778
+            ],
+            "sabit_herhangi_hasar": [
+              1.6667,
+              -10.5097,
+              13.843
+            ],
+            "salt": [
+              -3.125,
+              -8.3756,
+              2.1256
+            ],
+            "ucunde": [
+              -2.5,
+              -13.2443,
+              8.2443
+            ]
+          },
+          "ag-rastgele": {
+            "gec": [
+              -2.9167,
+              -8.2138,
+              2.3805
+            ],
+            "sabit_herhangi_hasar": [
+              31.25,
+              22.4038,
+              40.0962
+            ],
+            "salt": [
+              -2.0833,
+              -6.8389,
+              2.6723
+            ],
+            "ucunde": [
+              7.9167,
+              0.4871,
+              15.3462
+            ]
+          },
+          "ag_geri-ag": {
+            "gec": [
+              2.9167,
+              -2.4555,
+              8.2888
+            ],
+            "sabit_herhangi_hasar": [
+              -8.3333,
+              -15.4912,
+              -1.1754
+            ],
+            "salt": [
+              5.2083,
+              0.272,
+              10.1446
+            ],
+            "ucunde": [
+              7.5,
+              0.5809,
+              14.4191
+            ]
+          },
+          "ag_geri-basit_geri": {
+            "gec": [
+              -1.875,
+              -5.7994,
+              2.0494
+            ],
+            "sabit_herhangi_hasar": [
+              4.1667,
+              -3.3725,
+              11.7059
+            ],
+            "salt": [
+              1.6667,
+              -3.4498,
+              6.7831
+            ],
+            "ucunde": [
+              2.5,
+              -7.4714,
+              12.4714
+            ]
+          },
+          "basit_geri-basit": {
+            "gec": [
+              -0.4167,
+              -4.2074,
+              3.3741
+            ],
+            "sabit_herhangi_hasar": [
+              -7.0833,
+              -14.5986,
+              0.4319
+            ],
+            "salt": [
+              -0.4167,
+              -4.2599,
+              3.4265
+            ],
+            "ucunde": [
+              -1.25,
+              -9.574,
+              7.074
+            ]
+          }
+        },
+        "ortalamalar": {
+          "ag": {
+            "ek_gorev": 68.3333,
+            "erken_uyum": 42.5,
+            "erken_yazim": 78.9,
+            "eskiye_donus": 94.1667,
+            "gec": 69.7917,
+            "gec_yeni_duzeltme": 7.5,
+            "gec_yeni_hasar": 6.875,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 53.75,
+            "sabit_gec": 78.75,
+            "sabit_herhangi_hasar": 64.1667,
+            "sabit_son": 81.6667,
+            "salt": 69.1667,
+            "son_degisim": 56.6667,
+            "ucunde": 32.9167
+          },
+          "ag_geri": {
+            "ek_gorev": 71.6667,
+            "erken_uyum": 42.9167,
+            "erken_yazim": 78.9,
+            "eskiye_donus": 95.8333,
+            "gec": 72.7083,
+            "gec_yeni_duzeltme": 6.875,
+            "gec_yeni_hasar": 8.5417,
+            "geri_sayisi": 6.7,
+            "ilk_degisim": 60.8333,
+            "sabit_gec": 82.9167,
+            "sabit_herhangi_hasar": 55.8333,
+            "sabit_son": 85.8333,
+            "salt": 74.375,
+            "son_degisim": 62.9167,
+            "ucunde": 40.4167
+          },
+          "basit": {
+            "ek_gorev": 70.4167,
+            "erken_uyum": 30.4167,
+            "erken_yazim": 67.1,
+            "eskiye_donus": 93.75,
+            "gec": 75.0,
+            "gec_yeni_duzeltme": 7.7083,
+            "gec_yeni_hasar": 5.8333,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 59.5833,
+            "sabit_gec": 85.4167,
+            "sabit_herhangi_hasar": 58.75,
+            "sabit_son": 85.0,
+            "salt": 73.125,
+            "son_degisim": 61.25,
+            "ucunde": 39.1667
+          },
+          "basit_geri": {
+            "ek_gorev": 70.4167,
+            "erken_uyum": 40.4167,
+            "erken_yazim": 65.55,
+            "eskiye_donus": 96.6667,
+            "gec": 74.5833,
+            "gec_yeni_duzeltme": 7.2917,
+            "gec_yeni_hasar": 5.4167,
+            "geri_sayisi": 8.75,
+            "ilk_degisim": 62.0833,
+            "sabit_gec": 85.0,
+            "sabit_herhangi_hasar": 51.6667,
+            "sabit_son": 85.8333,
+            "salt": 72.7083,
+            "son_degisim": 59.5833,
+            "ucunde": 37.9167
+          },
+          "es_zaman": {
+            "ek_gorev": 68.3333,
+            "erken_uyum": 22.9167,
+            "erken_yazim": 78.9,
+            "eskiye_donus": 93.3333,
+            "gec": 69.375,
+            "gec_yeni_duzeltme": 5.4167,
+            "gec_yeni_hasar": 7.9167,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 49.5833,
+            "sabit_gec": 87.5,
+            "sabit_herhangi_hasar": 32.9167,
+            "sabit_son": 90.4167,
+            "salt": 71.875,
+            "son_degisim": 53.3333,
+            "ucunde": 27.0833
+          },
+          "gec_ag": {
+            "ek_gorev": 70.8333,
+            "erken_uyum": 42.0833,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 92.9167,
+            "gec": 72.2917,
+            "gec_yeni_duzeltme": 5.625,
+            "gec_yeni_hasar": 5.625,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 56.6667,
+            "sabit_gec": 81.6667,
+            "sabit_herhangi_hasar": 62.5,
+            "sabit_son": 83.3333,
+            "salt": 72.2917,
+            "son_degisim": 61.25,
+            "ucunde": 35.4167
+          },
+          "rastgele": {
+            "ek_gorev": 69.1667,
+            "erken_uyum": 21.25,
+            "erken_yazim": 41.85,
+            "eskiye_donus": 94.5833,
+            "gec": 72.7083,
+            "gec_yeni_duzeltme": 8.3333,
+            "gec_yeni_hasar": 6.875,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 46.6667,
+            "sabit_gec": 87.9167,
+            "sabit_herhangi_hasar": 32.9167,
+            "sabit_son": 90.4167,
+            "salt": 71.25,
+            "son_degisim": 52.0833,
+            "ucunde": 25.0
+          },
+          "yazma_yok": {
+            "ek_gorev": 65.8333,
+            "erken_uyum": 0.0,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 100.0,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 2.0833,
+            "gec_yeni_hasar": 2.0833,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 0.0,
+            "sabit_gec": 95.8333,
+            "sabit_herhangi_hasar": 0.0,
+            "sabit_son": 100.0,
+            "salt": 50.0,
+            "son_degisim": 0.0,
+            "ucunde": 0.0
+          }
+        }
+      },
+      "ortak": {
+        "esli_fark": {
+          "ag-basit": {
+            "gec": [
+              -1.875,
+              -7.1863,
+              3.4363
+            ],
+            "sabit_herhangi_hasar": [
+              21.25,
+              12.3497,
+              30.1503
+            ],
+            "salt": [
+              -2.7083,
+              -7.741,
+              2.3243
+            ],
+            "ucunde": [
+              -9.1667,
+              -17.0586,
+              -1.2747
+            ]
+          },
+          "ag-es_zaman": {
+            "gec": [
+              6.4583,
+              0.2441,
+              12.6726
+            ],
+            "sabit_herhangi_hasar": [
+              18.3333,
+              12.1863,
+              24.4804
+            ],
+            "salt": [
+              7.7083,
+              1.6971,
+              13.7196
+            ],
+            "ucunde": [
+              4.5833,
+              -3.7598,
+              12.9265
+            ]
+          },
+          "ag-gec_ag": {
+            "gec": [
+              -3.75,
+              -10.0419,
+              2.5419
+            ],
+            "sabit_herhangi_hasar": [
+              8.3333,
+              1.1754,
+              15.4912
+            ],
+            "salt": [
+              -2.0833,
+              -7.4704,
+              3.3037
+            ],
+            "ucunde": [
+              -0.4167,
+              -8.3668,
+              7.5334
+            ]
+          },
+          "ag-rastgele": {
+            "gec": [
+              0.4167,
+              -5.8433,
+              6.6766
+            ],
+            "sabit_herhangi_hasar": [
+              17.0833,
+              9.3373,
+              24.8294
+            ],
+            "salt": [
+              3.3333,
+              -2.917,
+              9.5837
+            ],
+            "ucunde": [
+              3.75,
+              -3.3489,
+              10.8489
+            ]
+          },
+          "ag_geri-ag": {
+            "gec": [
+              5.8333,
+              -0.0475,
+              11.7142
+            ],
+            "sabit_herhangi_hasar": [
+              0.8333,
+              -4.2122,
+              5.8789
+            ],
+            "salt": [
+              5.2083,
+              -0.5859,
+              11.0026
+            ],
+            "ucunde": [
+              7.5,
+              -2.2111,
+              17.2111
+            ]
+          },
+          "ag_geri-basit_geri": {
+            "gec": [
+              0.2083,
+              -3.5599,
+              3.9766
+            ],
+            "sabit_herhangi_hasar": [
+              19.1667,
+              10.3002,
+              28.0332
+            ],
+            "salt": [
+              -1.25,
+              -6.9826,
+              4.4826
+            ],
+            "ucunde": [
+              -3.75,
+              -14.6698,
+              7.1698
+            ]
+          },
+          "basit_geri-basit": {
+            "gec": [
+              3.75,
+              0.0663,
+              7.4337
+            ],
+            "sabit_herhangi_hasar": [
+              2.9167,
+              -4.8087,
+              10.642
+            ],
+            "salt": [
+              3.75,
+              -0.0932,
+              7.5932
+            ],
+            "ucunde": [
+              2.0833,
+              -6.487,
+              10.6537
+            ]
+          }
+        },
+        "ortalamalar": {
+          "ag": {
+            "ek_gorev": 72.0833,
+            "erken_uyum": 35.4167,
+            "erken_yazim": 83.15,
+            "eskiye_donus": 77.5,
+            "gec": 64.7917,
+            "gec_yeni_duzeltme": 6.0417,
+            "gec_yeni_hasar": 7.2917,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 50.8333,
+            "sabit_gec": 75.8333,
+            "sabit_herhangi_hasar": 87.0833,
+            "sabit_son": 76.25,
+            "salt": 66.0417,
+            "son_degisim": 55.8333,
+            "ucunde": 20.4167
+          },
+          "ag_geri": {
+            "ek_gorev": 67.5,
+            "erken_uyum": 34.1667,
+            "erken_yazim": 83.15,
+            "eskiye_donus": 87.9167,
+            "gec": 70.625,
+            "gec_yeni_duzeltme": 6.4583,
+            "gec_yeni_hasar": 7.0833,
+            "geri_sayisi": 18.7,
+            "ilk_degisim": 54.1667,
+            "sabit_gec": 86.6667,
+            "sabit_herhangi_hasar": 87.9167,
+            "sabit_son": 86.25,
+            "salt": 71.25,
+            "son_degisim": 56.25,
+            "ucunde": 27.9167
+          },
+          "basit": {
+            "ek_gorev": 69.5833,
+            "erken_uyum": 20.0,
+            "erken_yazim": 72.45,
+            "eskiye_donus": 86.25,
+            "gec": 66.6667,
+            "gec_yeni_duzeltme": 3.75,
+            "gec_yeni_hasar": 5.8333,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 54.5833,
+            "sabit_gec": 77.5,
+            "sabit_herhangi_hasar": 65.8333,
+            "sabit_son": 81.6667,
+            "salt": 68.75,
+            "son_degisim": 55.8333,
+            "ucunde": 29.5833
+          },
+          "basit_geri": {
+            "ek_gorev": 71.25,
+            "erken_uyum": 32.5,
+            "erken_yazim": 67.3,
+            "eskiye_donus": 92.0833,
+            "gec": 70.4167,
+            "gec_yeni_duzeltme": 6.6667,
+            "gec_yeni_hasar": 8.75,
+            "geri_sayisi": 17.25,
+            "ilk_degisim": 52.5,
+            "sabit_gec": 83.3333,
+            "sabit_herhangi_hasar": 68.75,
+            "sabit_son": 86.25,
+            "salt": 72.5,
+            "son_degisim": 58.75,
+            "ucunde": 31.6667
+          },
+          "es_zaman": {
+            "ek_gorev": 66.6667,
+            "erken_uyum": 22.5,
+            "erken_yazim": 83.15,
+            "eskiye_donus": 77.0833,
+            "gec": 58.3333,
+            "gec_yeni_duzeltme": 7.2917,
+            "gec_yeni_hasar": 7.2917,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 42.5,
+            "sabit_gec": 72.0833,
+            "sabit_herhangi_hasar": 68.75,
+            "sabit_son": 74.1667,
+            "salt": 58.3333,
+            "son_degisim": 42.5,
+            "ucunde": 15.8333
+          },
+          "gec_ag": {
+            "ek_gorev": 70.4167,
+            "erken_uyum": 38.75,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 78.75,
+            "gec": 68.5417,
+            "gec_yeni_duzeltme": 5.8333,
+            "gec_yeni_hasar": 5.4167,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 50.0,
+            "sabit_gec": 81.25,
+            "sabit_herhangi_hasar": 78.75,
+            "sabit_son": 82.9167,
+            "salt": 68.125,
+            "son_degisim": 53.3333,
+            "ucunde": 20.8333
+          },
+          "rastgele": {
+            "ek_gorev": 67.9167,
+            "erken_uyum": 22.5,
+            "erken_yazim": 41.85,
+            "eskiye_donus": 77.0833,
+            "gec": 64.375,
+            "gec_yeni_duzeltme": 8.3333,
+            "gec_yeni_hasar": 6.6667,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 42.5,
+            "sabit_gec": 79.5833,
+            "sabit_herhangi_hasar": 70.0,
+            "sabit_son": 79.5833,
+            "salt": 62.7083,
+            "son_degisim": 45.8333,
+            "ucunde": 16.6667
+          },
+          "yazma_yok": {
+            "ek_gorev": 65.8333,
+            "erken_uyum": 0.0,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 100.0,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 2.0833,
+            "gec_yeni_hasar": 2.0833,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 0.0,
+            "sabit_gec": 95.8333,
+            "sabit_herhangi_hasar": 0.0,
+            "sabit_son": 100.0,
+            "salt": 50.0,
+            "son_degisim": 0.0,
+            "ucunde": 0.0
+          }
+        }
+      },
+      "tam_kopya": {
+        "esli_fark": {
+          "ag-basit": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              0.8333,
+              -1.8209,
+              3.4876
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              2.5,
+              -3.03,
+              8.03
+            ]
+          },
+          "ag-es_zaman": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              21.0417,
+              16.7286,
+              25.3548
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              3.5417,
+              -2.1269,
+              9.2102
+            ]
+          },
+          "ag-gec_ag": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              -2.2917,
+              -4.3393,
+              -0.244
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              -1.875,
+              -8.9337,
+              5.1837
+            ]
+          },
+          "ag-rastgele": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              20.8333,
+              15.6935,
+              25.9732
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              1.0417,
+              -4.209,
+              6.2923
+            ]
+          },
+          "ag_geri-ag": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              -0.0,
+              -2.5307,
+              2.5307
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              0.0,
+              -3.9001,
+              3.9001
+            ]
+          },
+          "ag_geri-basit_geri": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              0.4167,
+              -3.7272,
+              4.5606
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              0.2083,
+              -2.857,
+              3.2737
+            ]
+          },
+          "basit_geri-basit": {
+            "gec": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sabit_herhangi_hasar": [
+              0.4167,
+              -2.5441,
+              3.3774
+            ],
+            "salt": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ucunde": [
+              2.2917,
+              -1.7334,
+              6.3167
+            ]
+          }
+        },
+        "ortalamalar": {
+          "ag": {
+            "ek_gorev": 67.5,
+            "erken_uyum": 26.0417,
+            "erken_yazim": 78.05,
+            "eskiye_donus": 82.5,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 5.7292,
+            "gec_yeni_hasar": 5.7292,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 36.25,
+            "sabit_gec": 64.7917,
+            "sabit_herhangi_hasar": 86.6667,
+            "sabit_son": 63.3333,
+            "salt": 50.0,
+            "son_degisim": 36.6667,
+            "ucunde": 15.8333
+          },
+          "ag_geri": {
+            "ek_gorev": 68.3333,
+            "erken_uyum": 25.8333,
+            "erken_yazim": 78.0,
+            "eskiye_donus": 83.9583,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 6.0417,
+            "gec_yeni_hasar": 6.0417,
+            "geri_sayisi": 6.3,
+            "ilk_degisim": 35.2083,
+            "sabit_gec": 63.75,
+            "sabit_herhangi_hasar": 86.6667,
+            "sabit_son": 62.9167,
+            "salt": 50.0,
+            "son_degisim": 37.0833,
+            "ucunde": 15.8333
+          },
+          "basit": {
+            "ek_gorev": 65.8333,
+            "erken_uyum": 18.125,
+            "erken_yazim": 73.7,
+            "eskiye_donus": 88.125,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 6.25,
+            "gec_yeni_hasar": 6.25,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 39.1667,
+            "sabit_gec": 62.9167,
+            "sabit_herhangi_hasar": 85.8333,
+            "sabit_son": 65.8333,
+            "salt": 50.0,
+            "son_degisim": 34.1667,
+            "ucunde": 13.3333
+          },
+          "basit_geri": {
+            "ek_gorev": 71.25,
+            "erken_uyum": 16.875,
+            "erken_yazim": 73.6,
+            "eskiye_donus": 90.2083,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 5.4167,
+            "gec_yeni_hasar": 5.4167,
+            "geri_sayisi": 8.4,
+            "ilk_degisim": 41.25,
+            "sabit_gec": 62.0833,
+            "sabit_herhangi_hasar": 86.25,
+            "sabit_son": 64.1667,
+            "salt": 50.0,
+            "son_degisim": 35.8333,
+            "ucunde": 15.625
+          },
+          "es_zaman": {
+            "ek_gorev": 67.0833,
+            "erken_uyum": 13.75,
+            "erken_yazim": 78.05,
+            "eskiye_donus": 92.7083,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 7.1875,
+            "gec_yeni_hasar": 7.1875,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 26.4583,
+            "sabit_gec": 69.7917,
+            "sabit_herhangi_hasar": 65.625,
+            "sabit_son": 65.4167,
+            "salt": 50.0,
+            "son_degisim": 34.5833,
+            "ucunde": 12.2917
+          },
+          "gec_ag": {
+            "ek_gorev": 69.1667,
+            "erken_uyum": 27.5,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 86.0417,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 5.1042,
+            "gec_yeni_hasar": 5.1042,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 39.1667,
+            "sabit_gec": 61.0417,
+            "sabit_herhangi_hasar": 88.9583,
+            "sabit_son": 57.9167,
+            "salt": 50.0,
+            "son_degisim": 42.0833,
+            "ucunde": 17.7083
+          },
+          "rastgele": {
+            "ek_gorev": 68.75,
+            "erken_uyum": 12.5,
+            "erken_yazim": 41.85,
+            "eskiye_donus": 94.375,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 6.1458,
+            "gec_yeni_hasar": 6.1458,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 27.5,
+            "sabit_gec": 67.9167,
+            "sabit_herhangi_hasar": 65.8333,
+            "sabit_son": 65.2083,
+            "salt": 50.0,
+            "son_degisim": 34.7917,
+            "ucunde": 14.7917
+          },
+          "yazma_yok": {
+            "ek_gorev": 65.8333,
+            "erken_uyum": 0.0,
+            "erken_yazim": 0.0,
+            "eskiye_donus": 100.0,
+            "gec": 50.0,
+            "gec_yeni_duzeltme": 2.0833,
+            "gec_yeni_hasar": 2.0833,
+            "geri_sayisi": 0.0,
+            "ilk_degisim": 0.0,
+            "sabit_gec": 95.8333,
+            "sabit_herhangi_hasar": 0.0,
+            "sabit_son": 100.0,
+            "salt": 50.0,
+            "son_degisim": 0.0,
+            "ucunde": 0.0
+          }
+        }
+      }
+    }
+  },
+  "iki_grup_gecis": false,
+  "kod_sha256": "75326799a61823490bc0ca27f809fb5a56c706398bbb572903db0dc54b430f9f",
+  "plan_sha256": "172d57c39936e53ebba6dc2264848534c5aa8bca5b0cafc53a82df5079abfadc",
+  "yazma_butcesi": 84
+}

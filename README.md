@@ -1,8 +1,18 @@
 # Qwen-H3-Memory-
 
-## Çalışma kitabı · Bölüm 2 başladı
+## Çalışma kitabı · Bölüm 2
 
-**111–115 · 29 Aralık 2026** · [Bölümü oku](BOLUM_2.md) · [Deneyler ve tekrar komutları](arastirma/bellek-111-115/README.md) · [Son kayıt · QHM 115](arastirma/bellek-111-115/QHM_115/README.md)
+**QHM 116–119 · 29 Aralık 2026** · [Bölümü oku](BOLUM_2.md) · [Kod ve tekrar komutları](arastirma/bellek-116-119/README.md) · [Son kayıt · QHM 119](arastirma/bellek-116-119/QHM_119/README.md)
+
+**Bir yanlışı düzeltmek için bütün geçmişi yeniden okumak gerekiyor mu?** QHM 119’da ağ, önceden hazırlanan bir özetle yalnız uyuşmazlık gördüğü bölgeleri güncelledi. 40 yapay dünyada ek gözlemlerden sonra 4.320 yanıtta doğruluk %74,28’den %94,44’e çıktı. Korunan 5.398 doğru yanıtın hiçbiri bozulmadı. Aynı koruma iki yanlışı da kilitledi.
+
+[116 · Koruma](arastirma/bellek-116-119/QHM_116/) · [117 · Büyüme](arastirma/bellek-116-119/QHM_117/) · [117 · Bağlarca 3B](arastirma/bellek-116-119/QHM_117_Baglarca_3B/) · [118 · Geri çekme](arastirma/bellek-116-119/QHM_118/) · [119 · Yerel düzeltme](arastirma/bellek-116-119/QHM_119/)
+
+Bağlarca’nın görüntü ve ses özeti **28 bayt** tutuyor. Kayıt bilgileri ve ağ ayrı yer kaplıyor. [Karşılaştırma tablosu](arastirma/bellek-116-119/QHM_119/denetim/OZET.csv) ve [çevrimdışı denetim](arastirma/bellek-116-119/dogrula.py) herkese açık.
+
+### Önceki deneyler · 111–115
+
+**111–115 · 29 Aralık 2026** · [Bölümü oku](BOLUM_2.md) · [Deneyler ve tekrar komutları](arastirma/bellek-111-115/README.md) · [QHM 115](arastirma/bellek-111-115/QHM_115/README.md)
 
 **Ağ hangi anıyı ne zaman saklamalı?** QHM 115, hızlı yanıtları ayrı bir bellek için seçmeyi öğrendi. İki ayrı grupta 7.680 kaydın 7.422 ve 7.460’ını bütün kritik aşamalarda doğru korudu. Aynı yanlışın birçok kanaldan geldiği ortamda hasar %5 sınırını aştı. QHM 113 karşılaştırma ölçütü olarak kaldı.
 

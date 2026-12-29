@@ -1,0 +1,92 @@
+[
+ {
+  "baslangic": "2026-12-29T16:05:35.147+03:00",
+  "bitis": "2026-12-29T16:05:37.855+03:00",
+  "kaynak": "deney.py",
+  "onceki": "b4ccec3739496d18c4220710dd92df281c35845c90012f9d3c2a999bb3beb36c",
+  "saniye": 2.707,
+  "sira": 1,
+  "sonuc": "b709e81ac6b9869ff53c501b7d17e933bf85b9604daa0fcb26b74a38eaa8584a"
+ },
+ {
+  "baslangic": "2026-12-29T16:05:37.858+03:00",
+  "bitis": "2026-12-29T16:05:40.112+03:00",
+  "kaynak": "deney.py",
+  "onceki": "93fd0fd3be158be05ec8edad4aac55d05b20fdcd996114248eb976d4e6b3ddf4",
+  "saniye": 2.254,
+  "sira": 2,
+  "sonuc": "517de4ed41bd3b4d6a21e621cf1884db6dc4f4e611cdc238f9adb4754ec13c2e"
+ },
+ {
+  "baslangic": "2026-12-29T16:05:40.116+03:00",
+  "bitis": "2026-12-29T16:05:41.177+03:00",
+  "kaynak": "deney.py",
+  "onceki": "aeb93848c15276f6f73272ae391e15c604185eaacc0266f40be5d187bf902064",
+  "saniye": 1.061,
+  "sira": 3,
+  "sonuc": "308a68543594d06ec06c905956c70e3c5e89a35e9fc95bdc1c2ff218b12e81bd"
+ },
+ {
+  "baslangic": "2026-12-29T16:05:41.184+03:00",
+  "bitis": "2026-12-29T16:05:50.418+03:00",
+  "kaynak": "deney.py",
+  "onceki": "ff9fd71d0db2261daf3df2e693cc8ff369a509c6bfd3b97815a90bf9788ab8cd",
+  "saniye": 9.235,
+  "sira": 4,
+  "sonuc": "663ce20ac77ebb8192b23727a4e0ad2c683617ede233b7629cd14c6e42510b71"
+ },
+ {
+  "baslangic": "2026-12-29T16:05:50.450+03:00",
+  "bitis": "2026-12-29T16:05:56.184+03:00",
+  "kaynak": "deney.py",
+  "onceki": "2a6971b11ebeff11a923223b3ce7f047a81f10a11d218843fd76bdb74a8e57d3",
+  "saniye": 5.734,
+  "sira": 5,
+  "sonuc": "e48f742053702047435bff58212f3970adf0f1a3220bab790db2a0a67f3a44fd"
+ },
+ {
+  "baslangic": "2026-12-29T16:05:56.212+03:00",
+  "bitis": "2026-12-29T16:05:58.882+03:00",
+  "kaynak": "deney.py",
+  "onceki": "e5a51ba668f1c339ce0e028a4e4ec0ad7b6e08dd163bddcbd0ccca88216c8a42",
+  "saniye": 2.67,
+  "sira": 6,
+  "sonuc": "a60aae1ed2b88718570d78b9e0d73c7386efde963c50357984553a73e9230f38"
+ },
+ {
+  "baslangic": "2026-12-29T16:05:58.897+03:00",
+  "bitis": "2026-12-29T16:06:06.157+03:00",
+  "kaynak": "deney.py",
+  "onceki": "83e4c75e2eea4f94805b31c567f9d44ed54ce947b58ca3157fc94d998911d97f",
+  "saniye": 7.26,
+  "sira": 7,
+  "sonuc": "d3a0236a36b3d6f3672f0d0b2d649bea725e57881af810159157792b6fa82d55"
+ },
+ {
+  "baslangic": "2026-12-29T16:06:06.170+03:00",
+  "bitis": "2026-12-29T16:06:09.070+03:00",
+  "kaynak": "deney.py",
+  "onceki": "c5a80c409687d877e958b82f6e49e710f2600f37d34a7389281d5adfad2f642a",
+  "saniye": 2.9,
+  "sira": 8,
+  "sonuc": "10fda8308a01ddff76d5dbd109a5a2fe31821632e8c6e09270a6c0444c1bbcc4"
+ },
+ {
+  "baslangic": "2026-12-29T16:06:09.078+03:00",
+  "bitis": "2026-12-29T16:06:17.658+03:00",
+  "kaynak": "deney.py",
+  "onceki": "4d20008f7c515e191e0901d83a4e3a18294ba7d7303964ac5dc917ff345d6941",
+  "saniye": 8.58,
+  "sira": 9,
+  "sonuc": "d14aaaf83b6df99f34eaed750714c0c1329b712ea11abb14f245d0f6e436abd3"
+ },
+ {
+  "baslangic": "2026-12-29T16:06:17.673+03:00",
+  "bitis": "2026-12-29T16:06:19.259+03:00",
+  "kaynak": "deney.py",
+  "onceki": "fc34955534c36d5a3a5257ebaf7070f3e88f9e09cda76b54525d663d8fb27920",
+  "saniye": 1.586,
+  "sira": 10,
+  "sonuc": "7065a7f9a21d984c1815cec70d8ddcba868c49c31cb8bfad8a529cbe2ed95d87"
+ }
+]

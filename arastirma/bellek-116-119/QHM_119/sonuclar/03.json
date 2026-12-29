@@ -1,0 +1,172 @@
+{
+ "sonuc": {
+  "adim": 0.125,
+  "ayirt_edici": 3072,
+  "dunya": 96,
+  "hata": 0.1,
+  "kosullar": {
+   "degisim": {
+    "1/16": {
+     "kanit": {
+      "brier": 0.16010000854140696,
+      "dogru": 2443,
+      "guncelleme": 3072,
+      "guven": 0.4279366904004293,
+      "kararsiz": 96,
+      "olay": 49152,
+      "son16_brier": 0.2313243379892005,
+      "son16_dogru": 1029,
+      "sorgu": 3072,
+      "yanlis": 533
+     },
+     "saat": {
+      "brier": 0.24309981006735024,
+      "dogru": 2624,
+      "guncelleme": 49152,
+      "guven": 0.017649260437480375,
+      "kararsiz": 96,
+      "olay": 49152,
+      "son16_brier": 0.24337183115246683,
+      "son16_dogru": 1317,
+      "sorgu": 3072,
+      "yanlis": 352
+     }
+    },
+    "1/2": {
+     "kanit": {
+      "brier": 0.16010000854140696,
+      "dogru": 2443,
+      "guncelleme": 3072,
+      "guven": 0.4279366904004293,
+      "kararsiz": 96,
+      "olay": 6144,
+      "son16_brier": 0.2313243379892005,
+      "son16_dogru": 1029,
+      "sorgu": 3072,
+      "yanlis": 533
+     },
+     "saat": {
+      "brier": 0.15727336831327574,
+      "dogru": 2632,
+      "guncelleme": 6144,
+      "guven": 0.2776486353234782,
+      "kararsiz": 96,
+      "olay": 6144,
+      "son16_brier": 0.18079228978349274,
+      "son16_dogru": 1225,
+      "sorgu": 3072,
+      "yanlis": 344
+     }
+    },
+    "1/64": {
+     "kanit": {
+      "brier": 0.16010000854140696,
+      "dogru": 2443,
+      "guncelleme": 3072,
+      "guven": 0.4279366904004293,
+      "kararsiz": 96,
+      "olay": 196608,
+      "son16_brier": 0.2313243379892005,
+      "son16_dogru": 1029,
+      "sorgu": 3072,
+      "yanlis": 533
+     },
+     "saat": {
+      "brier": 0.2499897330144203,
+      "dogru": 2624,
+      "guncelleme": 196608,
+      "guven": 2.689554474791252e-05,
+      "kararsiz": 96,
+      "olay": 196608,
+      "son16_brier": 0.2499900765411939,
+      "son16_dogru": 1317,
+      "sorgu": 3072,
+      "yanlis": 352
+     }
+    }
+   },
+   "sabit": {
+    "1/16": {
+     "kanit": {
+      "brier": 0.05444554288470955,
+      "dogru": 2950,
+      "guncelleme": 3072,
+      "guven": 0.6134377360228043,
+      "kararsiz": 96,
+      "olay": 49152,
+      "son16_brier": 0.0200154066758057,
+      "son16_dogru": 1536,
+      "sorgu": 3072,
+      "yanlis": 26
+     },
+     "saat": {
+      "brier": 0.2425699184725709,
+      "dogru": 2700,
+      "guncelleme": 49152,
+      "guven": 0.017747508776705768,
+      "kararsiz": 96,
+      "olay": 49152,
+      "son16_brier": 0.24231204796290814,
+      "son16_dogru": 1393,
+      "sorgu": 3072,
+      "yanlis": 276
+     }
+    },
+    "1/2": {
+     "kanit": {
+      "brier": 0.05444554288470955,
+      "dogru": 2950,
+      "guncelleme": 3072,
+      "guven": 0.6134377360228043,
+      "kararsiz": 96,
+      "olay": 6144,
+      "son16_brier": 0.0200154066758057,
+      "son16_dogru": 1536,
+      "sorgu": 3072,
+      "yanlis": 26
+     },
+     "saat": {
+      "brier": 0.1170080083516898,
+      "dogru": 2938,
+      "guncelleme": 6144,
+      "guven": 0.33020400629256147,
+      "kararsiz": 96,
+      "olay": 6144,
+      "son16_brier": 0.10026156986032086,
+      "son16_dogru": 1531,
+      "sorgu": 3072,
+      "yanlis": 38
+     }
+    },
+    "1/64": {
+     "kanit": {
+      "brier": 0.05444554288470955,
+      "dogru": 2950,
+      "guncelleme": 3072,
+      "guven": 0.6134377360228043,
+      "kararsiz": 96,
+      "olay": 196608,
+      "son16_brier": 0.0200154066758057,
+      "son16_dogru": 1536,
+      "sorgu": 3072,
+      "yanlis": 26
+     },
+     "saat": {
+      "brier": 0.24998904599399174,
+      "dogru": 2700,
+      "guncelleme": 196608,
+      "guven": 2.6895755536705986e-05,
+      "kararsiz": 96,
+      "olay": 196608,
+      "son16_brier": 0.24998870250033678,
+      "son16_dogru": 1393,
+      "sorgu": 3072,
+      "yanlis": 276
+     }
+    }
+   }
+  },
+  "seed": 729000
+ },
+ "tur": 3
+}

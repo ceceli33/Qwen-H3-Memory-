@@ -1,0 +1,28 @@
+{
+ "ag": {
+  "bag": 180,
+  "bayt": 6987,
+  "boyut": 56,
+  "buyuyen": 25,
+  "ek": 45,
+  "kaynak": 27,
+  "surum": 1
+ },
+ "bozuk_ret": 7759,
+ "etiketsiz": 126,
+ "model_halka_bayt": 11855,
+ "ornek": {
+  "ag_sha": "f74083d7ecfbad74a6118b65118fb23c7fcb4450ef7e4f725edf9baaa26a58ed",
+  "arti": 67,
+  "cevap": 126,
+  "cevap_sha": "03713165b2c56b1b8c25db1562693c9bf6928296c555cde8aabf45fb76f3b8c5",
+  "dka_bayt": 4096,
+  "dka_sha": "89fc88c194b6d34b11ac6bf0481bd4097be53c42f67c031a39a88da574c66503",
+  "eksi": 59,
+  "model_bayt": 7759
+ },
+ "oturum": 10,
+ "siradan_bagimsiz": 126,
+ "tum_sha": "3071ce5109706d599c536e3f1428d7cba9ab926a3aec6192d73c02958fd7614d",
+ "yeniden_uretim": 243
+}

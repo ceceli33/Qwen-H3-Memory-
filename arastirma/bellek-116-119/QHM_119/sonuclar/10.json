@@ -1,0 +1,28 @@
+{
+ "sonuc": {
+  "ag_bayt": 7804,
+  "duzeltme": {
+   "ac": 16,
+   "aday": 256,
+   "bolge": 16,
+   "cozum": 256,
+   "kapat": 8,
+   "ret": 0
+  },
+  "es_yanit": 126,
+  "kararlar": {
+   "enerji": null,
+   "kazanc": true,
+   "koruma": true,
+   "secici": true,
+   "yakin": true
+  },
+  "kod_bayt": 3024,
+  "ornek_sha": "383f9bc29a7de295b70ae35eec7cac41ef0d87bf691fc057874a2b0b9e5959e8",
+  "ret": 6,
+  "son_kod": 108,
+  "tekrar": true,
+  "yon_bayt": 2376
+ },
+ "tur": 10
+}

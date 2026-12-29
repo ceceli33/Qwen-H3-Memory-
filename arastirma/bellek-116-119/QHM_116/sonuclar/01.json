@@ -1,0 +1,32 @@
+{
+ "eslesme": 2,
+ "ozgun": {
+  "ayri_ayni_secim": {
+   "diger_yazilar_gerekli": 0,
+   "gec": 87.7193,
+   "ilk_hata": 38,
+   "kendi_basina_yeterli": 38,
+   "kendisine_yazilmamis": 0,
+   "sabit": 228,
+   "salt": 94.0789
+  },
+  "ayri_yeniden_sec": {
+   "diger_yazilar_gerekli": 0,
+   "gec": 90.5702,
+   "ilk_hata": 48,
+   "kendi_basina_yeterli": 48,
+   "kendisine_yazilmamis": 0,
+   "sabit": 228,
+   "salt": 98.9035
+  },
+  "ozgun": {
+   "diger_yazilar_gerekli": 124,
+   "gec": 66.6667,
+   "ilk_hata": 146,
+   "kendi_basina_yeterli": 22,
+   "kendisine_yazilmamis": 104,
+   "sabit": 228,
+   "salt": 69.5175
+  }
+ }
+}

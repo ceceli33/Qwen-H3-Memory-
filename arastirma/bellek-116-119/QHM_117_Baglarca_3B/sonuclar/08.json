@@ -1,0 +1,283 @@
+{
+ "gruplar": {
+  "A": {
+   "bozulma": {
+    "bayt": 4096,
+    "crc_ret": 4072,
+    "diger_yapi_ret": 24,
+    "fazla_denenen": 1,
+    "fazla_ret": 1,
+    "kesik_denenen": 4096,
+    "kesik_ret": 4096,
+    "tek_bit_denenen": 4096,
+    "tek_bit_ret": 4096
+   },
+   "gorsel_ses": {
+    "canli": {
+     "dogru": 242,
+     "n": 243,
+     "ret": 1,
+     "yanlis": 0
+    },
+    "eksik_hedef": {
+     "eksik_satir_secildi": 0,
+     "n": 27,
+     "ret": 26,
+     "yanlis": 1
+    },
+    "eksik_sorgu": {
+     "n": 3,
+     "ret": 3
+    },
+    "ikiz": {
+     "n": 27,
+     "ret": 27,
+     "yanlis": 0
+    },
+    "kaymis_es": {
+     "adres_dogru": 126,
+     "dogru": 0,
+     "n": 126,
+     "ozet_dogru": 0,
+     "ret": 0,
+     "yanlis": 126,
+     "yanlis_adres": 0,
+     "yanlis_ozet": 126
+    },
+    "silinmis": {
+     "ayni_bolge": 15,
+     "ipucu_cakisan": 0,
+     "n": 117,
+     "ret": 102,
+     "sahte": 15,
+     "teslim_ozeti_ayni": 0
+    },
+    "tek_satir": {
+     "n": 27,
+     "ret": 27
+    },
+    "temiz": {
+     "adres_dogru": 126,
+     "dogru": 126,
+     "n": 126,
+     "ozet_dogru": 126,
+     "ret": 0,
+     "yanlis": 0,
+     "yanlis_adres": 0,
+     "yanlis_ozet": 0
+    }
+   },
+   "kayit": {
+    "bayt": 4096,
+    "bayt_ayni": true,
+    "esikler": [
+     0.6499999761581421,
+     0.6499999761581421
+    ],
+    "eslesen_kod": 7056,
+    "ezilen": 117,
+    "ilk": 117,
+    "kalan": 126,
+    "kapasite": 126,
+    "nicemleme_en_buyuk": 0.06666678190231323,
+    "son": 242,
+    "toplam": 243
+   },
+   "ses_gorsel": {
+    "canli": {
+     "dogru": 242,
+     "n": 243,
+     "ret": 1,
+     "yanlis": 0
+    },
+    "eksik_hedef": {
+     "eksik_satir_secildi": 0,
+     "n": 27,
+     "ret": 23,
+     "yanlis": 4
+    },
+    "eksik_sorgu": {
+     "n": 3,
+     "ret": 3
+    },
+    "ikiz": {
+     "n": 27,
+     "ret": 27,
+     "yanlis": 0
+    },
+    "kaymis_es": {
+     "adres_dogru": 0,
+     "dogru": 0,
+     "n": 126,
+     "ozet_dogru": 0,
+     "ret": 0,
+     "yanlis": 126,
+     "yanlis_adres": 126,
+     "yanlis_ozet": 126
+    },
+    "silinmis": {
+     "ayni_bolge": 6,
+     "ipucu_cakisan": 0,
+     "n": 117,
+     "ret": 111,
+     "sahte": 6,
+     "teslim_ozeti_ayni": 0
+    },
+    "tek_satir": {
+     "n": 27,
+     "ret": 27
+    },
+    "temiz": {
+     "adres_dogru": 126,
+     "dogru": 126,
+     "n": 126,
+     "ozet_dogru": 126,
+     "ret": 0,
+     "yanlis": 0,
+     "yanlis_adres": 0,
+     "yanlis_ozet": 0
+    }
+   }
+  },
+  "B": {
+   "bozulma": {
+    "bayt": 4096,
+    "crc_ret": 4072,
+    "diger_yapi_ret": 24,
+    "fazla_denenen": 1,
+    "fazla_ret": 1,
+    "kesik_denenen": 4096,
+    "kesik_ret": 4096,
+    "tek_bit_denenen": 4096,
+    "tek_bit_ret": 4096
+   },
+   "gorsel_ses": {
+    "canli": {
+     "dogru": 242,
+     "n": 243,
+     "ret": 1,
+     "yanlis": 0
+    },
+    "eksik_hedef": {
+     "eksik_satir_secildi": 0,
+     "n": 27,
+     "ret": 25,
+     "yanlis": 2
+    },
+    "eksik_sorgu": {
+     "n": 3,
+     "ret": 3
+    },
+    "ikiz": {
+     "n": 27,
+     "ret": 27,
+     "yanlis": 0
+    },
+    "kaymis_es": {
+     "adres_dogru": 126,
+     "dogru": 0,
+     "n": 126,
+     "ozet_dogru": 0,
+     "ret": 0,
+     "yanlis": 126,
+     "yanlis_adres": 0,
+     "yanlis_ozet": 126
+    },
+    "silinmis": {
+     "ayni_bolge": 9,
+     "ipucu_cakisan": 0,
+     "n": 117,
+     "ret": 108,
+     "sahte": 9,
+     "teslim_ozeti_ayni": 0
+    },
+    "tek_satir": {
+     "n": 27,
+     "ret": 27
+    },
+    "temiz": {
+     "adres_dogru": 126,
+     "dogru": 126,
+     "n": 126,
+     "ozet_dogru": 126,
+     "ret": 0,
+     "yanlis": 0,
+     "yanlis_adres": 0,
+     "yanlis_ozet": 0
+    }
+   },
+   "kayit": {
+    "bayt": 4096,
+    "bayt_ayni": true,
+    "esikler": [
+     0.6499999761581421,
+     0.6499999761581421
+    ],
+    "eslesen_kod": 7056,
+    "ezilen": 117,
+    "ilk": 117,
+    "kalan": 126,
+    "kapasite": 126,
+    "nicemleme_en_buyuk": 0.06666678190231323,
+    "son": 242,
+    "toplam": 243
+   },
+   "ses_gorsel": {
+    "canli": {
+     "dogru": 242,
+     "n": 243,
+     "ret": 1,
+     "yanlis": 0
+    },
+    "eksik_hedef": {
+     "eksik_satir_secildi": 0,
+     "n": 27,
+     "ret": 23,
+     "yanlis": 4
+    },
+    "eksik_sorgu": {
+     "n": 3,
+     "ret": 3
+    },
+    "ikiz": {
+     "n": 27,
+     "ret": 27,
+     "yanlis": 0
+    },
+    "kaymis_es": {
+     "adres_dogru": 0,
+     "dogru": 0,
+     "n": 126,
+     "ozet_dogru": 0,
+     "ret": 0,
+     "yanlis": 126,
+     "yanlis_adres": 126,
+     "yanlis_ozet": 126
+    },
+    "silinmis": {
+     "ayni_bolge": 7,
+     "ipucu_cakisan": 0,
+     "n": 117,
+     "ret": 110,
+     "sahte": 7,
+     "teslim_ozeti_ayni": 0
+    },
+    "tek_satir": {
+     "n": 27,
+     "ret": 27
+    },
+    "temiz": {
+     "adres_dogru": 126,
+     "dogru": 126,
+     "n": 126,
+     "ozet_dogru": 126,
+     "ret": 0,
+     "yanlis": 0,
+     "yanlis_adres": 0,
+     "yanlis_ozet": 0
+    }
+   }
+  }
+ },
+ "oturum": 8
+}
