@@ -1,0 +1,1274 @@
+{
+ "7100": {
+  "selection": {
+   "single": {
+    "epoch": 3,
+    "hits": [
+     21680,
+     21796,
+     21938
+    ]
+   },
+   "joint": {
+    "epoch": 3,
+    "hits": [
+     21953,
+     22038,
+     22067
+    ]
+   },
+   "four": {
+    "epoch": 3,
+    "hits": [
+     21924,
+     22084,
+     22114
+    ]
+   }
+  },
+  "training": 72430,
+  "development": 23887,
+  "A2": {
+   "overall": {
+    "single": {
+     "n": 368640,
+     "hits": 335077,
+     "stable": 184320,
+     "stable_hits": 174203,
+     "changed": 91998,
+     "changed_hits": 73286,
+     "pairs": 2304,
+     "both": 1933,
+     "stable_runs4": 343,
+     "audit_n": 80363,
+     "audit_positive": 73027
+    },
+    "joint": {
+     "n": 368640,
+     "hits": 337620,
+     "stable": 184320,
+     "stable_hits": 174132,
+     "changed": 91998,
+     "changed_hits": 75257,
+     "pairs": 2304,
+     "both": 1983,
+     "stable_runs4": 325,
+     "audit_n": 80363,
+     "audit_positive": 73633
+    },
+    "four": {
+     "n": 368640,
+     "hits": 338737,
+     "stable": 184320,
+     "stable_hits": 173796,
+     "changed": 91998,
+     "changed_hits": 76235,
+     "pairs": 2304,
+     "both": 1999,
+     "stable_runs4": 345,
+     "audit_n": 80363,
+     "audit_positive": 73763
+    }
+   },
+   "paired_points": {
+    "four_minus_joint": [
+     0.303005642,
+     0.236002604,
+     0.370551215
+    ],
+    "four_minus_single": [
+     0.992838542,
+     0.906032986,
+     1.07991536
+    ],
+    "stable_minus_joint": [
+     -0.182291667,
+     -0.234375,
+     -0.12749566
+    ],
+    "both_minus_joint": [
+     0.694444444,
+     -0.130208333,
+     1.51909722
+    ],
+    "changed_minus_joint": [
+     1.06306659,
+     0.872535794,
+     1.2590668
+    ],
+    "four_minus_half": [
+     0.127224392,
+     0.0944010417,
+     0.159505208
+    ],
+    "four_minus_frozen": [
+     0.0670030382,
+     0.0284830729,
+     0.106608073
+    ],
+    "longwrong_minus_joint": [
+     0.868055556,
+     0.217013889,
+     1.5625
+    ],
+    "independent": [
+     0.465494792,
+     0.353190104,
+     0.579427083
+    ],
+    "two_copies": [
+     0.354817708,
+     0.231119792,
+     0.475260417
+    ],
+    "burst": [
+     -0.131835938,
+     -0.299479167,
+     0.0390625
+    ],
+    "rare": [
+     0.903320312,
+     0.64453125,
+     1.17675781
+    ],
+    "shared_clean": [
+     0.226236979,
+     0.068359375,
+     0.385742188
+    ],
+    "shared_misleading": [
+     0,
+     0,
+     0
+    ]
+   },
+   "monitor": {
+    "worlds": 384,
+    "received": 96485,
+    "actions_including_warmup": 442368,
+    "online_steps": [
+     59619,
+     96485,
+     96485,
+     91588
+    ],
+    "max_copy_priority_shift": 0,
+    "changed_worlds": [
+     256,
+     384,
+     384,
+     384
+    ],
+    "rms_weight_displacement": [
+     0.0554901292,
+     0.197772586,
+     0.0603555278,
+     0.0267124384
+    ],
+    "write_rate_min_mean_max": [
+     0.149380564,
+     0.586699436,
+     0.947512846
+    ]
+   }
+  },
+  "B2": {
+   "overall": {
+    "single": {
+     "n": 368640,
+     "hits": 312030,
+     "stable": 184320,
+     "stable_hits": 167249,
+     "changed": 92245,
+     "changed_hits": 59635,
+     "pairs": 2304,
+     "both": 1733,
+     "stable_runs4": 719,
+     "audit_n": 78490,
+     "audit_positive": 61524
+    },
+    "joint": {
+     "n": 368640,
+     "hits": 316838,
+     "stable": 184320,
+     "stable_hits": 166585,
+     "changed": 92245,
+     "changed_hits": 65289,
+     "pairs": 2304,
+     "both": 1766,
+     "stable_runs4": 683,
+     "audit_n": 78490,
+     "audit_positive": 62643
+    },
+    "four": {
+     "n": 368640,
+     "hits": 317533,
+     "stable": 184320,
+     "stable_hits": 166792,
+     "changed": 92245,
+     "changed_hits": 64885,
+     "pairs": 2304,
+     "both": 1778,
+     "stable_runs4": 706,
+     "audit_n": 78490,
+     "audit_positive": 62661
+    }
+   },
+   "paired_points": {
+    "four_minus_joint": [
+     0.188530816,
+     0.0764973958,
+     0.301378038
+    ],
+    "four_minus_single": [
+     1.49278429,
+     1.3297526,
+     1.65256076
+    ],
+    "stable_minus_joint": [
+     0.112304688,
+     -0.0629340278,
+     0.284830729
+    ],
+    "both_minus_joint": [
+     0.520833333,
+     -0.564236111,
+     1.64930556
+    ],
+    "changed_minus_joint": [
+     -0.437964117,
+     -0.793925871,
+     -0.084367192
+    ],
+    "four_minus_half": [
+     0.0157335069,
+     -0.0569661458,
+     0.0927734375
+    ],
+    "four_minus_frozen": [
+     -0.0493706597,
+     -0.147569444,
+     0.045844184
+    ],
+    "longwrong_minus_joint": [
+     0.998263889,
+     -0.520833333,
+     2.51736111
+    ],
+    "independent": [
+     0.8203125,
+     0.600585938,
+     1.04329427
+    ],
+    "two_copies": [
+     0.0276692708,
+     -0.192057292,
+     0.250651042
+    ],
+    "burst": [
+     -0.846354167,
+     -1.14257812,
+     -0.556640625
+    ],
+    "rare": [
+     1.51204427,
+     0.961914062,
+     2.08658854
+    ],
+    "shared_clean": [
+     -0.382486979,
+     -0.651041667,
+     -0.115559896
+    ],
+    "shared_misleading": [
+     0,
+     0,
+     0
+    ]
+   },
+   "monitor": {
+    "worlds": 384,
+    "received": 94122,
+    "actions_including_warmup": 442368,
+    "online_steps": [
+     57436,
+     94122,
+     94122,
+     89519
+    ],
+    "max_copy_priority_shift": 0,
+    "changed_worlds": [
+     256,
+     384,
+     384,
+     384
+    ],
+    "rms_weight_displacement": [
+     0.0668217917,
+     0.444065057,
+     0.0864386949,
+     0.0602186225
+    ],
+    "write_rate_min_mean_max": [
+     0.143687802,
+     0.5642081,
+     0.947915392
+    ]
+   }
+  }
+ },
+ "7101": {
+  "selection": {
+   "single": {
+    "epoch": 3,
+    "hits": [
+     21665,
+     21833,
+     21928
+    ]
+   },
+   "joint": {
+    "epoch": 3,
+    "hits": [
+     21963,
+     22047,
+     22091
+    ]
+   },
+   "four": {
+    "epoch": 3,
+    "hits": [
+     21718,
+     22126,
+     22154
+    ]
+   }
+  },
+  "training": 72430,
+  "development": 23887,
+  "A2": {
+   "overall": {
+    "single": {
+     "n": 368640,
+     "hits": 335762,
+     "stable": 184320,
+     "stable_hits": 174103,
+     "changed": 91998,
+     "changed_hits": 74760,
+     "pairs": 2304,
+     "both": 1948,
+     "stable_runs4": 352,
+     "audit_n": 80363,
+     "audit_positive": 73149
+    },
+    "joint": {
+     "n": 368640,
+     "hits": 337958,
+     "stable": 184320,
+     "stable_hits": 174080,
+     "changed": 91998,
+     "changed_hits": 75275,
+     "pairs": 2304,
+     "both": 1982,
+     "stable_runs4": 315,
+     "audit_n": 80363,
+     "audit_positive": 73681
+    },
+    "four": {
+     "n": 368640,
+     "hits": 339470,
+     "stable": 184320,
+     "stable_hits": 174361,
+     "changed": 91998,
+     "changed_hits": 76608,
+     "pairs": 2304,
+     "both": 2007,
+     "stable_runs4": 318,
+     "audit_n": 80363,
+     "audit_positive": 73884
+    }
+   },
+   "paired_points": {
+    "four_minus_joint": [
+     0.41015625,
+     0.345052083,
+     0.477430556
+    ],
+    "four_minus_single": [
+     1.00585938,
+     0.906304253,
+     1.10568576
+    ],
+    "stable_minus_joint": [
+     0.152452257,
+     0.0965711806,
+     0.208333333
+    ],
+    "both_minus_joint": [
+     1.08506944,
+     0.434027778,
+     1.73611111
+    ],
+    "changed_minus_joint": [
+     1.44894454,
+     1.26253854,
+     1.64256771
+    ],
+    "four_minus_half": [
+     0.0604926215,
+     0.0417751736,
+     0.0800238715
+    ],
+    "four_minus_frozen": [
+     0.0192599826,
+     -0.0168185764,
+     0.0537109375
+    ],
+    "longwrong_minus_joint": [
+     0.130208333,
+     -0.434027778,
+     0.737847222
+    ],
+    "independent": [
+     0.232747396,
+     0.126953125,
+     0.343424479
+    ],
+    "two_copies": [
+     0.110677083,
+     -0.0048828125,
+     0.227864583
+    ],
+    "burst": [
+     0.239257812,
+     0.100911458,
+     0.375976562
+    ],
+    "rare": [
+     1.25651042,
+     1.00911458,
+     1.51367188
+    ],
+    "shared_clean": [
+     0.621744792,
+     0.442708333,
+     0.797526042
+    ],
+    "shared_misleading": [
+     0,
+     0,
+     0
+    ]
+   },
+   "monitor": {
+    "worlds": 384,
+    "received": 96485,
+    "actions_including_warmup": 442368,
+    "online_steps": [
+     59619,
+     96485,
+     96485,
+     91852
+    ],
+    "max_copy_priority_shift": 0,
+    "changed_worlds": [
+     256,
+     384,
+     384,
+     384
+    ],
+    "rms_weight_displacement": [
+     0.0723849292,
+     0.186246845,
+     0.0663949812,
+     0.00960075179
+    ],
+    "write_rate_min_mean_max": [
+     0.103206277,
+     0.261039472,
+     0.795153405
+    ]
+   }
+  },
+  "B2": {
+   "overall": {
+    "single": {
+     "n": 368640,
+     "hits": 313768,
+     "stable": 184320,
+     "stable_hits": 166454,
+     "changed": 92245,
+     "changed_hits": 63331,
+     "pairs": 2304,
+     "both": 1793,
+     "stable_runs4": 772,
+     "audit_n": 78490,
+     "audit_positive": 61668
+    },
+    "joint": {
+     "n": 368640,
+     "hits": 315712,
+     "stable": 184320,
+     "stable_hits": 165797,
+     "changed": 92245,
+     "changed_hits": 65108,
+     "pairs": 2304,
+     "both": 1770,
+     "stable_runs4": 718,
+     "audit_n": 78490,
+     "audit_positive": 62433
+    },
+    "four": {
+     "n": 368640,
+     "hits": 318431,
+     "stable": 184320,
+     "stable_hits": 167573,
+     "changed": 92245,
+     "changed_hits": 65452,
+     "pairs": 2304,
+     "both": 1792,
+     "stable_runs4": 644,
+     "audit_n": 78490,
+     "audit_positive": 62729
+    }
+   },
+   "paired_points": {
+    "four_minus_joint": [
+     0.737575955,
+     0.602213542,
+     0.872395833
+    ],
+    "four_minus_single": [
+     1.2649197,
+     1.09754774,
+     1.42686632
+    ],
+    "stable_minus_joint": [
+     0.963541667,
+     0.774739583,
+     1.16427951
+    ],
+    "both_minus_joint": [
+     0.954861111,
+     -0.0434027778,
+     1.90972222
+    ],
+    "changed_minus_joint": [
+     0.372919941,
+     0.0596367579,
+     0.683519583
+    ],
+    "four_minus_half": [
+     0.330403646,
+     0.293240017,
+     0.368109809
+    ],
+    "four_minus_frozen": [
+     -0.329047309,
+     -0.415852865,
+     -0.243326823
+    ],
+    "longwrong_minus_joint": [
+     -3.21180556,
+     -4.6875,
+     -1.82291667
+    ],
+    "independent": [
+     1.62760417,
+     1.38509115,
+     1.88313802
+    ],
+    "two_copies": [
+     0.709635417,
+     0.44921875,
+     0.965169271
+    ],
+    "burst": [
+     0.403645833,
+     0.0634765625,
+     0.740559896
+    ],
+    "rare": [
+     2.50813802,
+     1.90429688,
+     3.15429688
+    ],
+    "shared_clean": [
+     -0.823567708,
+     -1.15234375,
+     -0.5078125
+    ],
+    "shared_misleading": [
+     0,
+     0,
+     0
+    ]
+   },
+   "monitor": {
+    "worlds": 384,
+    "received": 94122,
+    "actions_including_warmup": 442368,
+    "online_steps": [
+     57436,
+     94122,
+     94122,
+     89519
+    ],
+    "max_copy_priority_shift": 0,
+    "changed_worlds": [
+     256,
+     384,
+     384,
+     384
+    ],
+    "rms_weight_displacement": [
+     0.0982218324,
+     0.451660903,
+     0.0903225159,
+     0.0182480183
+    ],
+    "write_rate_min_mean_max": [
+     0.100246496,
+     0.288371054,
+     0.791358024
+    ]
+   }
+  }
+ },
+ "7102": {
+  "selection": {
+   "single": {
+    "epoch": 3,
+    "hits": [
+     21754,
+     21939,
+     21987
+    ]
+   },
+   "joint": {
+    "epoch": 3,
+    "hits": [
+     21945,
+     22068,
+     22115
+    ]
+   },
+   "four": {
+    "epoch": 3,
+    "hits": [
+     22072,
+     22151,
+     22185
+    ]
+   }
+  },
+  "training": 72430,
+  "development": 23887,
+  "A2": {
+   "overall": {
+    "single": {
+     "n": 368640,
+     "hits": 336496,
+     "stable": 184320,
+     "stable_hits": 174145,
+     "changed": 91998,
+     "changed_hits": 74372,
+     "pairs": 2304,
+     "both": 1953,
+     "stable_runs4": 349,
+     "audit_n": 80363,
+     "audit_positive": 73340
+    },
+    "joint": {
+     "n": 368640,
+     "hits": 338608,
+     "stable": 184320,
+     "stable_hits": 173820,
+     "changed": 91998,
+     "changed_hits": 75896,
+     "pairs": 2304,
+     "both": 1999,
+     "stable_runs4": 331,
+     "audit_n": 80363,
+     "audit_positive": 73828
+    },
+    "four": {
+     "n": 368640,
+     "hits": 339904,
+     "stable": 184320,
+     "stable_hits": 174381,
+     "changed": 91998,
+     "changed_hits": 76473,
+     "pairs": 2304,
+     "both": 2006,
+     "stable_runs4": 316,
+     "audit_n": 80363,
+     "audit_positive": 73992
+    }
+   },
+   "paired_points": {
+    "four_minus_joint": [
+     0.3515625,
+     0.292154948,
+     0.411783854
+    ],
+    "four_minus_single": [
+     0.924479167,
+     0.834960938,
+     1.01236979
+    ],
+    "stable_minus_joint": [
+     0.304361979,
+     0.247938368,
+     0.362955729
+    ],
+    "both_minus_joint": [
+     0.303819444,
+     -0.260416667,
+     0.868055556
+    ],
+    "changed_minus_joint": [
+     0.627187548,
+     0.465712084,
+     0.78965948
+    ],
+    "four_minus_half": [
+     0.042046441,
+     0.0151909722,
+     0.0694444444
+    ],
+    "four_minus_frozen": [
+     0.0705295139,
+     0.0311957465,
+     0.109049479
+    ],
+    "longwrong_minus_joint": [
+     -0.651041667,
+     -1.21527778,
+     -0.0868055556
+    ],
+    "independent": [
+     0.244140625,
+     0.131835938,
+     0.353190104
+    ],
+    "two_copies": [
+     0.237630208,
+     0.113932292,
+     0.362955729
+    ],
+    "burst": [
+     0.0732421875,
+     -0.0699869792,
+     0.213216146
+    ],
+    "rare": [
+     0.950520833,
+     0.693359375,
+     1.22884115
+    ],
+    "shared_clean": [
+     0.607096354,
+     0.473632812,
+     0.743815104
+    ],
+    "shared_misleading": [
+     -0.00325520833,
+     -0.0162760417,
+     0.009765625
+    ]
+   },
+   "monitor": {
+    "worlds": 384,
+    "received": 96485,
+    "actions_including_warmup": 442368,
+    "online_steps": [
+     59619,
+     96485,
+     96485,
+     91852
+    ],
+    "max_copy_priority_shift": 0,
+    "changed_worlds": [
+     256,
+     384,
+     384,
+     384
+    ],
+    "rms_weight_displacement": [
+     0.0710050695,
+     0.200966357,
+     0.0613162834,
+     0.0232991351
+    ],
+    "write_rate_min_mean_max": [
+     0.242581368,
+     0.444597147,
+     0.710789951
+    ]
+   }
+  },
+  "B2": {
+   "overall": {
+    "single": {
+     "n": 368640,
+     "hits": 314885,
+     "stable": 184320,
+     "stable_hits": 167108,
+     "changed": 92245,
+     "changed_hits": 62266,
+     "pairs": 2304,
+     "both": 1799,
+     "stable_runs4": 724,
+     "audit_n": 78490,
+     "audit_positive": 61833
+    },
+    "joint": {
+     "n": 368640,
+     "hits": 315504,
+     "stable": 184320,
+     "stable_hits": 165544,
+     "changed": 92245,
+     "changed_hits": 64478,
+     "pairs": 2304,
+     "both": 1753,
+     "stable_runs4": 736,
+     "audit_n": 78490,
+     "audit_positive": 62451
+    },
+    "four": {
+     "n": 368640,
+     "hits": 319339,
+     "stable": 184320,
+     "stable_hits": 167784,
+     "changed": 92245,
+     "changed_hits": 65215,
+     "pairs": 2304,
+     "both": 1762,
+     "stable_runs4": 624,
+     "audit_n": 78490,
+     "audit_positive": 62921
+    }
+   },
+   "paired_points": {
+    "four_minus_joint": [
+     1.04031033,
+     0.908203125,
+     1.17404514
+    ],
+    "four_minus_single": [
+     1.20822483,
+     1.02837457,
+     1.38671875
+    ],
+    "stable_minus_joint": [
+     1.21527778,
+     1.00640191,
+     1.43229167
+    ],
+    "both_minus_joint": [
+     0.390625,
+     -0.607638889,
+     1.38888889
+    ],
+    "changed_minus_joint": [
+     0.798959293,
+     0.493918493,
+     1.09861592
+    ],
+    "four_minus_half": [
+     0.178222656,
+     0.129937066,
+     0.225423177
+    ],
+    "four_minus_frozen": [
+     -0.029296875,
+     -0.13264974,
+     0.0726996528
+    ],
+    "longwrong_minus_joint": [
+     -4.86111111,
+     -6.640625,
+     -3.125
+    ],
+    "independent": [
+     1.05794271,
+     0.823567708,
+     1.30371094
+    ],
+    "two_copies": [
+     0.56640625,
+     0.305989583,
+     0.821940104
+    ],
+    "burst": [
+     1.55273438,
+     1.30533854,
+     1.80013021
+    ],
+    "rare": [
+     2.39257812,
+     1.83105469,
+     3.01757812
+    ],
+    "shared_clean": [
+     0.677083333,
+     0.441080729,
+     0.926106771
+    ],
+    "shared_misleading": [
+     -0.0048828125,
+     -0.0162760417,
+     0.00651041667
+    ]
+   },
+   "monitor": {
+    "worlds": 384,
+    "received": 94122,
+    "actions_including_warmup": 442368,
+    "online_steps": [
+     57436,
+     94122,
+     94122,
+     89519
+    ],
+    "max_copy_priority_shift": 0,
+    "changed_worlds": [
+     256,
+     384,
+     384,
+     384
+    ],
+    "rms_weight_displacement": [
+     0.107589298,
+     0.439970818,
+     0.0729405596,
+     0.0500590176
+    ],
+    "write_rate_min_mean_max": [
+     0.221029336,
+     0.449550387,
+     0.712178978
+    ]
+   }
+  }
+ },
+ "7103": {
+  "selection": {
+   "single": {
+    "epoch": 3,
+    "hits": [
+     21741,
+     21872,
+     21946
+    ]
+   },
+   "joint": {
+    "epoch": 3,
+    "hits": [
+     21995,
+     22072,
+     22084
+    ]
+   },
+   "four": {
+    "epoch": 3,
+    "hits": [
+     22050,
+     22137,
+     22173
+    ]
+   }
+  },
+  "training": 72430,
+  "development": 23887,
+  "A2": {
+   "overall": {
+    "single": {
+     "n": 368640,
+     "hits": 336218,
+     "stable": 184320,
+     "stable_hits": 174460,
+     "changed": 91998,
+     "changed_hits": 74655,
+     "pairs": 2304,
+     "both": 1953,
+     "stable_runs4": 328,
+     "audit_n": 80363,
+     "audit_positive": 73210
+    },
+    "joint": {
+     "n": 368640,
+     "hits": 337024,
+     "stable": 184320,
+     "stable_hits": 173748,
+     "changed": 91998,
+     "changed_hits": 74841,
+     "pairs": 2304,
+     "both": 1979,
+     "stable_runs4": 339,
+     "audit_n": 80363,
+     "audit_positive": 73503
+    },
+    "four": {
+     "n": 368640,
+     "hits": 339353,
+     "stable": 184320,
+     "stable_hits": 174180,
+     "changed": 91998,
+     "changed_hits": 76121,
+     "pairs": 2304,
+     "both": 1985,
+     "stable_runs4": 327,
+     "audit_n": 80363,
+     "audit_positive": 73920
+    }
+   },
+   "paired_points": {
+    "four_minus_joint": [
+     0.631781684,
+     0.561794705,
+     0.703396267
+    ],
+    "four_minus_single": [
+     0.850423177,
+     0.75764974,
+     0.944281684
+    ],
+    "stable_minus_joint": [
+     0.234375,
+     0.156792535,
+     0.3125
+    ],
+    "both_minus_joint": [
+     0.260416667,
+     -0.434027778,
+     0.911458333
+    ],
+    "changed_minus_joint": [
+     1.39133459,
+     1.20630554,
+     1.58029737
+    ],
+    "four_minus_half": [
+     0.0214301215,
+     -0.00325520833,
+     0.0469292535
+    ],
+    "four_minus_frozen": [
+     0.0160047743,
+     -0.0254991319,
+     0.0577799479
+    ],
+    "longwrong_minus_joint": [
+     -0.520833333,
+     -1.21527778,
+     0.173611111
+    ],
+    "independent": [
+     0.711263021,
+     0.610351562,
+     0.813802083
+    ],
+    "two_copies": [
+     0.620117188,
+     0.496419271,
+     0.747070312
+    ],
+    "burst": [
+     0.828450521,
+     0.6640625,
+     0.99609375
+    ],
+    "rare": [
+     1.45670573,
+     1.11653646,
+     1.83268229
+    ],
+    "shared_clean": [
+     0.174153646,
+     0.029296875,
+     0.328776042
+    ],
+    "shared_misleading": [
+     0,
+     0,
+     0
+    ]
+   },
+   "monitor": {
+    "worlds": 384,
+    "received": 96485,
+    "actions_including_warmup": 442368,
+    "online_steps": [
+     59681,
+     96485,
+     96485,
+     91852
+    ],
+    "max_copy_priority_shift": 2.77555756e-17,
+    "changed_worlds": [
+     285,
+     384,
+     384,
+     384
+    ],
+    "rms_weight_displacement": [
+     0.0725018476,
+     0.21506262,
+     0.0679338301,
+     0.0174091628
+    ],
+    "write_rate_min_mean_max": [
+     0.180839188,
+     0.520872929,
+     0.818643694
+    ]
+   }
+  },
+  "B2": {
+   "overall": {
+    "single": {
+     "n": 368640,
+     "hits": 315299,
+     "stable": 184320,
+     "stable_hits": 167170,
+     "changed": 92245,
+     "changed_hits": 64111,
+     "pairs": 2304,
+     "both": 1802,
+     "stable_runs4": 738,
+     "audit_n": 78490,
+     "audit_positive": 61982
+    },
+    "joint": {
+     "n": 368640,
+     "hits": 314971,
+     "stable": 184320,
+     "stable_hits": 167875,
+     "changed": 92245,
+     "changed_hits": 61114,
+     "pairs": 2304,
+     "both": 1713,
+     "stable_runs4": 626,
+     "audit_n": 78490,
+     "audit_positive": 62378
+    },
+    "four": {
+     "n": 368640,
+     "hits": 317989,
+     "stable": 184320,
+     "stable_hits": 168362,
+     "changed": 92245,
+     "changed_hits": 62734,
+     "pairs": 2304,
+     "both": 1706,
+     "stable_runs4": 604,
+     "audit_n": 78490,
+     "audit_positive": 62682
+    }
+   },
+   "paired_points": {
+    "four_minus_joint": [
+     0.818684896,
+     0.697428385,
+     0.940755208
+    ],
+    "four_minus_single": [
+     0.729709201,
+     0.529785156,
+     0.918240017
+    ],
+    "stable_minus_joint": [
+     0.26421441,
+     0.0759548611,
+     0.45844184
+    ],
+    "both_minus_joint": [
+     -0.303819444,
+     -1.51909722,
+     0.911458333
+    ],
+    "changed_minus_joint": [
+     1.75619275,
+     1.35259527,
+     2.14657415
+    ],
+    "four_minus_half": [
+     0.00379774306,
+     -0.0352647569,
+     0.0444878472
+    ],
+    "four_minus_frozen": [
+     -0.460069444,
+     -0.570746528,
+     -0.349121094
+    ],
+    "longwrong_minus_joint": [
+     -0.954861111,
+     -2.38715278,
+     0.434027778
+    ],
+    "independent": [
+     1.27766927,
+     1.08561198,
+     1.46809896
+    ],
+    "two_copies": [
+     1.34765625,
+     1.08398438,
+     1.61458333
+    ],
+    "burst": [
+     1.23372396,
+     1.0172526,
+     1.4436849
+    ],
+    "rare": [
+     1.38509115,
+     0.838216146,
+     1.91894531
+    ],
+    "shared_clean": [
+     -0.33203125,
+     -0.5859375,
+     -0.087890625
+    ],
+    "shared_misleading": [
+     0,
+     0,
+     0
+    ]
+   },
+   "monitor": {
+    "worlds": 384,
+    "received": 94122,
+    "actions_including_warmup": 442368,
+    "online_steps": [
+     57468,
+     94122,
+     94122,
+     89519
+    ],
+    "max_copy_priority_shift": 3.46944695e-18,
+    "changed_worlds": [
+     276,
+     384,
+     384,
+     384
+    ],
+    "rms_weight_displacement": [
+     0.0983654194,
+     0.440743235,
+     0.0711449793,
+     0.0338770999
+    ],
+    "write_rate_min_mean_max": [
+     0.179637526,
+     0.528864073,
+     0.817898899
+    ]
+   }
+  }
+ }
+}

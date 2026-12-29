@@ -1,0 +1,7 @@
+# QHM 114 • Anlık eylem ve daha kalıcı belleği ayırma
+
+Ana testten sonra, hata oranının azalmasına rağmen tek bir yanlış okumanın anı koruma hedefini sık sık bozduğunu gördük. Ana sonuçları değiştirmeyen ikinci bir sınama. Yeni başlangıçlar 114300–114323 ve 114400–114423. Aynı kilit, aynı eğitim, aynı görülebilir sonuç, ek öğretmen yok. Önceki başlangıçlar üzerinde karar kuralı aranmadı. Ek sınama için eşikler elle belirlendi.
+
+Ana ağ anlık eylemi seçmeye devam edecek. Ayrı uzun iz bu eyleme müdahale etmez. İlk ziyarette eylemi kabul et. Her sonraki ziyarette önceki birikimin 0,80’i ve yeni eylemin ±1 işaretinin 0,20’siyle izi güncelle. Mutlak değer 0,35’i geçince kalıcı yanıtı izin işaretine getir. Aynı kuyruk QHM 113 eylemine ve basit S belleğine de uygulanır. İkinci seçenek olarak basit iz S ve 114 aynı yönde olduğunda kayıt değişsin, aksi halde önceki kaydı koru. Aynı işlemi 113 için de ölç. İki seçenek birbirinin üstüne eklenmez.
+
+Standart ve kaydırılmış akışlarda, ikisinde de beş ortamı geçirip geçirmediğini, 113’ün ve S’nin aynı ek kuralı kullanan karşılığını, bütün ziyarette doğru okuma oranını ve iki yönü ayrı ver. Birincil ek aday birikimli izdir. Başarılı kollar seçilerek birleşik bir sonuç üretilmez. Her iki yeni grupta da iki zorda QHM 113’ün aynı izli kolunu pozitif %95 alt sınırla geçmedikçe üstünlük yoktur. Bu iz beşinci bir öğrenen devre değildir. Sonuçlar sahte ya da yokken ek bilgi yaratması beklenmez.

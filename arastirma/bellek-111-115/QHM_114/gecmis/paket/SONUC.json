@@ -1,0 +1,1220 @@
+{
+ "A": {
+  "acik": {
+   "ayiran": 4860,
+   "gelen": 5628,
+   "gorunen_kayip": {
+    "ag": 0.33063878729674046,
+    "kes_dogruluk": 0.6260561614097057,
+    "kes_guven": 0.4045897769084289,
+    "kes_onem": 0.37805539582559256,
+    "kes_plastisite": 0.3387266586903738
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 174,
+     "donus": 240,
+     "hasar": 2,
+     "tur48": 414
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      38,
+      21,
+      55
+     ],
+     "cift": 134,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 374
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      92,
+      80,
+      104
+     ],
+     "cift": 80,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 320
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      69,
+      58,
+      80
+     ],
+     "cift": 103,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 343
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      -4,
+      -8,
+      -1
+     ],
+     "cift": 178,
+     "donus": 240,
+     "hasar": 2,
+     "tur48": 418
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      71,
+      59,
+      83
+     ],
+     "cift": 101,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 341
+    },
+    "say": {
+     "ag_eksi_kol": [
+      -37,
+      -48,
+      -26
+     ],
+     "cift": 212,
+     "donus": 240,
+     "hasar": 3,
+     "tur48": 452
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      9,
+      -7,
+      25
+     ],
+     "cift": 176,
+     "donus": 240,
+     "hasar": 13,
+     "tur48": 412
+    }
+   }
+  },
+  "devir": {
+   "ayiran": 4860,
+   "gelen": 5628,
+   "gorunen_kayip": {
+    "ag": 0.21196780878886828,
+    "kes_dogruluk": 0.36023993842863533,
+    "kes_guven": 0.2806180106163488,
+    "kes_onem": 0.2574604625939705,
+    "kes_plastisite": 0.21248849844016388
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 129,
+     "donus": 240,
+     "hasar": 26,
+     "tur48": 364
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      30,
+      10,
+      49
+     ],
+     "cift": 129,
+     "donus": 240,
+     "hasar": 56,
+     "tur48": 355
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      69,
+      53,
+      85
+     ],
+     "cift": 42,
+     "donus": 240,
+     "hasar": 8,
+     "tur48": 281
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      8,
+      -10,
+      26
+     ],
+     "cift": 127,
+     "donus": 240,
+     "hasar": 32,
+     "tur48": 361
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      1,
+      -2,
+      4
+     ],
+     "cift": 130,
+     "donus": 240,
+     "hasar": 28,
+     "tur48": 365
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      75,
+      56,
+      94
+     ],
+     "cift": 29,
+     "donus": 240,
+     "hasar": 1,
+     "tur48": 269
+    },
+    "say": {
+     "ag_eksi_kol": [
+      -3,
+      -23,
+      16
+     ],
+     "cift": 204,
+     "donus": 240,
+     "hasar": 98,
+     "tur48": 393
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      -68,
+      -87,
+      -49
+     ],
+     "cift": 214,
+     "donus": 240,
+     "hasar": 43,
+     "tur48": 436
+    }
+   }
+  },
+  "sahte": {
+   "ayiran": 4860,
+   "gelen": 5628,
+   "gorunen_kayip": {
+    "ag": 0.4846191321479718,
+    "kes_dogruluk": 0.46101077835374127,
+    "kes_guven": 0.5562214108183308,
+    "kes_onem": 0.44626083372077907,
+    "kes_plastisite": 0.473616195872782
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 39,
+     "donus": 240,
+     "hasar": 57,
+     "tur48": 260
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      -10,
+      -33,
+      14
+     ],
+     "cift": 48,
+     "donus": 240,
+     "hasar": 56,
+     "tur48": 273
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      -7,
+      -23,
+      8
+     ],
+     "cift": 11,
+     "donus": 240,
+     "hasar": 22,
+     "tur48": 248
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      -21,
+      -40,
+      -3
+     ],
+     "cift": 33,
+     "donus": 240,
+     "hasar": 30,
+     "tur48": 269
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      3,
+      -2,
+      9
+     ],
+     "cift": 42,
+     "donus": 240,
+     "hasar": 63,
+     "tur48": 259
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      -21,
+      -41,
+      -2
+     ],
+     "cift": 8,
+     "donus": 240,
+     "hasar": 5,
+     "tur48": 247
+    },
+    "say": {
+     "ag_eksi_kol": [
+      52,
+      22,
+      81
+     ],
+     "cift": 64,
+     "donus": 240,
+     "hasar": 134,
+     "tur48": 235
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      -49,
+      -73,
+      -25
+     ],
+     "cift": 136,
+     "donus": 240,
+     "hasar": 105,
+     "tur48": 308
+    }
+   }
+  },
+  "seyrek": {
+   "ayiran": 1748,
+   "gelen": 2062,
+   "gorunen_kayip": {
+    "ag": 0.39205820913089795,
+    "kes_dogruluk": 0.661052666474749,
+    "kes_guven": 0.48793110000268447,
+    "kes_onem": 0.45354121826831434,
+    "kes_plastisite": 0.3961591850258382
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 86,
+     "donus": 240,
+     "hasar": 5,
+     "tur48": 324
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      72,
+      58,
+      84
+     ],
+     "cift": 9,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 249
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      55,
+      43,
+      67
+     ],
+     "cift": 27,
+     "donus": 240,
+     "hasar": 1,
+     "tur48": 267
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      64,
+      51,
+      76
+     ],
+     "cift": 17,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 257
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      1,
+      0,
+      3
+     ],
+     "cift": 86,
+     "donus": 240,
+     "hasar": 6,
+     "tur48": 324
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      64,
+      51,
+      76
+     ],
+     "cift": 17,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 257
+    },
+    "say": {
+     "ag_eksi_kol": [
+      8,
+      -3,
+      19
+     ],
+     "cift": 76,
+     "donus": 240,
+     "hasar": 3,
+     "tur48": 315
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      -8,
+      -22,
+      7
+     ],
+     "cift": 96,
+     "donus": 240,
+     "hasar": 7,
+     "tur48": 331
+    }
+   }
+  },
+  "tam": {
+   "ayiran": 4860,
+   "gelen": 5628,
+   "gorunen_kayip": {
+    "ag": 0.028812012653022807,
+    "kes_dogruluk": 0.12717210077084304,
+    "kes_guven": 0.11510290792338454,
+    "kes_onem": 0.06586990480870619,
+    "kes_plastisite": 0.028985016956903267
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 0,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 240
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      67,
+      57,
+      77
+     ],
+     "cift": 124,
+     "donus": 240,
+     "hasar": 191,
+     "tur48": 240
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 0,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 240
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      78,
+      69,
+      87
+     ],
+     "cift": 131,
+     "donus": 240,
+     "hasar": 209,
+     "tur48": 240
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 0,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 240
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 0,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 240
+    },
+    "say": {
+     "ag_eksi_kol": [
+      21,
+      13,
+      30
+     ],
+     "cift": 214,
+     "donus": 240,
+     "hasar": 235,
+     "tur48": 240
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      3,
+      0,
+      6
+     ],
+     "cift": 235,
+     "donus": 240,
+     "hasar": 238,
+     "tur48": 240
+    }
+   }
+  },
+  "tek": {
+   "ayiran": 4860,
+   "gelen": 5628,
+   "gorunen_kayip": {
+    "ag": 0.18269601083615064,
+    "kes_dogruluk": 0.32585019080662864,
+    "kes_guven": 0.2805878371415864,
+    "kes_onem": 0.22562988922053495,
+    "kes_plastisite": 0.18419311963305549
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 128,
+     "donus": 240,
+     "hasar": 8,
+     "tur48": 365
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      32,
+      16,
+      48
+     ],
+     "cift": 131,
+     "donus": 240,
+     "hasar": 43,
+     "tur48": 363
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      80,
+      66,
+      96
+     ],
+     "cift": 43,
+     "donus": 240,
+     "hasar": 3,
+     "tur48": 283
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      29,
+      15,
+      43
+     ],
+     "cift": 122,
+     "donus": 240,
+     "hasar": 31,
+     "tur48": 355
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      4,
+      1,
+      8
+     ],
+     "cift": 125,
+     "donus": 240,
+     "hasar": 9,
+     "tur48": 362
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      98,
+      83,
+      113
+     ],
+     "cift": 22,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 262
+    },
+    "say": {
+     "ag_eksi_kol": [
+      -49,
+      -61,
+      -36
+     ],
+     "cift": 194,
+     "donus": 240,
+     "hasar": 25,
+     "tur48": 427
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      -68,
+      -78,
+      -58
+     ],
+     "cift": 215,
+     "donus": 240,
+     "hasar": 27,
+     "tur48": 447
+    }
+   }
+  }
+ },
+ "B": {
+  "acik": {
+   "ayiran": 4898,
+   "gelen": 5648,
+   "gorunen_kayip": {
+    "ag": 0.31936030856658226,
+    "kes_dogruluk": 0.6267805126664874,
+    "kes_guven": 0.39758011484280514,
+    "kes_onem": 0.37234148515164633,
+    "kes_plastisite": 0.32744522028366474
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 184,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 424
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      60,
+      49,
+      72
+     ],
+     "cift": 124,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 364
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      102,
+      89,
+      115
+     ],
+     "cift": 82,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 322
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      78,
+      66,
+      90
+     ],
+     "cift": 106,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 346
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      1,
+      0,
+      3
+     ],
+     "cift": 183,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 423
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      76,
+      64,
+      88
+     ],
+     "cift": 108,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 348
+    },
+    "say": {
+     "ag_eksi_kol": [
+      -33,
+      -42,
+      -24
+     ],
+     "cift": 218,
+     "donus": 240,
+     "hasar": 1,
+     "tur48": 458
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      14,
+      -4,
+      33
+     ],
+     "cift": 187,
+     "donus": 240,
+     "hasar": 17,
+     "tur48": 417
+    }
+   }
+  },
+  "devir": {
+   "ayiran": 4898,
+   "gelen": 5648,
+   "gorunen_kayip": {
+    "ag": 0.20538072881315736,
+    "kes_dogruluk": 0.34427683205255327,
+    "kes_guven": 0.273387904770771,
+    "kes_onem": 0.24913013171570816,
+    "kes_plastisite": 0.20641648552078243
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 122,
+     "donus": 240,
+     "hasar": 16,
+     "tur48": 357
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      26,
+      4,
+      47
+     ],
+     "cift": 126,
+     "donus": 240,
+     "hasar": 46,
+     "tur48": 352
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      74,
+      53,
+      94
+     ],
+     "cift": 35,
+     "donus": 240,
+     "hasar": 3,
+     "tur48": 275
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      2,
+      -16,
+      20
+     ],
+     "cift": 123,
+     "donus": 240,
+     "hasar": 19,
+     "tur48": 356
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      8,
+      1,
+      16
+     ],
+     "cift": 123,
+     "donus": 240,
+     "hasar": 25,
+     "tur48": 358
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      87,
+      68,
+      106
+     ],
+     "cift": 19,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 259
+    },
+    "say": {
+     "ag_eksi_kol": [
+      -3,
+      -33,
+      27
+     ],
+     "cift": 198,
+     "donus": 240,
+     "hasar": 89,
+     "tur48": 395
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      -40,
+      -63,
+      -17
+     ],
+     "cift": 213,
+     "donus": 240,
+     "hasar": 67,
+     "tur48": 434
+    }
+   }
+  },
+  "sahte": {
+   "ayiran": 4898,
+   "gelen": 5648,
+   "gorunen_kayip": {
+    "ag": 0.5075544146409471,
+    "kes_dogruluk": 0.46039649850133574,
+    "kes_guven": 0.5730751974298411,
+    "kes_onem": 0.461715230139142,
+    "kes_plastisite": 0.4981498309371126
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 35,
+     "donus": 240,
+     "hasar": 50,
+     "tur48": 257
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      1,
+      -17,
+      20
+     ],
+     "cift": 33,
+     "donus": 240,
+     "hasar": 49,
+     "tur48": 257
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      -10,
+      -31,
+      12
+     ],
+     "cift": 7,
+     "donus": 240,
+     "hasar": 12,
+     "tur48": 243
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      -21,
+      -38,
+      -4
+     ],
+     "cift": 24,
+     "donus": 240,
+     "hasar": 18,
+     "tur48": 257
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      9,
+      3,
+      15
+     ],
+     "cift": 36,
+     "donus": 240,
+     "hasar": 60,
+     "tur48": 258
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      -18,
+      -38,
+      4
+     ],
+     "cift": 4,
+     "donus": 240,
+     "hasar": 1,
+     "tur48": 244
+    },
+    "say": {
+     "ag_eksi_kol": [
+      65,
+      42,
+      88
+     ],
+     "cift": 58,
+     "donus": 240,
+     "hasar": 138,
+     "tur48": 225
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      -5,
+      -28,
+      19
+     ],
+     "cift": 121,
+     "donus": 240,
+     "hasar": 131,
+     "tur48": 275
+    }
+   }
+  },
+  "seyrek": {
+   "ayiran": 1762,
+   "gelen": 2034,
+   "gorunen_kayip": {
+    "ag": 0.39148380846189573,
+    "kes_dogruluk": 0.6651277244399473,
+    "kes_guven": 0.48890337963968566,
+    "kes_onem": 0.45154076029278245,
+    "kes_plastisite": 0.3963647458185155
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 98,
+     "donus": 240,
+     "hasar": 1,
+     "tur48": 338
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      87,
+      73,
+      102
+     ],
+     "cift": 10,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 250
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      73,
+      60,
+      86
+     ],
+     "cift": 25,
+     "donus": 240,
+     "hasar": 1,
+     "tur48": 265
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      79,
+      65,
+      93
+     ],
+     "cift": 18,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 258
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      -1,
+      -5,
+      2
+     ],
+     "cift": 98,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 338
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      81,
+      67,
+      95
+     ],
+     "cift": 16,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 256
+    },
+    "say": {
+     "ag_eksi_kol": [
+      14,
+      -1,
+      30
+     ],
+     "cift": 86,
+     "donus": 240,
+     "hasar": 3,
+     "tur48": 326
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      1,
+      -15,
+      18
+     ],
+     "cift": 101,
+     "donus": 240,
+     "hasar": 5,
+     "tur48": 338
+    }
+   }
+  },
+  "tam": {
+   "ayiran": 4898,
+   "gelen": 5648,
+   "gorunen_kayip": {
+    "ag": 0.030067989526633435,
+    "kes_dogruluk": 0.12699814930127895,
+    "kes_guven": 0.11414829531813102,
+    "kes_onem": 0.06694568031061505,
+    "kes_plastisite": 0.030213114523948727
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 0,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 240
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      65,
+      55,
+      74
+     ],
+     "cift": 125,
+     "donus": 240,
+     "hasar": 190,
+     "tur48": 240
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 0,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 240
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      82,
+      70,
+      95
+     ],
+     "cift": 126,
+     "donus": 240,
+     "hasar": 208,
+     "tur48": 240
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 0,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 240
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 0,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 240
+    },
+    "say": {
+     "ag_eksi_kol": [
+      22,
+      14,
+      30
+     ],
+     "cift": 214,
+     "donus": 240,
+     "hasar": 236,
+     "tur48": 240
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      7,
+      2,
+      13
+     ],
+     "cift": 232,
+     "donus": 240,
+     "hasar": 239,
+     "tur48": 240
+    }
+   }
+  },
+  "tek": {
+   "ayiran": 4898,
+   "gelen": 5648,
+   "gorunen_kayip": {
+    "ag": 0.1807359675271805,
+    "kes_dogruluk": 0.3196723022537343,
+    "kes_guven": 0.27672569502242556,
+    "kes_onem": 0.22506722723921455,
+    "kes_plastisite": 0.18239419331523107
+   },
+   "kollar": {
+    "ag": {
+     "ag_eksi_kol": [
+      0,
+      0,
+      0
+     ],
+     "cift": 129,
+     "donus": 240,
+     "hasar": 4,
+     "tur48": 368
+    },
+    "esit": {
+     "ag_eksi_kol": [
+      39,
+      24,
+      54
+     ],
+     "cift": 124,
+     "donus": 240,
+     "hasar": 38,
+     "tur48": 353
+    },
+    "kes_dogruluk": {
+     "ag_eksi_kol": [
+      75,
+      56,
+      94
+     ],
+     "cift": 51,
+     "donus": 240,
+     "hasar": 1,
+     "tur48": 291
+    },
+    "kes_guven": {
+     "ag_eksi_kol": [
+      24,
+      6,
+      41
+     ],
+     "cift": 117,
+     "donus": 240,
+     "hasar": 16,
+     "tur48": 354
+    },
+    "kes_onem": {
+     "ag_eksi_kol": [
+      4,
+      0,
+      10
+     ],
+     "cift": 126,
+     "donus": 240,
+     "hasar": 5,
+     "tur48": 365
+    },
+    "kes_plastisite": {
+     "ag_eksi_kol": [
+      102,
+      86,
+      119
+     ],
+     "cift": 23,
+     "donus": 240,
+     "hasar": 0,
+     "tur48": 263
+    },
+    "say": {
+     "ag_eksi_kol": [
+      -34,
+      -50,
+      -17
+     ],
+     "cift": 198,
+     "donus": 240,
+     "hasar": 39,
+     "tur48": 430
+    },
+    "son_itiraz": {
+     "ag_eksi_kol": [
+      -40,
+      -63,
+      -15
+     ],
+     "cift": 217,
+     "donus": 240,
+     "hasar": 52,
+     "tur48": 446
+    }
+   }
+  }
+ },
+ "kilit": "6c70bad64fc87b955abd1eb0f224d58aa35e96511e71a7f1ad46c39ec540da0c",
+ "ustun": false
+}

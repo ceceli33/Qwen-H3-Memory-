@@ -1,0 +1,248 @@
+{
+ "A": {
+  "ayrisma": {
+   "32": {
+    "bir_kopya_normal": {
+     "ayri": 25,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_bir_kopya": {
+     "ayri": 25,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_seyrek": {
+     "ayri": 20,
+     "cevapli": 71,
+     "tam": 0
+    },
+    "gurultulu_uc_bagimsiz": {
+     "ayri": 39,
+     "cevapli": 72,
+     "tam": 5
+    },
+    "seyrek_normal": {
+     "ayri": 20,
+     "cevapli": 71,
+     "tam": 0
+    }
+   },
+   "40": {
+    "bir_kopya_normal": {
+     "ayri": 48,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_bir_kopya": {
+     "ayri": 48,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_seyrek": {
+     "ayri": 63,
+     "cevapli": 72,
+     "tam": 15
+    },
+    "gurultulu_uc_bagimsiz": {
+     "ayri": 72,
+     "cevapli": 72,
+     "tam": 24
+    },
+    "seyrek_normal": {
+     "ayri": 65,
+     "cevapli": 72,
+     "tam": 17
+    }
+   },
+   "48": {
+    "bir_kopya_normal": {
+     "ayri": 48,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_bir_kopya": {
+     "ayri": 48,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_seyrek": {
+     "ayri": 67,
+     "cevapli": 72,
+     "tam": 19
+    },
+    "gurultulu_uc_bagimsiz": {
+     "ayri": 72,
+     "cevapli": 72,
+     "tam": 24
+    },
+    "seyrek_normal": {
+     "ayri": 69,
+     "cevapli": 72,
+     "tam": 21
+    }
+   }
+  },
+  "toplam": {
+   "birlesik": {
+    "cift": 518,
+    "dogru": 51308,
+    "gecis": 1,
+    "hasar": 46
+   },
+   "kaynak": {
+    "cift": 524,
+    "dogru": 51473,
+    "gecis": 1,
+    "hasar": 44
+   },
+   "referans": {
+    "cift": 514,
+    "dogru": 51671,
+    "gecis": 3,
+    "hasar": 23
+   },
+   "sonum": {
+    "cift": 493,
+    "dogru": 51076,
+    "gecis": 2,
+    "hasar": 24
+   },
+   "ters": {
+    "cift": 528,
+    "dogru": 51440,
+    "gecis": 3,
+    "hasar": 37
+   },
+   "yeniden": {
+    "cift": 515,
+    "dogru": 51370,
+    "gecis": 3,
+    "hasar": 25
+   }
+  }
+ },
+ "B": {
+  "ayrisma": {
+   "32": {
+    "bir_kopya_normal": {
+     "ayri": 29,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_bir_kopya": {
+     "ayri": 29,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_seyrek": {
+     "ayri": 25,
+     "cevapli": 69,
+     "tam": 1
+    },
+    "gurultulu_uc_bagimsiz": {
+     "ayri": 43,
+     "cevapli": 72,
+     "tam": 4
+    },
+    "seyrek_normal": {
+     "ayri": 25,
+     "cevapli": 69,
+     "tam": 1
+    }
+   },
+   "40": {
+    "bir_kopya_normal": {
+     "ayri": 48,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_bir_kopya": {
+     "ayri": 48,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_seyrek": {
+     "ayri": 64,
+     "cevapli": 72,
+     "tam": 17
+    },
+    "gurultulu_uc_bagimsiz": {
+     "ayri": 72,
+     "cevapli": 72,
+     "tam": 24
+    },
+    "seyrek_normal": {
+     "ayri": 67,
+     "cevapli": 72,
+     "tam": 20
+    }
+   },
+   "48": {
+    "bir_kopya_normal": {
+     "ayri": 48,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_bir_kopya": {
+     "ayri": 48,
+     "cevapli": 72,
+     "tam": 0
+    },
+    "gurultulu_seyrek": {
+     "ayri": 70,
+     "cevapli": 72,
+     "tam": 22
+    },
+    "gurultulu_uc_bagimsiz": {
+     "ayri": 72,
+     "cevapli": 72,
+     "tam": 24
+    },
+    "seyrek_normal": {
+     "ayri": 72,
+     "cevapli": 72,
+     "tam": 24
+    }
+   }
+  },
+  "toplam": {
+   "birlesik": {
+    "cift": 526,
+    "dogru": 51577,
+    "gecis": 4,
+    "hasar": 26
+   },
+   "kaynak": {
+    "cift": 527,
+    "dogru": 51658,
+    "gecis": 2,
+    "hasar": 29
+   },
+   "referans": {
+    "cift": 515,
+    "dogru": 51691,
+    "gecis": 3,
+    "hasar": 30
+   },
+   "sonum": {
+    "cift": 511,
+    "dogru": 51203,
+    "gecis": 3,
+    "hasar": 25
+   },
+   "ters": {
+    "cift": 537,
+    "dogru": 51663,
+    "gecis": 3,
+    "hasar": 37
+   },
+   "yeniden": {
+    "cift": 521,
+    "dogru": 51464,
+    "gecis": 3,
+    "hasar": 29
+   }
+  }
+ }
+}

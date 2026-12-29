@@ -1,0 +1,102 @@
+{
+ "kol": {
+  "eski": {
+   "ayar": [
+    0.18,
+    0.4,
+    0.0
+   ]
+  },
+  "kanit": {
+   "ayar": [
+    0.18,
+    0.9,
+    1.1
+   ],
+   "egitim": {
+    "adim": 226,
+    "amac": 0.29918469177359486,
+    "dizi_bayt": 14596,
+    "orneksayisi": 5506,
+    "rota": 64
+   },
+   "sira": [
+    5,
+    0,
+    173,
+    -2,
+    17207
+   ]
+  },
+  "kanit2": {
+   "ayar": [
+    0.33,
+    0.9,
+    0.0
+   ],
+   "egitim": {
+    "adim": 224,
+    "amac": 0.2995890216325163,
+    "dizi_bayt": 14596,
+    "orneksayisi": 5506,
+    "rota": 64
+   },
+   "sira": [
+    4,
+    -3,
+    176,
+    -7,
+    17568
+   ]
+  },
+  "yeni": {
+   "ayar": [
+    0.18,
+    0.4,
+    0.45
+   ],
+   "egitim": {
+    "adim": 233,
+    "amac": 0.30036386591409764,
+    "dizi_bayt": 11780,
+    "orneksayisi": 5506,
+    "rota": 64
+   },
+   "sira": [
+    4,
+    -4,
+    173,
+    -9,
+    17194
+   ]
+  },
+  "yeni2": {
+   "ayar": [
+    0.18,
+    0.9,
+    0.45
+   ],
+   "egitim": {
+    "adim": 238,
+    "amac": 0.2990988617821148,
+    "dizi_bayt": 11780,
+    "orneksayisi": 5506,
+    "rota": 64
+   },
+   "sira": [
+    4,
+    -1,
+    168,
+    -5,
+    17082
+   ]
+  }
+ },
+ "sha": {
+  "EK_PLAN.md": "1619f590eff9b26bd2cf6f7b543ef1d9e9bbd9cf450ec9f1a8f7d528b22c58af",
+  "KILIT.json": "f3c63455aa6024608a8f2e660b8523e1dc857cc89a0cb45dd71da75374892a57",
+  "ek.py": "ecb11f56911cce81070825e4bbfb16502279d806438c3b0f9ac115e5b6db78f0",
+  "ek_ogren.py": "42de7cff30fbe5ad526924cb44806e11c17185f7c785a4d643e48e75073c1cbf",
+  "ek_veri.py": "8d1f305d304e950f444f99e57745cc09575a97aa1c4cf77ef57f553115d7fb0b"
+ }
+}

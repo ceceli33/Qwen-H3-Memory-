@@ -1,0 +1,1742 @@
+{
+ "train_observed_per_epoch": 72430,
+ "dev_observed": 23887,
+ "causal_checks": 6,
+ "gradient_max_abs_error": 1.27364213e-11,
+ "modules": [
+  "priority",
+  "sign",
+  "trust",
+  "plasticity"
+ ],
+ "parameter_counts": [
+  33,
+  133,
+  41,
+  33
+ ],
+ "trained_displacement": [
+  4.76798497,
+  5.87201725,
+  4.15159642,
+  3.25460468
+ ],
+ "dev_selection": {
+  "single": {
+   "epoch": 3,
+   "hits": [
+    21680,
+    21796,
+    21938
+   ]
+  },
+  "joint": {
+   "epoch": 3,
+   "hits": [
+    21953,
+    22038,
+    22067
+   ]
+  },
+  "four": {
+   "epoch": 3,
+   "hits": [
+    21924,
+    22084,
+    22114
+   ]
+  }
+ },
+ "test_A": {
+  "overall": {
+   "single": {
+    "n": 368640,
+    "hits": 333928,
+    "stable": 184320,
+    "stable_hits": 173864,
+    "changed": 91947,
+    "changed_hits": 72793,
+    "pairs": 2304,
+    "both": 1926,
+    "stable_runs4": 343,
+    "audit_n": 80312,
+    "audit_positive": 73086
+   },
+   "joint": {
+    "n": 368640,
+    "hits": 336994,
+    "stable": 184320,
+    "stable_hits": 173903,
+    "changed": 91947,
+    "changed_hits": 74963,
+    "pairs": 2304,
+    "both": 1981,
+    "stable_runs4": 327,
+    "audit_n": 80312,
+    "audit_positive": 73672
+   },
+   "four": {
+    "n": 368640,
+    "hits": 337690,
+    "stable": 184320,
+    "stable_hits": 173476,
+    "changed": 91947,
+    "changed_hits": 75687,
+    "pairs": 2304,
+    "both": 1974,
+    "stable_runs4": 338,
+    "audit_n": 80312,
+    "audit_positive": 73780
+   },
+   "four_frozen": {
+    "n": 368640,
+    "hits": 337637,
+    "stable": 184320,
+    "stable_hits": 173755,
+    "changed": 91947,
+    "changed_hits": 74804,
+    "pairs": 2304,
+    "both": 1947,
+    "stable_runs4": 340,
+    "audit_n": 80312,
+    "audit_positive": 73773
+   },
+   "write_half": {
+    "n": 368640,
+    "hits": 337354,
+    "stable": 184320,
+    "stable_hits": 173718,
+    "changed": 91947,
+    "changed_hits": 74834,
+    "pairs": 2304,
+    "both": 1962,
+    "stable_runs4": 321,
+    "audit_n": 80312,
+    "audit_positive": 73673
+   },
+   "uniform_priority": {
+    "n": 368640,
+    "hits": 326803,
+    "stable": 184320,
+    "stable_hits": 167216,
+    "changed": 91947,
+    "changed_hits": 75090,
+    "pairs": 2304,
+    "both": 1865,
+    "stable_runs4": 456,
+    "audit_n": 80312,
+    "audit_positive": 72128
+   },
+   "flat_trust": {
+    "n": 368640,
+    "hits": 332679,
+    "stable": 184320,
+    "stable_hits": 169869,
+    "changed": 91947,
+    "changed_hits": 76854,
+    "pairs": 2304,
+    "both": 1962,
+    "stable_runs4": 425,
+    "audit_n": 80312,
+    "audit_positive": 73030
+   },
+   "no_memory": {
+    "n": 368640,
+    "hits": 335368,
+    "stable": 184320,
+    "stable_hits": 171287,
+    "changed": 91947,
+    "changed_hits": 74291,
+    "pairs": 2304,
+    "both": 1781,
+    "stable_runs4": 385,
+    "audit_n": 80312,
+    "audit_positive": 73252
+   }
+  },
+  "environments": {
+   "independent": {
+    "single": {
+     "n": 61440,
+     "hits": 58919,
+     "stable": 30720,
+     "stable_hits": 30581,
+     "changed": 15409,
+     "changed_hits": 13614,
+     "pairs": 384,
+     "both": 368,
+     "stable_runs4": 0,
+     "audit_n": 15383,
+     "audit_positive": 13908
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 59474,
+     "stable": 30720,
+     "stable_hits": 30559,
+     "changed": 15409,
+     "changed_hits": 14145,
+     "pairs": 384,
+     "both": 375,
+     "stable_runs4": 1,
+     "audit_n": 15383,
+     "audit_positive": 14025
+    },
+    "four": {
+     "n": 61440,
+     "hits": 59645,
+     "stable": 30720,
+     "stable_hits": 30590,
+     "changed": 15409,
+     "changed_hits": 14193,
+     "pairs": 384,
+     "both": 371,
+     "stable_runs4": 1,
+     "audit_n": 15383,
+     "audit_positive": 14070
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 59546,
+     "stable": 30720,
+     "stable_hits": 30658,
+     "changed": 15409,
+     "changed_hits": 13961,
+     "pairs": 384,
+     "both": 367,
+     "stable_runs4": 0,
+     "audit_n": 15383,
+     "audit_positive": 14038
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 59522,
+     "stable": 30720,
+     "stable_hits": 30607,
+     "changed": 15409,
+     "changed_hits": 14038,
+     "pairs": 384,
+     "both": 372,
+     "stable_runs4": 0,
+     "audit_n": 15383,
+     "audit_positive": 14037
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 57545,
+     "stable": 30720,
+     "stable_hits": 29084,
+     "changed": 15409,
+     "changed_hits": 14080,
+     "pairs": 384,
+     "both": 357,
+     "stable_runs4": 11,
+     "audit_n": 15383,
+     "audit_positive": 13628
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 58735,
+     "stable": 30720,
+     "stable_hits": 29723,
+     "changed": 15409,
+     "changed_hits": 14552,
+     "pairs": 384,
+     "both": 370,
+     "stable_runs4": 13,
+     "audit_n": 15383,
+     "audit_positive": 13885
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 59346,
+     "stable": 30720,
+     "stable_hits": 30460,
+     "changed": 15409,
+     "changed_hits": 13833,
+     "pairs": 384,
+     "both": 339,
+     "stable_runs4": 0,
+     "audit_n": 15383,
+     "audit_positive": 14001
+    }
+   },
+   "two_copies": {
+    "single": {
+     "n": 61440,
+     "hits": 58796,
+     "stable": 30720,
+     "stable_hits": 30509,
+     "changed": 15345,
+     "changed_hits": 13708,
+     "pairs": 384,
+     "both": 333,
+     "stable_runs4": 1,
+     "audit_n": 15392,
+     "audit_positive": 13882
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 59170,
+     "stable": 30720,
+     "stable_hits": 30500,
+     "changed": 15345,
+     "changed_hits": 14056,
+     "pairs": 384,
+     "both": 369,
+     "stable_runs4": 1,
+     "audit_n": 15392,
+     "audit_positive": 13939
+    },
+    "four": {
+     "n": 61440,
+     "hits": 59359,
+     "stable": 30720,
+     "stable_hits": 30434,
+     "changed": 15345,
+     "changed_hits": 14176,
+     "pairs": 384,
+     "both": 359,
+     "stable_runs4": 1,
+     "audit_n": 15392,
+     "audit_positive": 13987
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 59379,
+     "stable": 30720,
+     "stable_hits": 30506,
+     "changed": 15345,
+     "changed_hits": 14065,
+     "pairs": 384,
+     "both": 355,
+     "stable_runs4": 0,
+     "audit_n": 15392,
+     "audit_positive": 13998
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 59283,
+     "stable": 30720,
+     "stable_hits": 30473,
+     "changed": 15345,
+     "changed_hits": 14018,
+     "pairs": 384,
+     "both": 359,
+     "stable_runs4": 0,
+     "audit_n": 15392,
+     "audit_positive": 13973
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 56848,
+     "stable": 30720,
+     "stable_hits": 28843,
+     "changed": 15345,
+     "changed_hits": 14058,
+     "pairs": 384,
+     "both": 337,
+     "stable_runs4": 17,
+     "audit_n": 15392,
+     "audit_positive": 13459
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 58382,
+     "stable": 30720,
+     "stable_hits": 29589,
+     "changed": 15345,
+     "changed_hits": 14467,
+     "pairs": 384,
+     "both": 362,
+     "stable_runs4": 19,
+     "audit_n": 15392,
+     "audit_positive": 13802
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 58895,
+     "stable": 30720,
+     "stable_hits": 30008,
+     "changed": 15345,
+     "changed_hits": 13961,
+     "pairs": 384,
+     "both": 308,
+     "stable_runs4": 3,
+     "audit_n": 15392,
+     "audit_positive": 13907
+    }
+   },
+   "burst": {
+    "single": {
+     "n": 61440,
+     "hits": 57113,
+     "stable": 30720,
+     "stable_hits": 30240,
+     "changed": 15340,
+     "changed_hits": 12592,
+     "pairs": 384,
+     "both": 367,
+     "stable_runs4": 17,
+     "audit_n": 15174,
+     "audit_positive": 13359
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 58710,
+     "stable": 30720,
+     "stable_hits": 30499,
+     "changed": 15340,
+     "changed_hits": 13600,
+     "pairs": 384,
+     "both": 375,
+     "stable_runs4": 3,
+     "audit_n": 15174,
+     "audit_positive": 13698
+    },
+    "four": {
+     "n": 61440,
+     "hits": 58537,
+     "stable": 30720,
+     "stable_hits": 30254,
+     "changed": 15340,
+     "changed_hits": 13718,
+     "pairs": 384,
+     "both": 368,
+     "stable_runs4": 7,
+     "audit_n": 15174,
+     "audit_positive": 13674
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 58452,
+     "stable": 30720,
+     "stable_hits": 30304,
+     "changed": 15340,
+     "changed_hits": 13441,
+     "pairs": 384,
+     "both": 358,
+     "stable_runs4": 9,
+     "audit_n": 15174,
+     "audit_positive": 13666
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 58399,
+     "stable": 30720,
+     "stable_hits": 30331,
+     "changed": 15340,
+     "changed_hits": 13414,
+     "pairs": 384,
+     "both": 367,
+     "stable_runs4": 1,
+     "audit_n": 15174,
+     "audit_positive": 13632
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 56328,
+     "stable": 30720,
+     "stable_hits": 29009,
+     "changed": 15340,
+     "changed_hits": 13399,
+     "pairs": 384,
+     "both": 357,
+     "stable_runs4": 70,
+     "audit_n": 15174,
+     "audit_positive": 13209
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 57611,
+     "stable": 30720,
+     "stable_hits": 29793,
+     "changed": 15340,
+     "changed_hits": 13600,
+     "pairs": 384,
+     "both": 372,
+     "stable_runs4": 17,
+     "audit_n": 15174,
+     "audit_positive": 13460
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 57799,
+     "stable": 30720,
+     "stable_hits": 29918,
+     "changed": 15340,
+     "changed_hits": 13097,
+     "pairs": 384,
+     "both": 333,
+     "stable_runs4": 2,
+     "audit_n": 15174,
+     "audit_positive": 13509
+    }
+   },
+   "rare": {
+    "single": {
+     "n": 61440,
+     "hits": 56659,
+     "stable": 30720,
+     "stable_hits": 30484,
+     "changed": 15129,
+     "changed_hits": 12288,
+     "pairs": 384,
+     "both": 324,
+     "stable_runs4": 5,
+     "audit_n": 3794,
+     "audit_positive": 3325
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 57002,
+     "stable": 30720,
+     "stable_hits": 30303,
+     "changed": 15129,
+     "changed_hits": 12667,
+     "pairs": 384,
+     "both": 347,
+     "stable_runs4": 6,
+     "audit_n": 3794,
+     "audit_positive": 3353
+    },
+    "four": {
+     "n": 61440,
+     "hits": 57444,
+     "stable": 30720,
+     "stable_hits": 30192,
+     "changed": 15129,
+     "changed_hits": 12857,
+     "pairs": 384,
+     "both": 350,
+     "stable_runs4": 9,
+     "audit_n": 3794,
+     "audit_positive": 3382
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 57487,
+     "stable": 30720,
+     "stable_hits": 30274,
+     "changed": 15129,
+     "changed_hits": 12727,
+     "pairs": 384,
+     "both": 352,
+     "stable_runs4": 7,
+     "audit_n": 3794,
+     "audit_positive": 3384
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 57517,
+     "stable": 30720,
+     "stable_hits": 30193,
+     "changed": 15129,
+     "changed_hits": 12810,
+     "pairs": 384,
+     "both": 341,
+     "stable_runs4": 9,
+     "audit_n": 3794,
+     "audit_positive": 3383
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 53377,
+     "stable": 30720,
+     "stable_hits": 28274,
+     "changed": 15129,
+     "changed_hits": 12810,
+     "pairs": 384,
+     "both": 288,
+     "stable_runs4": 38,
+     "audit_n": 3794,
+     "audit_positive": 3165
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 55319,
+     "stable": 30720,
+     "stable_hits": 28873,
+     "changed": 15129,
+     "changed_hits": 13600,
+     "pairs": 384,
+     "both": 336,
+     "stable_runs4": 56,
+     "audit_n": 3794,
+     "audit_positive": 3256
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 57520,
+     "stable": 30720,
+     "stable_hits": 29759,
+     "changed": 15129,
+     "changed_hits": 13131,
+     "pairs": 384,
+     "both": 326,
+     "stable_runs4": 17,
+     "audit_n": 3794,
+     "audit_positive": 3367
+    }
+   },
+   "shared_clean": {
+    "single": {
+     "n": 61440,
+     "hits": 56798,
+     "stable": 30720,
+     "stable_hits": 29244,
+     "changed": 15394,
+     "changed_hits": 13091,
+     "pairs": 384,
+     "both": 346,
+     "stable_runs4": 124,
+     "audit_n": 15122,
+     "audit_positive": 13208
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 56883,
+     "stable": 30720,
+     "stable_hits": 29205,
+     "changed": 15394,
+     "changed_hits": 12967,
+     "pairs": 384,
+     "both": 327,
+     "stable_runs4": 120,
+     "audit_n": 15122,
+     "audit_positive": 13210
+    },
+    "four": {
+     "n": 61440,
+     "hits": 56950,
+     "stable": 30720,
+     "stable_hits": 29169,
+     "changed": 15394,
+     "changed_hits": 13215,
+     "pairs": 384,
+     "both": 338,
+     "stable_runs4": 124,
+     "audit_n": 15122,
+     "audit_positive": 13220
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 57018,
+     "stable": 30720,
+     "stable_hits": 29176,
+     "changed": 15394,
+     "changed_hits": 13082,
+     "pairs": 384,
+     "both": 327,
+     "stable_runs4": 128,
+     "audit_n": 15122,
+     "audit_positive": 13240
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 56878,
+     "stable": 30720,
+     "stable_hits": 29277,
+     "changed": 15394,
+     "changed_hits": 13026,
+     "pairs": 384,
+     "both": 335,
+     "stable_runs4": 115,
+     "audit_n": 15122,
+     "audit_positive": 13201
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 56950,
+     "stable": 30720,
+     "stable_hits": 29169,
+     "changed": 15394,
+     "changed_hits": 13215,
+     "pairs": 384,
+     "both": 338,
+     "stable_runs4": 124,
+     "audit_n": 15122,
+     "audit_positive": 13220
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 56906,
+     "stable": 30720,
+     "stable_hits": 29072,
+     "changed": 15394,
+     "changed_hits": 13107,
+     "pairs": 384,
+     "both": 334,
+     "stable_runs4": 124,
+     "audit_n": 15122,
+     "audit_positive": 13190
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 56053,
+     "stable": 30720,
+     "stable_hits": 28305,
+     "changed": 15394,
+     "changed_hits": 12741,
+     "pairs": 384,
+     "both": 287,
+     "stable_runs4": 167,
+     "audit_n": 15122,
+     "audit_positive": 13021
+    }
+   },
+   "shared_misleading": {
+    "single": {
+     "n": 61440,
+     "hits": 45643,
+     "stable": 30720,
+     "stable_hits": 22806,
+     "changed": 15330,
+     "changed_hits": 7500,
+     "pairs": 384,
+     "both": 188,
+     "stable_runs4": 196,
+     "audit_n": 15447,
+     "audit_positive": 15404
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 45755,
+     "stable": 30720,
+     "stable_hits": 22837,
+     "changed": 15330,
+     "changed_hits": 7528,
+     "pairs": 384,
+     "both": 188,
+     "stable_runs4": 196,
+     "audit_n": 15447,
+     "audit_positive": 15447
+    },
+    "four": {
+     "n": 61440,
+     "hits": 45755,
+     "stable": 30720,
+     "stable_hits": 22837,
+     "changed": 15330,
+     "changed_hits": 7528,
+     "pairs": 384,
+     "both": 188,
+     "stable_runs4": 196,
+     "audit_n": 15447,
+     "audit_positive": 15447
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 45755,
+     "stable": 30720,
+     "stable_hits": 22837,
+     "changed": 15330,
+     "changed_hits": 7528,
+     "pairs": 384,
+     "both": 188,
+     "stable_runs4": 196,
+     "audit_n": 15447,
+     "audit_positive": 15447
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 45755,
+     "stable": 30720,
+     "stable_hits": 22837,
+     "changed": 15330,
+     "changed_hits": 7528,
+     "pairs": 384,
+     "both": 188,
+     "stable_runs4": 196,
+     "audit_n": 15447,
+     "audit_positive": 15447
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 45755,
+     "stable": 30720,
+     "stable_hits": 22837,
+     "changed": 15330,
+     "changed_hits": 7528,
+     "pairs": 384,
+     "both": 188,
+     "stable_runs4": 196,
+     "audit_n": 15447,
+     "audit_positive": 15447
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 45726,
+     "stable": 30720,
+     "stable_hits": 22819,
+     "changed": 15330,
+     "changed_hits": 7528,
+     "pairs": 384,
+     "both": 188,
+     "stable_runs4": 196,
+     "audit_n": 15447,
+     "audit_positive": 15437
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 45755,
+     "stable": 30720,
+     "stable_hits": 22837,
+     "changed": 15330,
+     "changed_hits": 7528,
+     "pairs": 384,
+     "both": 188,
+     "stable_runs4": 196,
+     "audit_n": 15447,
+     "audit_positive": 15447
+    }
+   }
+  },
+  "monitor": {
+   "worlds": 384,
+   "received": 96596,
+   "actions_including_warmup": 442368,
+   "online_steps": [
+    59741,
+    96596,
+    96596,
+    91734
+   ],
+   "changed_worlds": [
+    256,
+    384,
+    384,
+    384
+   ],
+   "rms_weight_displacement": [
+    0.0555525925,
+    0.196187695,
+    0.0585083794,
+    0.0261651264
+   ],
+   "write_rate_min_mean_max": [
+    0.151620835,
+    0.587309594,
+    0.946839994
+   ]
+  },
+  "paired_points": {
+   "four_minus_joint": [
+    0.188802083,
+    0.124240451,
+    0.255262587
+   ],
+   "four_minus_single": [
+    1.02050781,
+    0.91796875,
+    1.12141927
+   ],
+   "stable_minus_joint": [
+    -0.231662326,
+    -0.297309028,
+    -0.168728299
+   ],
+   "both_minus_joint": [
+    -0.303819444,
+    -0.998263889,
+    0.390625
+   ],
+   "changed_minus_joint": [
+    0.787410138,
+    0.587556852,
+    0.988711307
+   ],
+   "four_minus_half": [
+    0.0911458333,
+    0.0588650174,
+    0.122612847
+   ],
+   "four_minus_frozen": [
+    0.0143771701,
+    -0.0222439236,
+    0.0504557292
+   ],
+   "longwrong_minus_joint": [
+    0.477430556,
+    -0.173611111,
+    1.171875
+   ],
+   "independent": [
+    0.278320312,
+    0.148111979,
+    0.418294271
+   ],
+   "two_copies": [
+    0.307617188,
+    0.166015625,
+    0.452473958
+   ],
+   "burst": [
+    -0.281575521,
+    -0.491536458,
+    -0.0651041667
+   ],
+   "rare": [
+    0.719401042,
+    0.486653646,
+    0.958658854
+   ],
+   "shared_clean": [
+    0.109049479,
+    -0.029296875,
+    0.255533854
+   ],
+   "shared_misleading": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "test_B": {
+  "overall": {
+   "single": {
+    "n": 368640,
+    "hits": 311797,
+    "stable": 184320,
+    "stable_hits": 166612,
+    "changed": 92220,
+    "changed_hits": 59785,
+    "pairs": 2304,
+    "both": 1762,
+    "stable_runs4": 755,
+    "audit_n": 78663,
+    "audit_positive": 61471
+   },
+   "joint": {
+    "n": 368640,
+    "hits": 316875,
+    "stable": 184320,
+    "stable_hits": 165976,
+    "changed": 92220,
+    "changed_hits": 65491,
+    "pairs": 2304,
+    "both": 1780,
+    "stable_runs4": 698,
+    "audit_n": 78663,
+    "audit_positive": 62485
+   },
+   "four": {
+    "n": 368640,
+    "hits": 317731,
+    "stable": 184320,
+    "stable_hits": 166397,
+    "changed": 92220,
+    "changed_hits": 65134,
+    "pairs": 2304,
+    "both": 1788,
+    "stable_runs4": 719,
+    "audit_n": 78663,
+    "audit_positive": 62484
+   },
+   "four_frozen": {
+    "n": 368640,
+    "hits": 317656,
+    "stable": 184320,
+    "stable_hits": 169090,
+    "changed": 92220,
+    "changed_hits": 60949,
+    "pairs": 2304,
+    "both": 1728,
+    "stable_runs4": 612,
+    "audit_n": 78663,
+    "audit_positive": 62488
+   },
+   "write_half": {
+    "n": 368640,
+    "hits": 317757,
+    "stable": 184320,
+    "stable_hits": 168212,
+    "changed": 92220,
+    "changed_hits": 62610,
+    "pairs": 2304,
+    "both": 1772,
+    "stable_runs4": 607,
+    "audit_n": 78663,
+    "audit_positive": 62510
+   },
+   "uniform_priority": {
+    "n": 368640,
+    "hits": 302134,
+    "stable": 184320,
+    "stable_hits": 155228,
+    "changed": 92220,
+    "changed_hits": 66197,
+    "pairs": 2304,
+    "both": 1663,
+    "stable_runs4": 1107,
+    "audit_n": 78663,
+    "audit_positive": 60338
+   },
+   "flat_trust": {
+    "n": 368640,
+    "hits": 312540,
+    "stable": 184320,
+    "stable_hits": 162031,
+    "changed": 92220,
+    "changed_hits": 66212,
+    "pairs": 2304,
+    "both": 1744,
+    "stable_runs4": 856,
+    "audit_n": 78663,
+    "audit_positive": 61798
+   },
+   "no_memory": {
+    "n": 368640,
+    "hits": 315216,
+    "stable": 184320,
+    "stable_hits": 166695,
+    "changed": 92220,
+    "changed_hits": 60009,
+    "pairs": 2304,
+    "both": 1595,
+    "stable_runs4": 596,
+    "audit_n": 78663,
+    "audit_positive": 62073
+   }
+  },
+  "environments": {
+   "independent": {
+    "single": {
+     "n": 61440,
+     "hits": 56244,
+     "stable": 30720,
+     "stable_hits": 29917,
+     "changed": 15342,
+     "changed_hits": 11693,
+     "pairs": 384,
+     "both": 330,
+     "stable_runs4": 24,
+     "audit_n": 15259,
+     "audit_positive": 11599
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 57452,
+     "stable": 30720,
+     "stable_hits": 29592,
+     "changed": 15342,
+     "changed_hits": 13268,
+     "pairs": 384,
+     "both": 356,
+     "stable_runs4": 32,
+     "audit_n": 15259,
+     "audit_positive": 11760
+    },
+    "four": {
+     "n": 61440,
+     "hits": 57905,
+     "stable": 30720,
+     "stable_hits": 29904,
+     "changed": 15342,
+     "changed_hits": 13269,
+     "pairs": 384,
+     "both": 359,
+     "stable_runs4": 18,
+     "audit_n": 15259,
+     "audit_positive": 11826
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 57777,
+     "stable": 30720,
+     "stable_hits": 30484,
+     "changed": 15342,
+     "changed_hits": 12287,
+     "pairs": 384,
+     "both": 346,
+     "stable_runs4": 0,
+     "audit_n": 15259,
+     "audit_positive": 11847
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 57784,
+     "stable": 30720,
+     "stable_hits": 30138,
+     "changed": 15342,
+     "changed_hits": 12826,
+     "pairs": 384,
+     "both": 353,
+     "stable_runs4": 10,
+     "audit_n": 15259,
+     "audit_positive": 11827
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 53230,
+     "stable": 30720,
+     "stable_hits": 26529,
+     "changed": 15342,
+     "changed_hits": 13205,
+     "pairs": 384,
+     "both": 319,
+     "stable_runs4": 136,
+     "audit_n": 15259,
+     "audit_positive": 11076
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 56505,
+     "stable": 30720,
+     "stable_hits": 28425,
+     "changed": 15342,
+     "changed_hits": 13812,
+     "pairs": 384,
+     "both": 353,
+     "stable_runs4": 69,
+     "audit_n": 15259,
+     "audit_positive": 11608
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 57486,
+     "stable": 30720,
+     "stable_hits": 30089,
+     "changed": 15342,
+     "changed_hits": 12358,
+     "pairs": 384,
+     "both": 324,
+     "stable_runs4": 2,
+     "audit_n": 15259,
+     "audit_positive": 11786
+    }
+   },
+   "two_copies": {
+    "single": {
+     "n": 61440,
+     "hits": 54222,
+     "stable": 30720,
+     "stable_hits": 29305,
+     "changed": 15297,
+     "changed_hits": 10672,
+     "pairs": 384,
+     "both": 345,
+     "stable_runs4": 62,
+     "audit_n": 15373,
+     "audit_positive": 11349
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 55902,
+     "stable": 30720,
+     "stable_hits": 29187,
+     "changed": 15297,
+     "changed_hits": 12507,
+     "pairs": 384,
+     "both": 349,
+     "stable_runs4": 39,
+     "audit_n": 15373,
+     "audit_positive": 11594
+    },
+    "four": {
+     "n": 61440,
+     "hits": 56024,
+     "stable": 30720,
+     "stable_hits": 29249,
+     "changed": 15297,
+     "changed_hits": 12451,
+     "pairs": 384,
+     "both": 345,
+     "stable_runs4": 45,
+     "audit_n": 15373,
+     "audit_positive": 11603
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 56254,
+     "stable": 30720,
+     "stable_hits": 30153,
+     "changed": 15297,
+     "changed_hits": 11314,
+     "pairs": 384,
+     "both": 327,
+     "stable_runs4": 6,
+     "audit_n": 15373,
+     "audit_positive": 11665
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 55970,
+     "stable": 30720,
+     "stable_hits": 29614,
+     "changed": 15297,
+     "changed_hits": 11882,
+     "pairs": 384,
+     "both": 333,
+     "stable_runs4": 28,
+     "audit_n": 15373,
+     "audit_positive": 11624
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 51446,
+     "stable": 30720,
+     "stable_hits": 25914,
+     "changed": 15297,
+     "changed_hits": 12556,
+     "pairs": 384,
+     "both": 322,
+     "stable_runs4": 178,
+     "audit_n": 15373,
+     "audit_positive": 10924
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 54592,
+     "stable": 30720,
+     "stable_hits": 28148,
+     "changed": 15297,
+     "changed_hits": 12593,
+     "pairs": 384,
+     "both": 339,
+     "stable_runs4": 80,
+     "audit_n": 15373,
+     "audit_positive": 11348
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 55297,
+     "stable": 30720,
+     "stable_hits": 29213,
+     "changed": 15297,
+     "changed_hits": 11395,
+     "pairs": 384,
+     "both": 298,
+     "stable_runs4": 9,
+     "audit_n": 15373,
+     "audit_positive": 11493
+    }
+   },
+   "burst": {
+    "single": {
+     "n": 61440,
+     "hits": 52289,
+     "stable": 30720,
+     "stable_hits": 28066,
+     "changed": 15423,
+     "changed_hits": 10488,
+     "pairs": 384,
+     "both": 293,
+     "stable_runs4": 161,
+     "audit_n": 15485,
+     "audit_positive": 11131
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 55438,
+     "stable": 30720,
+     "stable_hits": 28946,
+     "changed": 15423,
+     "changed_hits": 12353,
+     "pairs": 384,
+     "both": 351,
+     "stable_runs4": 80,
+     "audit_n": 15485,
+     "audit_positive": 11590
+    },
+    "four": {
+     "n": 61440,
+     "hits": 55063,
+     "stable": 30720,
+     "stable_hits": 28350,
+     "changed": 15423,
+     "changed_hits": 12631,
+     "pairs": 384,
+     "both": 347,
+     "stable_runs4": 132,
+     "audit_n": 15485,
+     "audit_positive": 11546
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 54700,
+     "stable": 30720,
+     "stable_hits": 28937,
+     "changed": 15423,
+     "changed_hits": 11358,
+     "pairs": 384,
+     "both": 324,
+     "stable_runs4": 105,
+     "audit_n": 15485,
+     "audit_positive": 11477
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 55180,
+     "stable": 30720,
+     "stable_hits": 28952,
+     "changed": 15423,
+     "changed_hits": 11963,
+     "pairs": 384,
+     "both": 337,
+     "stable_runs4": 83,
+     "audit_n": 15485,
+     "audit_positive": 11547
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 50650,
+     "stable": 30720,
+     "stable_hits": 25470,
+     "changed": 15423,
+     "changed_hits": 12610,
+     "pairs": 384,
+     "both": 302,
+     "stable_runs4": 250,
+     "audit_n": 15485,
+     "audit_positive": 10872
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 53497,
+     "stable": 30720,
+     "stable_hits": 27682,
+     "changed": 15423,
+     "changed_hits": 11991,
+     "pairs": 384,
+     "both": 338,
+     "stable_runs4": 152,
+     "audit_n": 15485,
+     "audit_positive": 11305
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 54711,
+     "stable": 30720,
+     "stable_hits": 28679,
+     "changed": 15423,
+     "changed_hits": 11390,
+     "pairs": 384,
+     "both": 305,
+     "stable_runs4": 71,
+     "audit_n": 15485,
+     "audit_positive": 11478
+    }
+   },
+   "rare": {
+    "single": {
+     "n": 61440,
+     "hits": 51026,
+     "stable": 30720,
+     "stable_hits": 29719,
+     "changed": 15379,
+     "changed_hits": 7326,
+     "pairs": 384,
+     "both": 292,
+     "stable_runs4": 57,
+     "audit_n": 2090,
+     "audit_positive": 1474
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 48992,
+     "stable": 30720,
+     "stable_hits": 28067,
+     "changed": 15379,
+     "changed_hits": 7927,
+     "pairs": 384,
+     "both": 221,
+     "stable_runs4": 131,
+     "audit_n": 2090,
+     "audit_positive": 1424
+    },
+    "four": {
+     "n": 61440,
+     "hits": 49853,
+     "stable": 30720,
+     "stable_hits": 28989,
+     "changed": 15379,
+     "changed_hits": 7178,
+     "pairs": 384,
+     "both": 244,
+     "stable_runs4": 79,
+     "audit_n": 2090,
+     "audit_positive": 1448
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 49942,
+     "stable": 30720,
+     "stable_hits": 29521,
+     "changed": 15379,
+     "changed_hits": 6398,
+     "pairs": 384,
+     "both": 234,
+     "stable_runs4": 56,
+     "audit_n": 2090,
+     "audit_positive": 1461
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 49973,
+     "stable": 30720,
+     "stable_hits": 29157,
+     "changed": 15379,
+     "changed_hits": 6870,
+     "pairs": 384,
+     "both": 257,
+     "stable_runs4": 61,
+     "audit_n": 2090,
+     "audit_positive": 1454
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 47922,
+     "stable": 30720,
+     "stable_hits": 27410,
+     "changed": 15379,
+     "changed_hits": 8221,
+     "pairs": 384,
+     "both": 227,
+     "stable_runs4": 98,
+     "audit_n": 2090,
+     "audit_positive": 1405
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 48699,
+     "stable": 30720,
+     "stable_hits": 27227,
+     "changed": 15379,
+     "changed_hits": 9036,
+     "pairs": 384,
+     "both": 241,
+     "stable_runs4": 155,
+     "audit_n": 2090,
+     "audit_positive": 1405
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 49909,
+     "stable": 30720,
+     "stable_hits": 28811,
+     "changed": 15379,
+     "changed_hits": 6921,
+     "pairs": 384,
+     "both": 263,
+     "stable_runs4": 68,
+     "audit_n": 2090,
+     "audit_positive": 1456
+    }
+   },
+   "shared_clean": {
+    "single": {
+     "n": 61440,
+     "hits": 51813,
+     "stable": 30720,
+     "stable_hits": 26511,
+     "changed": 15434,
+     "changed_hits": 11819,
+     "pairs": 384,
+     "both": 307,
+     "stable_runs4": 262,
+     "audit_n": 15300,
+     "audit_positive": 10796
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 52786,
+     "stable": 30720,
+     "stable_hits": 27062,
+     "changed": 15434,
+     "changed_hits": 11628,
+     "pairs": 384,
+     "both": 308,
+     "stable_runs4": 227,
+     "audit_n": 15300,
+     "audit_positive": 10961
+    },
+    "four": {
+     "n": 61440,
+     "hits": 52581,
+     "stable": 30720,
+     "stable_hits": 26783,
+     "changed": 15434,
+     "changed_hits": 11797,
+     "pairs": 384,
+     "both": 298,
+     "stable_runs4": 256,
+     "audit_n": 15300,
+     "audit_positive": 10905
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 52678,
+     "stable": 30720,
+     "stable_hits": 26873,
+     "changed": 15434,
+     "changed_hits": 11784,
+     "pairs": 384,
+     "both": 302,
+     "stable_runs4": 256,
+     "audit_n": 15300,
+     "audit_positive": 10882
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 52545,
+     "stable": 30720,
+     "stable_hits": 27229,
+     "changed": 15434,
+     "changed_hits": 11261,
+     "pairs": 384,
+     "both": 297,
+     "stable_runs4": 236,
+     "audit_n": 15300,
+     "audit_positive": 10902
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 52581,
+     "stable": 30720,
+     "stable_hits": 26783,
+     "changed": 15434,
+     "changed_hits": 11797,
+     "pairs": 384,
+     "both": 298,
+     "stable_runs4": 256,
+     "audit_n": 15300,
+     "audit_positive": 10905
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 52972,
+     "stable": 30720,
+     "stable_hits": 27436,
+     "changed": 15434,
+     "changed_hits": 10972,
+     "pairs": 384,
+     "both": 278,
+     "stable_runs4": 211,
+     "audit_n": 15300,
+     "audit_positive": 10983
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 51508,
+     "stable": 30720,
+     "stable_hits": 26781,
+     "changed": 15434,
+     "changed_hits": 10137,
+     "pairs": 384,
+     "both": 210,
+     "stable_runs4": 257,
+     "audit_n": 15300,
+     "audit_positive": 10704
+    }
+   },
+   "shared_misleading": {
+    "single": {
+     "n": 61440,
+     "hits": 46203,
+     "stable": 30720,
+     "stable_hits": 23094,
+     "changed": 15345,
+     "changed_hits": 7787,
+     "pairs": 384,
+     "both": 195,
+     "stable_runs4": 189,
+     "audit_n": 15156,
+     "audit_positive": 15122
+    },
+    "joint": {
+     "n": 61440,
+     "hits": 46305,
+     "stable": 30720,
+     "stable_hits": 23122,
+     "changed": 15345,
+     "changed_hits": 7808,
+     "pairs": 384,
+     "both": 195,
+     "stable_runs4": 189,
+     "audit_n": 15156,
+     "audit_positive": 15156
+    },
+    "four": {
+     "n": 61440,
+     "hits": 46305,
+     "stable": 30720,
+     "stable_hits": 23122,
+     "changed": 15345,
+     "changed_hits": 7808,
+     "pairs": 384,
+     "both": 195,
+     "stable_runs4": 189,
+     "audit_n": 15156,
+     "audit_positive": 15156
+    },
+    "four_frozen": {
+     "n": 61440,
+     "hits": 46305,
+     "stable": 30720,
+     "stable_hits": 23122,
+     "changed": 15345,
+     "changed_hits": 7808,
+     "pairs": 384,
+     "both": 195,
+     "stable_runs4": 189,
+     "audit_n": 15156,
+     "audit_positive": 15156
+    },
+    "write_half": {
+     "n": 61440,
+     "hits": 46305,
+     "stable": 30720,
+     "stable_hits": 23122,
+     "changed": 15345,
+     "changed_hits": 7808,
+     "pairs": 384,
+     "both": 195,
+     "stable_runs4": 189,
+     "audit_n": 15156,
+     "audit_positive": 15156
+    },
+    "uniform_priority": {
+     "n": 61440,
+     "hits": 46305,
+     "stable": 30720,
+     "stable_hits": 23122,
+     "changed": 15345,
+     "changed_hits": 7808,
+     "pairs": 384,
+     "both": 195,
+     "stable_runs4": 189,
+     "audit_n": 15156,
+     "audit_positive": 15156
+    },
+    "flat_trust": {
+     "n": 61440,
+     "hits": 46275,
+     "stable": 30720,
+     "stable_hits": 23113,
+     "changed": 15345,
+     "changed_hits": 7808,
+     "pairs": 384,
+     "both": 195,
+     "stable_runs4": 189,
+     "audit_n": 15156,
+     "audit_positive": 15149
+    },
+    "no_memory": {
+     "n": 61440,
+     "hits": 46305,
+     "stable": 30720,
+     "stable_hits": 23122,
+     "changed": 15345,
+     "changed_hits": 7808,
+     "pairs": 384,
+     "both": 195,
+     "stable_runs4": 189,
+     "audit_n": 15156,
+     "audit_positive": 15156
+    }
+   }
+  },
+  "monitor": {
+   "worlds": 384,
+   "received": 94396,
+   "actions_including_warmup": 442368,
+   "online_steps": [
+    57783,
+    94396,
+    94396,
+    89794
+   ],
+   "changed_worlds": [
+    256,
+    384,
+    384,
+    384
+   ],
+   "rms_weight_displacement": [
+    0.0631248401,
+    0.456493412,
+    0.0868532107,
+    0.0641031091
+   ],
+   "write_rate_min_mean_max": [
+    0.135318093,
+    0.562825626,
+    0.947322159
+   ]
+  },
+  "paired_points": {
+   "four_minus_joint": [
+    0.232204861,
+    0.115288628,
+    0.355360243
+   ],
+   "four_minus_single": [
+    1.60970052,
+    1.42008464,
+    1.7960612
+   ],
+   "stable_minus_joint": [
+    0.228407118,
+    0.0520833333,
+    0.41015625
+   ],
+   "both_minus_joint": [
+    0.347222222,
+    -0.737847222,
+    1.47569444
+   ],
+   "changed_minus_joint": [
+    -0.387117762,
+    -0.687128799,
+    -0.0966655805
+   ],
+   "four_minus_half": [
+    -0.00705295139,
+    -0.0729709201,
+    0.0596788194
+   ],
+   "four_minus_frozen": [
+    0.0203450521,
+    -0.0830078125,
+    0.124782986
+   ],
+   "longwrong_minus_joint": [
+    0.911458333,
+    -0.477430556,
+    2.38715278
+   ],
+   "independent": [
+    0.737304688,
+    0.535481771,
+    0.935872396
+   ],
+   "two_copies": [
+    0.198567708,
+    -0.0439453125,
+    0.441080729
+   ],
+   "burst": [
+    -0.610351562,
+    -0.911458333,
+    -0.307617188
+   ],
+   "rare": [
+    1.40136719,
+    0.883789062,
+    1.93684896
+   ],
+   "shared_clean": [
+    -0.333658854,
+    -0.595703125,
+    -0.068359375
+   ],
+   "shared_misleading": [
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

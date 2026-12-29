@@ -1,0 +1,45 @@
+{
+  "bayt": {
+    "baslik_crc": 16,
+    "dis_sira": 8,
+    "dka1": 4096,
+    "durum_satiri": 18,
+    "ilk_bekleyen": 5292,
+    "tek_istek": 14,
+    "tum_durum": 6380
+  },
+  "sayim": {
+    "ayni_deger_eski_surum_ret": 126,
+    "bozuk_durum_ret": 4,
+    "diger_satir_esligi": 15750,
+    "eski_durum_ret": 1,
+    "geri_al_sonrasi_eski_uyku_ret": 126,
+    "hazirlik_uyku_kabul": 378,
+    "nesil_ret_geri_al": 126,
+    "nesil_ret_uyku": 126,
+    "nesil_ret_yanit": 126,
+    "nesilsiz_hatali_geri_al": 126,
+    "nesilsiz_hatali_uyku": 126,
+    "nesilsiz_hatali_yanit": 126,
+    "sahip_ret_geri_al": 126,
+    "sahip_ret_uyku": 126,
+    "sahip_ret_yanit": 126,
+    "sayac_tasma_ret": 4,
+    "sira_disi_ilk_yanit_ret": 126,
+    "tekrar_geri_al_ret": 126,
+    "yedeksiz_geri_al_ret": 126,
+    "yeniden_acma": 4,
+    "yeniden_acma_sonrasi_gecikmis_ret": 126,
+    "yeniden_acma_sonrasi_guncel_kabul": 126,
+    "yerel_geri_al": 126,
+    "yerel_uyku_kabul": 126,
+    "yinelenen_uyku_ret": 126,
+    "yinelenen_yanit_ret": 126
+  },
+  "tohumlar": [
+    115700,
+    115825
+  ],
+  "yazim": 378,
+  "yuva": 126
+}

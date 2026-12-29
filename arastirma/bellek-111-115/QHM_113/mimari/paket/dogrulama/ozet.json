@@ -1,0 +1,507 @@
+{
+ "original_verified": true,
+ "A2": {
+  "overall": {
+   "single": {
+    "n": 184320,
+    "hits": 168101,
+    "stable": 92160,
+    "stable_hits": 86719,
+    "changed": 45917,
+    "changed_hits": 37418,
+    "pairs": 1152,
+    "both": 959,
+    "stable_runs4": 178,
+    "audit_n": 40028,
+    "audit_positive": 36642
+   },
+   "joint": {
+    "n": 184320,
+    "hits": 168797,
+    "stable": 92160,
+    "stable_hits": 86508,
+    "changed": 45917,
+    "changed_hits": 37946,
+    "pairs": 1152,
+    "both": 988,
+    "stable_runs4": 173,
+    "audit_n": 40028,
+    "audit_positive": 36796
+   }
+  },
+  "environments": {
+   "independent": {
+    "single": {
+     "n": 30720,
+     "hits": 29652,
+     "stable": 15360,
+     "stable_hits": 15280,
+     "changed": 7605,
+     "changed_hits": 6864,
+     "pairs": 192,
+     "both": 187,
+     "stable_runs4": 0,
+     "audit_n": 7614,
+     "audit_positive": 6899
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 29792,
+     "stable": 15360,
+     "stable_hits": 15228,
+     "changed": 7605,
+     "changed_hits": 7038,
+     "pairs": 192,
+     "both": 186,
+     "stable_runs4": 1,
+     "audit_n": 7614,
+     "audit_positive": 6935
+    }
+   },
+   "two_copies": {
+    "single": {
+     "n": 30720,
+     "hits": 29443,
+     "stable": 15360,
+     "stable_hits": 15182,
+     "changed": 7680,
+     "changed_hits": 6981,
+     "pairs": 192,
+     "both": 173,
+     "stable_runs4": 2,
+     "audit_n": 7735,
+     "audit_positive": 6979
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 29629,
+     "stable": 15360,
+     "stable_hits": 15182,
+     "changed": 7680,
+     "changed_hits": 7059,
+     "pairs": 192,
+     "both": 175,
+     "stable_runs4": 2,
+     "audit_n": 7735,
+     "audit_positive": 7018
+    }
+   },
+   "burst": {
+    "single": {
+     "n": 30720,
+     "hits": 29034,
+     "stable": 15360,
+     "stable_hits": 15128,
+     "changed": 7670,
+     "changed_hits": 6614,
+     "pairs": 192,
+     "both": 179,
+     "stable_runs4": 8,
+     "audit_n": 7643,
+     "audit_positive": 6823
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 29405,
+     "stable": 15360,
+     "stable_hits": 15099,
+     "changed": 7670,
+     "changed_hits": 6923,
+     "pairs": 192,
+     "both": 186,
+     "stable_runs4": 3,
+     "audit_n": 7643,
+     "audit_positive": 6900
+    }
+   },
+   "rare": {
+    "single": {
+     "n": 30720,
+     "hits": 28531,
+     "stable": 15360,
+     "stable_hits": 15165,
+     "changed": 7735,
+     "changed_hits": 6646,
+     "pairs": 192,
+     "both": 152,
+     "stable_runs4": 12,
+     "audit_n": 1785,
+     "audit_positive": 1551
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 28716,
+     "stable": 15360,
+     "stable_hits": 15077,
+     "changed": 7735,
+     "changed_hits": 6686,
+     "pairs": 192,
+     "both": 172,
+     "stable_runs4": 7,
+     "audit_n": 1785,
+     "audit_positive": 1570
+    }
+   },
+   "shared_clean": {
+    "single": {
+     "n": 30720,
+     "hits": 28674,
+     "stable": 15360,
+     "stable_hits": 14621,
+     "changed": 7606,
+     "changed_hits": 6628,
+     "pairs": 192,
+     "both": 176,
+     "stable_runs4": 56,
+     "audit_n": 7643,
+     "audit_positive": 6787
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 28493,
+     "stable": 15360,
+     "stable_hits": 14591,
+     "changed": 7606,
+     "changed_hits": 6548,
+     "pairs": 192,
+     "both": 177,
+     "stable_runs4": 60,
+     "audit_n": 7643,
+     "audit_positive": 6765
+    }
+   },
+   "shared_misleading": {
+    "single": {
+     "n": 30720,
+     "hits": 22767,
+     "stable": 15360,
+     "stable_hits": 11343,
+     "changed": 7621,
+     "changed_hits": 3685,
+     "pairs": 192,
+     "both": 92,
+     "stable_runs4": 100,
+     "audit_n": 7608,
+     "audit_positive": 7603
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 22762,
+     "stable": 15360,
+     "stable_hits": 11331,
+     "changed": 7621,
+     "changed_hits": 3692,
+     "pairs": 192,
+     "both": 92,
+     "stable_runs4": 100,
+     "audit_n": 7608,
+     "audit_positive": 7608
+    }
+   }
+  },
+  "joint_minus_single_points": {
+   "overall": [
+    0.37760417,
+    0.26204427,
+    0.48882378
+   ],
+   "stable": [
+    -0.22894965,
+    -0.32769097,
+    -0.13020833
+   ],
+   "both": [
+    2.5173611,
+    1.3888889,
+    3.6458333
+   ],
+   "changed": [
+    1.1499009,
+    0.87578234,
+    1.4257107
+   ],
+   "independent": [
+    0.45572917,
+    0.27994792,
+    0.63151042
+   ],
+   "two_copies": [
+    0.60546875,
+    0.35807292,
+    0.84960938
+   ],
+   "burst": [
+    1.2076823,
+    0.87890625,
+    1.5690104
+   ],
+   "rare": [
+    0.60221354,
+    0.18229167,
+    1.0221354
+   ],
+   "shared_clean": [
+    -0.58919271,
+    -0.80403646,
+    -0.36783854
+   ],
+   "shared_misleading": [
+    -0.016276042,
+    -0.048828125,
+    0.013020833
+   ]
+  }
+ },
+ "B2": {
+  "overall": {
+   "single": {
+    "n": 184320,
+    "hits": 158502,
+    "stable": 92160,
+    "stable_hits": 83602,
+    "changed": 46227,
+    "changed_hits": 32043,
+    "pairs": 1152,
+    "both": 881,
+    "stable_runs4": 363,
+    "audit_n": 39278,
+    "audit_positive": 31098
+   },
+   "joint": {
+    "n": 184320,
+    "hits": 159290,
+    "stable": 92160,
+    "stable_hits": 83425,
+    "changed": 46227,
+    "changed_hits": 33133,
+    "pairs": 1152,
+    "both": 878,
+    "stable_runs4": 339,
+    "audit_n": 39278,
+    "audit_positive": 31319
+   }
+  },
+  "environments": {
+   "independent": {
+    "single": {
+     "n": 30720,
+     "hits": 28401,
+     "stable": 15360,
+     "stable_hits": 14801,
+     "changed": 7692,
+     "changed_hits": 6289,
+     "pairs": 192,
+     "both": 157,
+     "stable_runs4": 22,
+     "audit_n": 7607,
+     "audit_positive": 5789
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 28629,
+     "stable": 15360,
+     "stable_hits": 14736,
+     "changed": 7692,
+     "changed_hits": 6686,
+     "pairs": 192,
+     "both": 165,
+     "stable_runs4": 27,
+     "audit_n": 7607,
+     "audit_positive": 5822
+    }
+   },
+   "two_copies": {
+    "single": {
+     "n": 30720,
+     "hits": 27326,
+     "stable": 15360,
+     "stable_hits": 14387,
+     "changed": 7707,
+     "changed_hits": 5806,
+     "pairs": 192,
+     "both": 167,
+     "stable_runs4": 40,
+     "audit_n": 7712,
+     "audit_positive": 5699
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 27737,
+     "stable": 15360,
+     "stable_hits": 14421,
+     "changed": 7707,
+     "changed_hits": 6212,
+     "pairs": 192,
+     "both": 169,
+     "stable_runs4": 29,
+     "audit_n": 7712,
+     "audit_positive": 5759
+    }
+   },
+   "burst": {
+    "single": {
+     "n": 30720,
+     "hits": 26867,
+     "stable": 15360,
+     "stable_hits": 14149,
+     "changed": 7598,
+     "changed_hits": 5696,
+     "pairs": 192,
+     "both": 164,
+     "stable_runs4": 73,
+     "audit_n": 7632,
+     "audit_positive": 5690
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 27663,
+     "stable": 15360,
+     "stable_hits": 14326,
+     "changed": 7598,
+     "changed_hits": 6138,
+     "pairs": 192,
+     "both": 168,
+     "stable_runs4": 41,
+     "audit_n": 7632,
+     "audit_positive": 5814
+    }
+   },
+   "rare": {
+    "single": {
+     "n": 30720,
+     "hits": 25588,
+     "stable": 15360,
+     "stable_hits": 14800,
+     "changed": 7721,
+     "changed_hits": 4056,
+     "pairs": 192,
+     "both": 142,
+     "stable_runs4": 25,
+     "audit_n": 1083,
+     "audit_positive": 795
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 24993,
+     "stable": 15360,
+     "stable_hits": 14403,
+     "changed": 7721,
+     "changed_hits": 3981,
+     "pairs": 192,
+     "both": 122,
+     "stable_runs4": 47,
+     "audit_n": 1083,
+     "audit_positive": 799
+    }
+   },
+   "shared_clean": {
+    "single": {
+     "n": 30720,
+     "hits": 26565,
+     "stable": 15360,
+     "stable_hits": 13543,
+     "changed": 7779,
+     "changed_hits": 5993,
+     "pairs": 192,
+     "both": 146,
+     "stable_runs4": 116,
+     "audit_n": 7680,
+     "audit_positive": 5570
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 26505,
+     "stable": 15360,
+     "stable_hits": 13629,
+     "changed": 7779,
+     "changed_hits": 5893,
+     "pairs": 192,
+     "both": 149,
+     "stable_runs4": 108,
+     "audit_n": 7680,
+     "audit_positive": 5561
+    }
+   },
+   "shared_misleading": {
+    "single": {
+     "n": 30720,
+     "hits": 23755,
+     "stable": 15360,
+     "stable_hits": 11922,
+     "changed": 7730,
+     "changed_hits": 4203,
+     "pairs": 192,
+     "both": 105,
+     "stable_runs4": 87,
+     "audit_n": 7564,
+     "audit_positive": 7555
+    },
+    "joint": {
+     "n": 30720,
+     "hits": 23763,
+     "stable": 15360,
+     "stable_hits": 11910,
+     "changed": 7730,
+     "changed_hits": 4223,
+     "pairs": 192,
+     "both": 105,
+     "stable_runs4": 87,
+     "audit_n": 7564,
+     "audit_positive": 7564
+    }
+   }
+  },
+  "joint_minus_single_points": {
+   "overall": [
+    0.42751736,
+    0.23925781,
+    0.60384115
+   ],
+   "stable": [
+    -0.19205729,
+    -0.40256076,
+    0.028211806
+   ],
+   "both": [
+    -0.26041667,
+    -2.8645833,
+    2.1701389
+   ],
+   "changed": [
+    2.3579293,
+    1.912586,
+    2.799324
+   ],
+   "independent": [
+    0.7421875,
+    0.34179688,
+    1.1328125
+   ],
+   "two_copies": [
+    1.3378906,
+    0.97330729,
+    1.71875
+   ],
+   "burst": [
+    2.5911458,
+    2.0377604,
+    3.125
+   ],
+   "rare": [
+    -1.936849,
+    -2.7148438,
+    -1.1751302
+   ],
+   "shared_clean": [
+    -0.1953125,
+    -0.53710938,
+    0.15950521
+   ],
+   "shared_misleading": [
+    0.026041667,
+    -0.0065104167,
+    0.05859375
+   ]
+  }
+ }
+}

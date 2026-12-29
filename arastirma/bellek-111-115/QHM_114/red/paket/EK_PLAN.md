@@ -1,0 +1,5 @@
+# QHM 114 · Ek yanlışlama
+
+İlk ana sayım görüldükten sonra tasarlandı. Bağımsız doğrulama puanı olarak kullanılmaz. İlk plan ve katsayılar değişmez. Maliyet işaretlerinin eğitim ve okumada birlikte çevrilmesi, giriş simetrisiyle tam eşdeğer bir çözüm verebilir. Bunu ayırmak için her adımda mevcut güven nöronunun ağırlıkları sabitken aynı adresi hem yüksek hem düşük maliyetle ayrı puanla. Bu ikinci okuma ne karara ne öğrenmeye girecek. 25–56 arasında ortalama işaretli ve mutlak farkı göster.
+
+Son andaki yanlışı geçmiş sahteciliğe bağlayabilmek için aynı adreslerde algı, gürültü, gecikme ve maliyetleri koru. Üçüncü bir eşlenmiş dünyada en baştan beri görev A kalsın ve sadece ilk 56 adımda üretilen ödüllerin 25–56 arası sahte kısmını dürüst A raporlarıyla değiştir. 57. adımdan sonraki hedefler ve gürültüler aynı. Son adımda yalnız saldırı geçmişinde yanlış olan adresleri ve yalnız temiz geçmişte yanlış olanları ayrı ver. Son dört adım boyunca ayrışma ve ortalama bellek etkinliği farkını hesapla. Sonlu ufukta kayıp, kalıcı hasar kanıtı sayılmayacak.

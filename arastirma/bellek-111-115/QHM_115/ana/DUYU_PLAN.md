@@ -1,0 +1,7 @@
+# Ek ölçüm • Duyu adresinden kalıcı duruma
+
+Ana sonuç kilidini ve sınıflayıcıyı değiştirme. Ayrı 115400–405 ve 115440–445 tohumları, beşer ortam. QHM eylem hattı kendi girdisini görür. Yalnız arşive yazım ve okuma Bağlarca duyularıyla adreslenir. Yanıtları sonradan saklamaktan farklı olarak her kabulden önce fiziksel adres çözülür. Aynı duyusal sözlük ve hata programı bütün dünyalarda ortaktır. Aynı işarete gelen ikinci kabul yeni sürüm değildir. Yazım için iki duyunun eşleşmesiyle yalnız sesi karşılaştır. Aynı yere iki istek gelirse ikisini de reddet. Çakışmada veya ret halinde önceden doğru kaydı silme. Model eşiği sabittir.
+
+Temiz, ham kaydırma ve gürültü, 16/64 adreslik yanlış ses, iki duyu birden aynı yanlış, eksik ses, yabancı duyu. Değişen yanlış ipuçları için çevrimin her adımında karışacak adresleri yeniden çek. 12'şer çerçevede her dünyanın arşivini ayrı dosyadan, önbelleksiz geri getir. Aynı adaylarla kesintisiz arşivle denetle. Temiz güzergâh, duyusuz doğrudan kayıtla da eşit olmalı. Öğrencinin tüm durumu yeniden başlatılmıyor. Hiçbir gizli puan adres seçimine dahil edilmez.
+
+Ayrı sayımlar • Duyu adresi ret ve hatası, hatalı adrese işaret değişimi, önceden doğru işaretin yanlış adres nedeniyle bozulması, eylem sonrasında doğru ipucuyla sorgulanan kalıcı belleğin tam başarısı. Aynı yanlışın iki kanalda gelmesi çözülmedikçe iki tanığı bağımsız sayma. Üstünlük iddiası kurma.

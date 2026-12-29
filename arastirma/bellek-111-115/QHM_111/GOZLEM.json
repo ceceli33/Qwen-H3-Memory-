@@ -1,0 +1,56 @@
+{
+ "A": {
+  "gecikmis": 18730,
+  "oybirligi": {
+   "[3, 4]": {
+    "her_grup": 3840,
+    "sabit": 3840,
+    "degisen": 2432
+   }
+  },
+  "kota": true
+ },
+ "B": {
+  "gecikmis": 18864,
+  "oybirligi": {
+   "[3, 4]": {
+    "her_grup": 3840,
+    "sabit": 3840,
+    "degisen": 2410
+   }
+  },
+  "kota": true
+ },
+ "ek": {
+  "gecikmis": 17167,
+  "oybirligi": {
+   "[0, 1]": {
+    "her_grup": 3840,
+    "sabit": 3840,
+    "degisen": 2396
+   },
+   "[3, 4]": {
+    "her_grup": 3840,
+    "sabit": 2438,
+    "degisen": 2402
+   }
+  },
+  "kota": true
+ },
+ "yson": {
+  "gecikmis": 17212,
+  "oybirligi": {
+   "[0, 1]": {
+    "her_grup": 3840,
+    "sabit": 3840,
+    "degisen": 2446
+   },
+   "[3, 4]": {
+    "her_grup": 3840,
+    "sabit": 2462,
+    "degisen": 2434
+   }
+  },
+  "kota": true
+ }
+}

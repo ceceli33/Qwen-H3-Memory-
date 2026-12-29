@@ -1,0 +1,149 @@
+{
+  "BAG_0001": {
+    "paket_sha256": {
+      "LICENSE.md": "6b5d00344bc1ad455d710e4fb5746dd44001154bd96e24d37df9e885f7941f8f",
+      "bellek.py": "d76dc905b8aadf2f30339c6f154bd4c99f8c773814bee7a23abd5fed4e2604e5",
+      "oku.c": "99e4574295ddd81a91866abb8908980086547f19489281c4678543db2c4fba2e",
+      "oran_4096.avb": "89334faf848c839da29647f9c139b7725b357c9498ed0f43d19be79174aa02b3"
+    },
+    "python_c": {
+      "audio": {
+        "iki_okuyucu_ayni": 125,
+        "sorgu": 125,
+        "zaman_ve_karsi_iz_dogru": 125
+      },
+      "image": {
+        "iki_okuyucu_ayni": 125,
+        "sorgu": 125,
+        "zaman_ve_karsi_iz_dogru": 125
+      }
+    },
+    "tam_bayt_esligi": true
+  },
+  "ozgun_esikler": [
+    0.3333333432674408,
+    0.6602563858032227
+  ],
+  "python_c_ayni_karar_ve_iz": {
+    "eski": 250,
+    "fark": 0,
+    "toplam": 1014,
+    "yeni": 764
+  },
+  "sinir": {
+    "belirsiz_sorgu_ret": 4,
+    "boy_ret": 2,
+    "c_v1_ret": true,
+    "c_ve_ek_python_ret": 4,
+    "crc_yeniden_hesapli": 4,
+    "ozgun_python_bicim_ihlali_kabul": 4,
+    "tek_bit_iki_okuyucu_ret": 4096,
+    "v1_kendi_geri_donusu": true,
+    "v1_v2_karsilikli_ret": true
+  },
+  "tohum_araligi": [
+    115700,
+    115899
+  ],
+  "yeni_halka": {
+    "bayt": 4096,
+    "bayt_esligi": 126,
+    "doldur_bosalt_ayni": true,
+    "eski_olay_atilan": 24,
+    "goruntu_tek": 18,
+    "ham_bayt_uretilen": 60000000,
+    "iki_duyu": 98,
+    "kapasite": 126,
+    "nicemleme_azami_mutlak_hata": 0.0666669,
+    "nicemleme_ortalama_mutlak_hata": 0.03296898,
+    "ses_tek": 10,
+    "sha256": "14be36cf7f5fa7b886b91e3f183a87ec0cfda49eb4d7812994437f31a7283de6",
+    "yazilan": 150
+  },
+  "yeni_sorgular": {
+    "atilan": {
+      "audio": {
+        "dogru_es": 0,
+        "ret": 23,
+        "sorgu": 24,
+        "yanlis_es": 1
+      },
+      "image": {
+        "dogru_es": 0,
+        "ret": 24,
+        "sorgu": 24,
+        "yanlis_es": 0
+      }
+    },
+    "gurultu": {
+      "audio": {
+        "dogru_es": 98,
+        "ret": 0,
+        "sorgu": 98,
+        "yanlis_es": 0
+      },
+      "image": {
+        "dogru_es": 98,
+        "ret": 0,
+        "sorgu": 98,
+        "yanlis_es": 0
+      }
+    },
+    "kayma_gurultu": {
+      "audio": {
+        "dogru_es": 97,
+        "ret": 1,
+        "sorgu": 98,
+        "yanlis_es": 0
+      },
+      "image": {
+        "dogru_es": 60,
+        "ret": 38,
+        "sorgu": 98,
+        "yanlis_es": 0
+      }
+    },
+    "tek_duyulu_kayit": {
+      "audio": {
+        "dogru_es": 0,
+        "ret": 9,
+        "sorgu": 10,
+        "yanlis_es": 1
+      },
+      "image": {
+        "dogru_es": 0,
+        "ret": 18,
+        "sorgu": 18,
+        "yanlis_es": 0
+      }
+    },
+    "temiz": {
+      "audio": {
+        "dogru_es": 98,
+        "ret": 0,
+        "sorgu": 98,
+        "yanlis_es": 0
+      },
+      "image": {
+        "dogru_es": 98,
+        "ret": 0,
+        "sorgu": 98,
+        "yanlis_es": 0
+      }
+    },
+    "yeni": {
+      "audio": {
+        "dogru_es": 0,
+        "ret": 48,
+        "sorgu": 50,
+        "yanlis_es": 2
+      },
+      "image": {
+        "dogru_es": 0,
+        "ret": 50,
+        "sorgu": 50,
+        "yanlis_es": 0
+      }
+    }
+  }
+}

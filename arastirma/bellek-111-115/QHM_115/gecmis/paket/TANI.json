@@ -1,0 +1,187 @@
+{
+  "aldatici": {
+    "ag": {
+      "ayri_ayni_secim": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 69.0789,
+        "ilk_hata": 174,
+        "kendi_basina_yeterli": 174,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 68.6404
+      },
+      "ayri_yeniden_sec": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 73.6842,
+        "ilk_hata": 203,
+        "kendi_basina_yeterli": 203,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 74.3421
+      },
+      "ozgun": {
+        "diger_yazilar_gerekli": 127,
+        "gec": 55.4825,
+        "ilk_hata": 211,
+        "kendi_basina_yeterli": 84,
+        "kendisine_yazilmamis": 101,
+        "sabit": 228,
+        "salt": 53.2895
+      }
+    },
+    "basit": {
+      "ayri_ayni_secim": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 64.9123,
+        "ilk_hata": 179,
+        "kendi_basina_yeterli": 179,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 64.693
+      },
+      "ayri_yeniden_sec": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 69.7368,
+        "ilk_hata": 191,
+        "kendi_basina_yeterli": 191,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 73.2456
+      },
+      "ozgun": {
+        "diger_yazilar_gerekli": 111,
+        "gec": 60.0877,
+        "ilk_hata": 207,
+        "kendi_basina_yeterli": 96,
+        "kendisine_yazilmamis": 89,
+        "sabit": 228,
+        "salt": 58.5526
+      }
+    }
+  },
+  "bagimsiz": {
+    "ag": {
+      "ayri_ayni_secim": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 87.7193,
+        "ilk_hata": 38,
+        "kendi_basina_yeterli": 38,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 94.0789
+      },
+      "ayri_yeniden_sec": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 90.5702,
+        "ilk_hata": 48,
+        "kendi_basina_yeterli": 48,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 98.9035
+      },
+      "ozgun": {
+        "diger_yazilar_gerekli": 124,
+        "gec": 66.6667,
+        "ilk_hata": 146,
+        "kendi_basina_yeterli": 22,
+        "kendisine_yazilmamis": 104,
+        "sabit": 228,
+        "salt": 69.5175
+      }
+    },
+    "basit": {
+      "ayri_ayni_secim": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 89.4737,
+        "ilk_hata": 25,
+        "kendi_basina_yeterli": 25,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 95.3947
+      },
+      "ayri_yeniden_sec": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 94.0789,
+        "ilk_hata": 33,
+        "kendi_basina_yeterli": 33,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 99.1228
+      },
+      "ozgun": {
+        "diger_yazilar_gerekli": 117,
+        "gec": 70.3947,
+        "ilk_hata": 132,
+        "kendi_basina_yeterli": 15,
+        "kendisine_yazilmamis": 103,
+        "sabit": 228,
+        "salt": 71.2719
+      }
+    }
+  },
+  "kilit": {
+    "SONUC.json": "d174ea04cea7d40971734b50456c46310fff01798c92a10ab5f63b810eed0f52",
+    "TANI_PLANI.md": "05132475945a3b3ae9223b1f167455006baa5708a96a1b0d8641ac5478d942f0",
+    "aktar.py": "75326799a61823490bc0ca27f809fb5a56c706398bbb572903db0dc54b430f9f"
+  },
+  "ortak": {
+    "ag": {
+      "ayri_ayni_secim": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 72.3684,
+        "ilk_hata": 160,
+        "kendi_basina_yeterli": 160,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 73.6842
+      },
+      "ayri_yeniden_sec": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 83.9912,
+        "ilk_hata": 194,
+        "kendi_basina_yeterli": 194,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 89.0351
+      },
+      "ozgun": {
+        "diger_yazilar_gerekli": 127,
+        "gec": 60.7456,
+        "ilk_hata": 202,
+        "kendi_basina_yeterli": 75,
+        "kendisine_yazilmamis": 95,
+        "sabit": 228,
+        "salt": 61.1842
+      }
+    },
+    "basit": {
+      "ayri_ayni_secim": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 81.5789,
+        "ilk_hata": 81,
+        "kendi_basina_yeterli": 81,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 85.307
+      },
+      "ayri_yeniden_sec": {
+        "diger_yazilar_gerekli": 0,
+        "gec": 84.2105,
+        "ilk_hata": 92,
+        "kendi_basina_yeterli": 92,
+        "kendisine_yazilmamis": 0,
+        "sabit": 228,
+        "salt": 87.2807
+      },
+      "ozgun": {
+        "diger_yazilar_gerekli": 116,
+        "gec": 66.4474,
+        "ilk_hata": 159,
+        "kendi_basina_yeterli": 43,
+        "kendisine_yazilmamis": 89,
+        "sabit": 228,
+        "salt": 70.614
+      }
+    }
+  }
+}

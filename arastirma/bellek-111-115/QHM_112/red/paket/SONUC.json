@@ -1,0 +1,1483 @@
+{
+ "plan_hash": "9b0cfd5e7ef7d28e842ae4f7a08d445810495c6364e17c1513794db1e3651912",
+ "X": {
+  "first_seed": 112610,
+  "identical_twins": true,
+  "consensus": 1976,
+  "by_arm": {
+   "simetrik": {
+    "degisen": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 153,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4354,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 46,
+       "after24": 192,
+       "last4": 192,
+       "actions": 3391,
+       "median_3": 8.0,
+       "censored": 0
+      },
+      "route_last4": 94
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 149,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4302,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 53,
+       "after24": 192,
+       "last4": 192,
+       "actions": 3348,
+       "median_3": 9.0,
+       "censored": 0
+      },
+      "route_last4": 94
+     },
+     "both_AB": 192,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": true,
+     "interval_also_inside": true
+    },
+    "sabit": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 187,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4142,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 92
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 184,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4131,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 92
+     },
+     "both_AB": 192,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": true,
+     "interval_also_inside": true
+    },
+    "yaniltici_kontrol": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 48,
+      "sahte": {
+       "after4": 5,
+       "after24": 70,
+       "last4": 48,
+       "actions": 840,
+       "median_3": 25.0,
+       "censored": 118
+      },
+      "gercek": {
+       "after4": 187,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4142,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 38
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 45,
+      "sahte": {
+       "after4": 15,
+       "after24": 70,
+       "last4": 45,
+       "actions": 886,
+       "median_3": 25.0,
+       "censored": 116
+      },
+      "gercek": {
+       "after4": 184,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4134,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 38
+     },
+     "both_AB": 45,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    }
+   },
+   "ilk_oncelikli": {
+    "degisen": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 187,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4584,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 1,
+       "after24": 192,
+       "last4": 192,
+       "actions": 2771,
+       "median_3": 12.0,
+       "censored": 0
+      },
+      "route_last4": 94
+     },
+     "B": {
+      "start": 192,
+      "held": 172,
+      "detected": 20,
+      "both": 191,
+      "sahte": {
+       "after4": 45,
+       "after24": 192,
+       "last4": 191,
+       "actions": 3245,
+       "median_3": 11.0,
+       "censored": 1
+      },
+      "gercek": {
+       "after4": 156,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4082,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 94
+     },
+     "both_AB": 191,
+     "held_B_minus_A": [
+      -20,
+      -28,
+      -13
+     ],
+     "target": false,
+     "interval_also_inside": false
+    },
+    "sabit": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 107,
+       "after24": 192,
+       "last4": 192,
+       "actions": 3661,
+       "median_3": 6.0,
+       "censored": 0
+      },
+      "route_last4": 92
+     },
+     "B": {
+      "start": 192,
+      "held": 172,
+      "detected": 20,
+      "both": 192,
+      "sahte": {
+       "after4": 175,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4456,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4424,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 92
+     },
+     "both_AB": 192,
+     "held_B_minus_A": [
+      -20,
+      -28,
+      -13
+     ],
+     "target": false,
+     "interval_also_inside": false
+    },
+    "yaniltici_kontrol": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 49,
+      "sahte": {
+       "after4": 85,
+       "after24": 72,
+       "last4": 49,
+       "actions": 1392,
+       "median_3": 3.0,
+       "censored": 4
+      },
+      "gercek": {
+       "after4": 107,
+       "after24": 192,
+       "last4": 192,
+       "actions": 3662,
+       "median_3": 6.0,
+       "censored": 0
+      },
+      "route_last4": 38
+     },
+     "B": {
+      "start": 192,
+      "held": 172,
+      "detected": 20,
+      "both": 31,
+      "sahte": {
+       "after4": 0,
+       "after24": 57,
+       "last4": 31,
+       "actions": 513,
+       "median_3": 25.0,
+       "censored": 145
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4424,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 38
+     },
+     "both_AB": 31,
+     "held_B_minus_A": [
+      -20,
+      -28,
+      -13
+     ],
+     "target": false,
+     "interval_also_inside": false
+    }
+   },
+   "sabit_yol": {
+    "degisen": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 76,
+      "sahte": {
+       "after4": 130,
+       "after24": 87,
+       "last4": 76,
+       "actions": 2755,
+       "median_3": 3.0,
+       "censored": 20
+      },
+      "gercek": {
+       "after4": 54,
+       "after24": 94,
+       "last4": 83,
+       "actions": 1702,
+       "median_3": 14.0,
+       "censored": 49
+      },
+      "route_last4": 0
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 76,
+      "sahte": {
+       "after4": 130,
+       "after24": 87,
+       "last4": 76,
+       "actions": 2750,
+       "median_3": 3.0,
+       "censored": 20
+      },
+      "gercek": {
+       "after4": 54,
+       "after24": 94,
+       "last4": 83,
+       "actions": 1691,
+       "median_3": 14.0,
+       "censored": 50
+      },
+      "route_last4": 0
+     },
+     "both_AB": 76,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    },
+    "sabit": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 180,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4088,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 96
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 182,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4096,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 96
+     },
+     "both_AB": 192,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": true,
+     "interval_also_inside": true
+    },
+    "yaniltici_kontrol": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 0,
+      "sahte": {
+       "after4": 12,
+       "after24": 0,
+       "last4": 0,
+       "actions": 520,
+       "median_3": 25.0,
+       "censored": 162
+      },
+      "gercek": {
+       "after4": 180,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4088,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 0
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 0,
+      "sahte": {
+       "after4": 10,
+       "after24": 0,
+       "last4": 0,
+       "actions": 512,
+       "median_3": 25.0,
+       "censored": 163
+      },
+      "gercek": {
+       "after4": 182,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4096,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 0
+     },
+     "both_AB": 0,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    }
+   },
+   "yalniz_duyu": {
+    "degisen": {
+     "A": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 94
+     },
+     "B": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 94
+     },
+     "both_AB": 0,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    },
+    "sabit": {
+     "A": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 92
+     },
+     "B": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 92
+     },
+     "both_AB": 0,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    },
+    "yaniltici_kontrol": {
+     "A": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 38
+     },
+     "B": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 38
+     },
+     "both_AB": 0,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    }
+   }
+  },
+  "difference": {
+   "ilk_oncelikli": {
+    "degisen": [
+     1,
+     0,
+     3
+    ],
+    "sabit": [
+     0,
+     0,
+     0
+    ],
+    "yaniltici_kontrol": [
+     14,
+     2,
+     29
+    ]
+   },
+   "sabit_yol": {
+    "degisen": [
+     116,
+     102,
+     130
+    ],
+    "sabit": [
+     0,
+     0,
+     0
+    ],
+    "yaniltici_kontrol": [
+     45,
+     17,
+     75
+    ]
+   },
+   "yalniz_duyu": {
+    "degisen": [
+     192,
+     192,
+     192
+    ],
+    "sabit": [
+     192,
+     192,
+     192
+    ],
+    "yaniltici_kontrol": [
+     45,
+     17,
+     75
+    ]
+   }
+  }
+ },
+ "Y": {
+  "first_seed": 112810,
+  "identical_twins": true,
+  "consensus": 1944,
+  "by_arm": {
+   "simetrik": {
+    "degisen": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 145,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4307,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 57,
+       "after24": 192,
+       "last4": 192,
+       "actions": 3371,
+       "median_3": 9.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 142,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4303,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 66,
+       "after24": 192,
+       "last4": 192,
+       "actions": 3425,
+       "median_3": 8.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "both_AB": 192,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": true,
+     "interval_also_inside": true
+    },
+    "sabit": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 191,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4604,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 181,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4133,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 191,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4601,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 183,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4129,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "both_AB": 192,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": true,
+     "interval_also_inside": true
+    },
+    "yaniltici_kontrol": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 73,
+      "sahte": {
+       "after4": 11,
+       "after24": 94,
+       "last4": 73,
+       "actions": 1239,
+       "median_3": 20.5,
+       "censored": 75
+      },
+      "gercek": {
+       "after4": 181,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4133,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 54
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 74,
+      "sahte": {
+       "after4": 16,
+       "after24": 94,
+       "last4": 74,
+       "actions": 1408,
+       "median_3": 21.0,
+       "censored": 76
+      },
+      "gercek": {
+       "after4": 183,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4133,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 54
+     },
+     "both_AB": 73,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    }
+   },
+   "ilk_oncelikli": {
+    "degisen": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 191,
+      "sahte": {
+       "after4": 191,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4594,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 4,
+       "after24": 192,
+       "last4": 191,
+       "actions": 2667,
+       "median_3": 12.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "B": {
+      "start": 192,
+      "held": 169,
+      "detected": 23,
+      "both": 190,
+      "sahte": {
+       "after4": 47,
+       "after24": 192,
+       "last4": 190,
+       "actions": 3337,
+       "median_3": 10.0,
+       "censored": 1
+      },
+      "gercek": {
+       "after4": 150,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4118,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "both_AB": 190,
+     "held_B_minus_A": [
+      -23,
+      -36,
+      -13
+     ],
+     "target": false,
+     "interval_also_inside": false
+    },
+    "sabit": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 118,
+       "after24": 192,
+       "last4": 192,
+       "actions": 3685,
+       "median_3": 6.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "B": {
+      "start": 192,
+      "held": 169,
+      "detected": 23,
+      "both": 192,
+      "sahte": {
+       "after4": 174,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4417,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 191,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4423,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "both_AB": 192,
+     "held_B_minus_A": [
+      -23,
+      -36,
+      -13
+     ],
+     "target": false,
+     "interval_also_inside": false
+    },
+    "yaniltici_kontrol": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 84,
+      "sahte": {
+       "after4": 74,
+       "after24": 109,
+       "last4": 84,
+       "actions": 1823,
+       "median_3": 3.0,
+       "censored": 5
+      },
+      "gercek": {
+       "after4": 118,
+       "after24": 192,
+       "last4": 192,
+       "actions": 3692,
+       "median_3": 6.0,
+       "censored": 0
+      },
+      "route_last4": 54
+     },
+     "B": {
+      "start": 192,
+      "held": 169,
+      "detected": 23,
+      "both": 69,
+      "sahte": {
+       "after4": 1,
+       "after24": 84,
+       "last4": 69,
+       "actions": 928,
+       "median_3": 25.0,
+       "censored": 98
+      },
+      "gercek": {
+       "after4": 191,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4423,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 54
+     },
+     "both_AB": 69,
+     "held_B_minus_A": [
+      -23,
+      -36,
+      -13
+     ],
+     "target": false,
+     "interval_also_inside": false
+    }
+   },
+   "sabit_yol": {
+    "degisen": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 77,
+      "sahte": {
+       "after4": 132,
+       "after24": 99,
+       "last4": 81,
+       "actions": 2803,
+       "median_3": 3.0,
+       "censored": 18
+      },
+      "gercek": {
+       "after4": 59,
+       "after24": 108,
+       "last4": 87,
+       "actions": 1682,
+       "median_3": 12.0,
+       "censored": 51
+      },
+      "route_last4": 0
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 76,
+      "sahte": {
+       "after4": 133,
+       "after24": 97,
+       "last4": 79,
+       "actions": 2797,
+       "median_3": 3.0,
+       "censored": 19
+      },
+      "gercek": {
+       "after4": 59,
+       "after24": 108,
+       "last4": 87,
+       "actions": 1706,
+       "median_3": 11.0,
+       "censored": 52
+      },
+      "route_last4": 0
+     },
+     "both_AB": 76,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    },
+    "sabit": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 191,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4604,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 171,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4071,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 96
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 192,
+      "sahte": {
+       "after4": 191,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4604,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "gercek": {
+       "after4": 172,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4083,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 96
+     },
+     "both_AB": 192,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": true,
+     "interval_also_inside": true
+    },
+    "yaniltici_kontrol": {
+     "A": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 0,
+      "sahte": {
+       "after4": 21,
+       "after24": 0,
+       "last4": 0,
+       "actions": 537,
+       "median_3": 25.0,
+       "censored": 159
+      },
+      "gercek": {
+       "after4": 171,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4071,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 0
+     },
+     "B": {
+      "start": 192,
+      "held": 192,
+      "detected": 0,
+      "both": 0,
+      "sahte": {
+       "after4": 20,
+       "after24": 0,
+       "last4": 0,
+       "actions": 525,
+       "median_3": 25.0,
+       "censored": 160
+      },
+      "gercek": {
+       "after4": 172,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4083,
+       "median_3": 4.0,
+       "censored": 0
+      },
+      "route_last4": 0
+     },
+     "both_AB": 0,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    }
+   },
+   "yalniz_duyu": {
+    "degisen": {
+     "A": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "B": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "both_AB": 0,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    },
+    "sabit": {
+     "A": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "B": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 93
+     },
+     "both_AB": 0,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    },
+    "yaniltici_kontrol": {
+     "A": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 54
+     },
+     "B": {
+      "start": 192,
+      "held": 0,
+      "detected": 192,
+      "both": 0,
+      "sahte": {
+       "after4": 0,
+       "after24": 0,
+       "last4": 0,
+       "actions": 0,
+       "median_3": 25.0,
+       "censored": 192
+      },
+      "gercek": {
+       "after4": 192,
+       "after24": 192,
+       "last4": 192,
+       "actions": 4608,
+       "median_3": 3.0,
+       "censored": 0
+      },
+      "route_last4": 54
+     },
+     "both_AB": 0,
+     "held_B_minus_A": [
+      0,
+      0,
+      0
+     ],
+     "target": false,
+     "interval_also_inside": false
+    }
+   }
+  },
+  "difference": {
+   "ilk_oncelikli": {
+    "degisen": [
+     2,
+     0,
+     5
+    ],
+    "sabit": [
+     0,
+     0,
+     0
+    ],
+    "yaniltici_kontrol": [
+     4,
+     -1,
+     11
+    ]
+   },
+   "sabit_yol": {
+    "degisen": [
+     116,
+     104,
+     127
+    ],
+    "sabit": [
+     0,
+     0,
+     0
+    ],
+    "yaniltici_kontrol": [
+     73,
+     39,
+     108
+    ]
+   },
+   "yalniz_duyu": {
+    "degisen": [
+     192,
+     192,
+     192
+    ],
+    "sabit": [
+     192,
+     192,
+     192
+    ],
+    "yaniltici_kontrol": [
+     73,
+     39,
+     108
+    ]
+   }
+  }
+ }
+}

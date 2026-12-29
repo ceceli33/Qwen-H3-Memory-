@@ -1,0 +1,77 @@
+{
+ "aday": [
+  {
+   "adim": 246,
+   "ayar_kaybi": 0.2333725670540546,
+   "l2": 0.25,
+   "ogrenme_kaybi": 0.2540989577725993,
+   "olcek": 0.15
+  },
+  {
+   "adim": 146,
+   "ayar_kaybi": 0.2406424476274634,
+   "l2": 2.0,
+   "ogrenme_kaybi": 0.2590672830842646,
+   "olcek": 0.15
+  },
+  {
+   "adim": 236,
+   "ayar_kaybi": 0.23337302788503608,
+   "l2": 0.25,
+   "ogrenme_kaybi": 0.2540995351726742,
+   "olcek": 0.6
+  },
+  {
+   "adim": 160,
+   "ayar_kaybi": 0.24064236273713224,
+   "l2": 2.0,
+   "ogrenme_kaybi": 0.25906723598504766,
+   "olcek": 0.6
+  }
+ ],
+ "ayar": 7422,
+ "meta": {
+  "grup": {
+   "A": [
+    114932,
+    114956
+   ],
+   "B": [
+    114956,
+    114980
+   ],
+   "ayar": [
+    114920,
+    114932
+   ],
+   "ogren": [
+    114900,
+    114920
+   ]
+  },
+  "kod": {
+   "PLAN.md": "49b9d93c4f463372a7a7f0df06824cb4abd3a5dd1b1cc5a6e4fad88bd9b73e6c",
+   "deney.py": "db5201cd53d990faed2e20d67c8df5157be214d9340a25a81582282f54193c11",
+   "devre.py": "969ef17d48bbadc4240b22298a83881d4603e32aad69c7e8a0163a4c99c1aed5",
+   "kaynak.py": "db90b560470e2f12b4834e02507de724c6815e36b16351415d3623238cab0165"
+  },
+  "taban": {
+   "av04/deney04.py": "c1959992ac0f9cfef4fddb580f9c73f4077f200e2a8f5ac48bc21bd31de4366c",
+   "av04/hat150/seri150.py": "6fc4623c4d1d9c9c726dae48e3c14db335baaba533605145a78168ea1331a3e4",
+   "duyu17.py": "df9d7da05102102362fbd2bf6b32cb46236dfb4d6bc5a9cf793da719fa00e78f",
+   "t170.py": "1599742b978f6b1397d5707c475c157e9429161797e7ba249385172b29f2a448"
+  }
+ },
+ "ogren": 12234,
+ "sec": 0,
+ "turev": {
+  "boy": 26,
+  "en_buyuk_fark": 5.430208460666108e-08,
+  "ilk_turev_norm": [
+   71.92109695098893,
+   1279.3675154621412,
+   1032.0076693975552,
+   53.944453343380914
+  ]
+ }
+}

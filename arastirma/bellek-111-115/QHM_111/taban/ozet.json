@@ -1,0 +1,94 @@
+{
+  "commit": "d5aaed993df992c5a7b88c553cd80cda907e4e27",
+  "QHM100": {
+    "groups": 256,
+    "frames": 1664,
+    "worlds": 6,
+    "world_rate_pairs": 18,
+    "matched_rows_except_time": 378,
+    "stream_bytes": 15132,
+    "by_change_percent": {
+      "6.25": {
+        "full_over_event": 1.59074,
+        "wins": 6
+      },
+      "25.0": {
+        "full_over_event": 1.25462,
+        "wins": 6
+      },
+      "100.0": {
+        "full_over_event": 1.08341,
+        "wins": 4
+      }
+    }
+  },
+  "QHM110": {
+    "steps": 491520,
+    "roots": 8,
+    "root_rows_matched_except_time": 336,
+    "summary_rows_matched_except_time": 14,
+    "helper_bytes": 128,
+    "truth_table": 1024,
+    "t40_reference_water": 8,
+    "t40_row_files": 0,
+    "unchanged": true,
+    "cpu_ratio": 1.0725518436971075,
+    "checks": {
+      "signal": true,
+      "retained": true,
+      "quiet": false,
+      "budget": true,
+      "unique_vote": false
+    },
+    "pairs_A_B": {
+      "mix": [
+        {
+          "base": 57.318115234375,
+          "vote": 61.065673828125,
+          "sum": 61.1083984375,
+          "pp": 3.74755859375,
+          "wins": 8.0,
+          "vs_sum": -0.042724609375,
+          "wins_sum": 1.0,
+          "active_pct": 49.90234375,
+          "changed_pct": 15.2099609375
+        },
+        {
+          "base": 58.477783203125,
+          "vote": 62.1826171875,
+          "sum": 62.14599609375,
+          "pp": 3.704833984375,
+          "wins": 8.0,
+          "vs_sum": 0.03662109375,
+          "wins_sum": 4.0,
+          "active_pct": 51.85546875,
+          "changed_pct": 14.862060546875
+        }
+      ],
+      "biased": [
+        {
+          "base": 80.35888671875,
+          "vote": 80.3955078125,
+          "sum": 80.18798828125,
+          "pp": 0.03662109375,
+          "wins": 4.0,
+          "vs_sum": 0.20751953125,
+          "wins_sum": 3.0,
+          "active_pct": 16.796875,
+          "changed_pct": 6.45751953125
+        },
+        {
+          "base": 80.224609375,
+          "vote": 80.18798828125,
+          "sum": 80.224609375,
+          "pp": -0.03662109375,
+          "wins": 4.0,
+          "vs_sum": -0.03662109375,
+          "wins_sum": 1.0,
+          "active_pct": 14.6484375,
+          "changed_pct": 5.6396484375
+        }
+      ]
+    }
+  }
+}

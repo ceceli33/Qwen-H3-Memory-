@@ -1,0 +1,9 @@
+# QHM 114 · Dört devre ön planı
+
+**Soru.** Ortak eylem sonucuyla eğitilen önem, doğruluk, güven ve plastisite devreleri, aynı gözlem ve yaklaşık aynı sayıda katsayıyla tek gövdeyi ve önceki en güçlü ortak çift devreyi geçebilir mi?
+
+- QHM 113’ün altı ortamı, 12 adresi, 96 turu, 28 özelliği ve üç olaylık geri bildirim gecikmesi korunur. Değişen adres, doğru işaret, kaynak rolleri ve ortam kimliği ağa verilmez. Bir sonuç görülürse ödül ve seçilen eylemin çarpımı tek öğrenme işaretidir. İlk 16 tur puan dışı.
+- 114700–114747 eğitim, 114748–114763 geliştirme, 114764–114827 A, 114828–114891 B. 114892–114897 nedensellik denetimleri içindir. Bir model ve görev başına aynı çevrimiçi sonuçlar verilir. Her ortamda eğitimde seçilen ağırlıklara geri dönülür.
+- Tek gövde 241, ortak çift 240, dört devre 240 katsayı. Eğitimde üç geçiş, her geçişte aynı dünya sırası ve aynı sonuç bütçesi. Bellek türevleri için her dünyanın içindeki olay sırası korunur. Geçiş seçimi yalnızca geliştirmede o ana dek görünür sonuçla tahminin uyuşmasına göre yapılır. Güncel karar ve türevi, bu karara ilişkin geri bildirimden önce sabitlenir.
+- Birincil karşılaştırma dört devre eksi ortak çift devredir. Her grupta 64 dünya, altı ortamı birlikte tutarak 10.000 kez yerine koyarak örneklenir. Her iki grupta da %95 eşlenmiş aralığın alt sınırı sıfırdan büyükse genel eylem kazanımı kabul edilir. Tek gövdeyle karşılaştırma ayrıca verilir. Sabit adres isabeti ya da aynı değişimin ve dönüşün birlikte izlenmesi gerilerse genel kazanımı anı koruma başarısı sayma.
+- Sabit adreslerde en az dört yanlış ziyaret dizisi, değişim sırasındaki başarı, dönüşte başarı, gerçek isabet ile ödül ayrışması, devrelerin güncelleme durumları ve sabit yazma hızı denetimi ayrıca raporlanır. Türevleri sayısal farkla kontrol et, gizli değerlendirme etiketlerini değiştirmek davranışı etkilemesin. Sonuç değişikliği iletilmeden önce davranış değişirse deneyi geçersiz say.

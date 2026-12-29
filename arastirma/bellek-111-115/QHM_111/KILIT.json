@@ -1,0 +1,60 @@
+{
+ "ayarlar": {
+  "duzlem": [
+   0.18,
+   0.4,
+   0.0
+  ],
+  "karisik": [
+   0.18,
+   0.9,
+   0.45
+  ],
+  "net_sayi": [
+   0.18,
+   0.9,
+   0.0
+  ],
+  "rastgele": [
+   0.18,
+   0.4,
+   0.0
+  ],
+  "uzay": [
+   0.18,
+   0.4,
+   0.0
+  ],
+  "yalin": [
+   0.18,
+   0.9,
+   0.45
+  ],
+  "yalniz_arti": [
+   0.18,
+   0.4,
+   0.45
+  ],
+  "yalniz_eksi": [
+   0.18,
+   1.9,
+   0.45
+  ],
+  "yerel": [
+   0.18,
+   0.4,
+   0.0
+  ]
+ },
+ "kume": [
+  "A",
+  "B"
+ ],
+ "sha256": {
+  "PLAN.md": "425ea1102b527c830f4230c250a40f957ac776379800aadfb3b2fefc46b6e213",
+  "deney/ag111.py": "e990144260bccf6859e224b7256a75fffc3824b3b941c149817ed645ec222b30",
+  "deney/akis111.py": "9d33b4e0492d7b6444ed2bfe879ece55e9a067844c0344d86e3370dc735074c2",
+  "deney/sec111.py": "8aeabb6ae2926504cf215f36e3d1594f3856d705db43463fb080904c7b1c716b",
+  "deney/son111.py": "411021fcdf39bde85e909fddcbcf87be228a1ce269313799a72a27e63c6b489c"
+ }
+}

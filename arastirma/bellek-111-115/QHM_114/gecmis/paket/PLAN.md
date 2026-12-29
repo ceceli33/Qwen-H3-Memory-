@@ -1,0 +1,9 @@
+# QHM 114 · T170 üzerinde dört devreli bellek aktarımı
+
+Bir ağ yalnız gözleyebildiği gecikmiş sonucu öngörerek sağlam bir anıyı ne zaman koruyacağını ve ne zaman değiştireceğini öğrenebilir mi? Ana QHM 114 deneyinden ayrı CPU sınaması. Aynı on sınıf, sekiz eylem sorusu, en çok dört olayda bir ek istek ve 1–6 olay gecikme. Her politika aynı istekleri, aynı gecikmeyi ve aynı görünen yanıtı alır. Duyular ve soru dizisi dondurulur.
+
+- 114900–114919 eğitim ve 114920–114931 ayar. Yalnız üç bağımsız yol, bir bağımsız yol ve rol değişimi koşulları kullanılır. Girdi ile sonuç ayrımı korunur. Kayıp yalnız ulaşmış gecikmiş işaretin eksi log olasılığıdır. Gizli doğru sınıf ve sabitlik bilgisi verilmez.
+- Dört devre aynı hatayı paylaşır. Yeni cevabın önemi, yerel doğruluk tahmini, kaynağa güven ve bellek değişim hızı. Geri yayılım her adres ve adayın kendi geçmişiyle sınırlıdır. İki başlangıç ölçeği ve iki L2 cezası denenir. En düşük görünür ayar kaybı seçilir. Belleğe eşik 0,5. Karar eşiği gizli sonuçla ayarlanmaz.
+- QHM 113’teki son itiraz eden yol, sayım ve eşit ağırlık kontrolleri eşikleri değiştirilmeden aktarılır. Yeni veri bu eşiklere dokunmaz. Ek denetimde dört devre sırayla nötrlenir.
+- A 114932–114955, B 114956–114979. İlk üç koşula ek olarak tam kopya, sahte yol ve açık yanıtların yaklaşık %35’inin ulaştığı seyrek ortam ayrı raporlanır. Her başlangıç bir ikiz çifttir. İlk 16 tur bellek puanına girmez. 48. ve 64. tur birlikte doğruysa çift yön sayılır. Bir kez dahi yanlış okunan sabit adres hasarlıdır.
+- Ana karşılaştırma son itiraz yöntemine göre iki yönlü doğru sayısı eksi hasar farkıdır. Devir ve sahte ortamlarının her birinde iki grupta da 10.000 eşli yeniden örneklemenin %95 alt sınırı sıfırın üzerinde olmadıkça üstünlük iddia edilmez. Kopya ikizleri ayrışırsa veya gelecekteki sonucu tersine çevirmek önceki kararı etkilerse durulur. Bilgi sınırı, açık ve seyrek ortamların bedeli ayrıca gösterilir.

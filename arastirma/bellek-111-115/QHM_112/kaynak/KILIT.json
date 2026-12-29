@@ -1,0 +1,17 @@
+{
+ "sha256": {
+  "PLAN.md": "c16f3a107a9f32e5b0826d22c17c3c8eb297b306721f9a848809e0fc8866f756",
+  "ag112.cpp": "155e38feec4687a19c5d978c7d57b9341d6923d4fa8ae8cdeea7eda77d39297b",
+  "calistir.py": "3cdb82d05e1e3130924226b5331e6fca44c2c6b803f24504802ea8fb672d03a3"
+ },
+ "ayar": [
+  1.15,
+  0.06
+ ],
+ "geliştirme": "d80f863ea980fef82033f8c5ce6540778df9a052603b2c5efbb8d43510d29186",
+ "sinama": [
+  112100,
+  112200
+ ],
+ "adet": 24
+}

@@ -1,0 +1,27 @@
+{
+ "settings": [
+  0.55,
+  1.15,
+  0.08,
+  -1,
+  0.96
+ ],
+ "train": [
+  113000,
+  113011
+ ],
+ "starts": [
+  113100,
+  113200
+ ],
+ "count": 24,
+ "files": {
+  "deney.cpp": "a0a3de2f9d7edb929f393c28e84d3010e9c167710eb23baa170b0ccd61b7c26f",
+  "ag112.cpp": "155e38feec4687a19c5d978c7d57b9341d6923d4fa8ae8cdeea7eda77d39297b",
+  "referans112.csv": "e0c9e8c2d3957a970fc557f443de2c78c41d1e9f3897e143740a360c01a0a729",
+  "PLAN.md": "bca092b9d85e8ad22397b14b01f22a2c051457c009d8ee3a21dcbce89ccf3605",
+  "calistir.py": "83617345866d3b71a1bba780d184bbafd36af0d7f96d560e257aa1c4f366ac3c",
+  "GELISTIRME.json": "edb4102083a38656748c49357c75b430a1689909d3805ed5ef1c854bf5fd050c",
+  "ILK_KILIT.json": "edf036fb59d217f71e2e8d409cb7224097ed20ceeb7a838bd8923a1937162017"
+ }
+}

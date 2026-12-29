@@ -1,0 +1,2 @@
+* text=auto eol=lf
+*.avb -text -diff -merge

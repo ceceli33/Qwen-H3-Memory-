@@ -1,0 +1,318 @@
+{
+ "115400": {
+  "temiz": {
+   "ses": {
+    "rejected": 0,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 352486,
+    "full": 1873,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 0,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 352486,
+    "full": 1873,
+    "N": 1920
+   }
+  },
+  "kayma": {
+   "ses": {
+    "rejected": 576,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 336063,
+    "full": 1786,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 576,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 336063,
+    "full": 1786,
+    "N": 1920
+   }
+  },
+  "yanlis_ses": {
+   "ses": {
+    "rejected": 0,
+    "misroute": 3072,
+    "requests": 12288,
+    "wrong_destination_writes": 41353,
+    "previously_correct_damaged": 34684,
+    "already_wrong_repaired": 6189,
+    "snapshots": 480,
+    "hits": 310742,
+    "full": 42,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 3072,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 350110,
+    "full": 1875,
+    "N": 1920
+   }
+  },
+  "birlikte_yanlis": {
+   "ses": {
+    "rejected": 0,
+    "misroute": 3072,
+    "requests": 12288,
+    "wrong_destination_writes": 41195,
+    "previously_correct_damaged": 34492,
+    "already_wrong_repaired": 6223,
+    "snapshots": 480,
+    "hits": 310838,
+    "full": 85,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 0,
+    "misroute": 3072,
+    "requests": 12288,
+    "wrong_destination_writes": 41195,
+    "previously_correct_damaged": 34492,
+    "already_wrong_repaired": 6223,
+    "snapshots": 480,
+    "hits": 310838,
+    "full": 85,
+    "N": 1920
+   }
+  },
+  "eksik_ses": {
+   "ses": {
+    "rejected": 3072,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 350293,
+    "full": 1875,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 3072,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 350293,
+    "full": 1875,
+    "N": 1920
+   }
+  },
+  "yabanci": {
+   "ses": {
+    "rejected": 3088,
+    "misroute": 10,
+    "requests": 12288,
+    "wrong_destination_writes": 250,
+    "previously_correct_damaged": 240,
+    "already_wrong_repaired": 10,
+    "snapshots": 480,
+    "hits": 349617,
+    "full": 1849,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 3072,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 350105,
+    "full": 1876,
+    "N": 1920
+   }
+  }
+ },
+ "115440": {
+  "temiz": {
+   "ses": {
+    "rejected": 0,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 352386,
+    "full": 1862,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 0,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 352386,
+    "full": 1862,
+    "N": 1920
+   }
+  },
+  "kayma": {
+   "ses": {
+    "rejected": 576,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 335939,
+    "full": 1778,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 576,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 335939,
+    "full": 1778,
+    "N": 1920
+   }
+  },
+  "yanlis_ses": {
+   "ses": {
+    "rejected": 0,
+    "misroute": 3072,
+    "requests": 12288,
+    "wrong_destination_writes": 41674,
+    "previously_correct_damaged": 35204,
+    "already_wrong_repaired": 5990,
+    "snapshots": 480,
+    "hits": 309802,
+    "full": 47,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 3072,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 349876,
+    "full": 1864,
+    "N": 1920
+   }
+  },
+  "birlikte_yanlis": {
+   "ses": {
+    "rejected": 0,
+    "misroute": 3072,
+    "requests": 12288,
+    "wrong_destination_writes": 42207,
+    "previously_correct_damaged": 35444,
+    "already_wrong_repaired": 6283,
+    "snapshots": 480,
+    "hits": 309276,
+    "full": 49,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 0,
+    "misroute": 3072,
+    "requests": 12288,
+    "wrong_destination_writes": 42207,
+    "previously_correct_damaged": 35444,
+    "already_wrong_repaired": 6283,
+    "snapshots": 480,
+    "hits": 309276,
+    "full": 49,
+    "N": 1920
+   }
+  },
+  "eksik_ses": {
+   "ses": {
+    "rejected": 3072,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 350091,
+    "full": 1870,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 3072,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 350091,
+    "full": 1870,
+    "N": 1920
+   }
+  },
+  "yabanci": {
+   "ses": {
+    "rejected": 3088,
+    "misroute": 10,
+    "requests": 12288,
+    "wrong_destination_writes": 183,
+    "previously_correct_damaged": 169,
+    "already_wrong_repaired": 14,
+    "snapshots": 480,
+    "hits": 349697,
+    "full": 1849,
+    "N": 1920
+   },
+   "cift": {
+    "rejected": 3072,
+    "misroute": 0,
+    "requests": 12288,
+    "wrong_destination_writes": 0,
+    "previously_correct_damaged": 0,
+    "already_wrong_repaired": 0,
+    "snapshots": 480,
+    "hits": 350008,
+    "full": 1867,
+    "N": 1920
+   }
+  }
+ }
+}

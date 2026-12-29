@@ -1,5 +1,13 @@
 # Qwen-H3-Memory-
 
+## Çalışma kitabı · Bölüm 2 başladı
+
+**111–115 · 29 Aralık 2026** · [Bölümü oku](BOLUM_2.md) · [Deneyler ve tekrar komutları](arastirma/bellek-111-115/README.md) · [Son kayıt · QHM 115](arastirma/bellek-111-115/QHM_115/README.md)
+
+**Ağ hangi anıyı ne zaman saklamalı?** QHM 115, hızlı yanıtları ayrı bir bellek için seçmeyi öğrendi. İki ayrı grupta 7.680 kaydın 7.422 ve 7.460’ını bütün kritik aşamalarda doğru korudu. Aynı yanlışın birçok kanaldan geldiği ortamda hasar %5 sınırını aştı. QHM 113 karşılaştırma ölçütü olarak kaldı.
+
+[3B bağlantılar](arastirma/bellek-111-115/QHM_111/) · [Anı koruma](arastirma/bellek-111-115/QHM_112/) · [Öğrenilen güven](arastirma/bellek-111-115/QHM_113/) · [Dört devre](arastirma/bellek-111-115/QHM_114/) · [Bağlarca kayıtları](arastirma/bellek-111-115/QHM_115/baglarca/paket/README.md)
+
 ## Çalışma kitabı · Bölüm 1 tamamlandı
 
 **01–110 · 28 Aralık 2026** · [Bölüm özeti ve doğrulama](BOLUM_1.md) · [Sabit arşiv](https://github.com/ceceli33/Qwen-H3-Memory-/tree/53fcd47f9bee5c6f096d0bea3c8cfd983c3e594b/arastirma) · [Birleştirme kaydı #1](https://github.com/ceceli33/Qwen-H3-Memory-/pull/1)

@@ -1,0 +1,24 @@
+# Geçici çalıştırmalar, yeniden üretilen akışlar ve öğrenci durumları
+**/gecici/
+**/dev/
+**/yeniden/
+**/__pycache__/
+*.pyc
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.zip
+*.qkm
+*.avb
+!QHM_115/baglarca/paket/oran_4096.avb
+tekrar.json
+dene
+/QHM_114/mimari/paket/deney
+*.o
+.env
+.env.*

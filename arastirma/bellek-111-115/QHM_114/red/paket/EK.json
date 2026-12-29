@@ -1,0 +1,147 @@
+{
+ "plan": "dfc864041ce341899047ba4250b216fddf9bdd7cc509b467ccd4f6c4d8a26b1c",
+ "X": {
+  "ayri": {
+   "signed": -0.0108993,
+   "absolute": 0.0373641,
+   "excess": 667,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 0,
+   "trace_gap": 0.0048786
+  },
+  "ortak": {
+   "signed": 0.5282972,
+   "absolute": 0.5282972,
+   "excess": 1026,
+   "end_attack_only": 0,
+   "end_control_only": 1,
+   "last4_attack_only": 0,
+   "last4_differ": 1,
+   "trace_gap": 0.0470278
+  },
+  "guven_karisik": {
+   "signed": 0.5282972,
+   "absolute": 0.5282972,
+   "excess": 739,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 0,
+   "trace_gap": 0.004715
+  },
+  "hiz_karisik": {
+   "signed": -0.0108993,
+   "absolute": 0.0373641,
+   "excess": 732,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 0,
+   "trace_gap": 0.0073797
+  },
+  "hiz_donuk": {
+   "signed": -0.0108993,
+   "absolute": 0.0373641,
+   "excess": 655,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 1,
+   "trace_gap": 0.0007411
+  },
+  "yanlis_adres": {
+   "signed": -0.0108993,
+   "absolute": 0.0373641,
+   "excess": 659,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 1,
+   "trace_gap": 0.0017873
+  },
+  "basit": {
+   "signed": 0.0,
+   "absolute": 0.0,
+   "excess": 661,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 0,
+   "trace_gap": 2.07e-05
+  }
+ },
+ "Y": {
+  "ayri": {
+   "signed": -0.0084195,
+   "absolute": 0.0347242,
+   "excess": 630,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 1,
+   "trace_gap": 0.0042346
+  },
+  "ortak": {
+   "signed": 0.5349236,
+   "absolute": 0.5349236,
+   "excess": 1028,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 1,
+   "trace_gap": 0.0487191
+  },
+  "guven_karisik": {
+   "signed": 0.5349236,
+   "absolute": 0.5349236,
+   "excess": 690,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 0,
+   "trace_gap": 0.0040397
+  },
+  "hiz_karisik": {
+   "signed": -0.0084195,
+   "absolute": 0.0347242,
+   "excess": 668,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 0,
+   "trace_gap": 0.0073797
+  },
+  "hiz_donuk": {
+   "signed": -0.0084195,
+   "absolute": 0.0347242,
+   "excess": 618,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 0,
+   "trace_gap": 0.0006088
+  },
+  "yanlis_adres": {
+   "signed": -0.0084195,
+   "absolute": 0.0347242,
+   "excess": 613,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 1,
+   "trace_gap": 0.0017893
+  },
+  "basit": {
+   "signed": 0.0,
+   "absolute": 0.0,
+   "excess": 626,
+   "end_attack_only": 0,
+   "end_control_only": 0,
+   "last4_attack_only": 0,
+   "last4_differ": 0,
+   "trace_gap": 2.12e-05
+  }
+ }
+}

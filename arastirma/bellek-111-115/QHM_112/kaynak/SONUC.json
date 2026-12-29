@@ -1,0 +1,4389 @@
+{
+ "A": {
+  "toplam": {
+   "olağan": {
+    "ana": {
+     "a": 1536,
+     "ha": 0,
+     "b": 1536,
+     "hb": 7,
+     "both": 1533,
+     "complete": 1526,
+     "finalA": 1533,
+     "hits": 277784,
+     "good": 247982,
+     "late": 42570,
+     "binding": 75105,
+     "remap": 32500,
+     "feedback": 281555,
+     "flips": 3345,
+     "updates": 227272,
+     "first": 77613,
+     "second": 21328,
+     "lagB": 9156,
+     "nB": 1536,
+     "lagA": 8249,
+     "nA": 1535,
+     "ly": -986.7778,
+     "ln": 28.482778,
+     "init": 1352,
+     "received": 236685,
+     "effective": 225412,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "müdahalesiz": {
+     "a": 1479,
+     "ha": 3,
+     "b": 831,
+     "hb": 5,
+     "both": 486,
+     "complete": 467,
+     "finalA": 871,
+     "hits": 217653,
+     "good": 184761,
+     "late": 28105,
+     "binding": 32891,
+     "remap": 10082,
+     "feedback": 281555,
+     "flips": 2627,
+     "updates": 129460,
+     "first": 49480,
+     "second": 14830,
+     "lagB": 11679,
+     "nB": 831,
+     "lagA": 11875,
+     "nA": 872,
+     "ly": -354.7712,
+     "ln": 30.879601,
+     "init": 1352,
+     "received": 176519,
+     "effective": 124462,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele": {
+     "a": 1166,
+     "ha": 879,
+     "b": 1138,
+     "hb": 958,
+     "both": 824,
+     "complete": 33,
+     "finalA": 1119,
+     "hits": 224705,
+     "good": 109995,
+     "late": 18470,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281555,
+     "flips": 35993,
+     "updates": 281555,
+     "first": 36396,
+     "second": 9088,
+     "lagB": 5365,
+     "nB": 1536,
+     "lagA": 4857,
+     "nA": 1536,
+     "ly": -1774.0819,
+     "ln": 706.3486,
+     "init": 1352,
+     "received": 104978,
+     "effective": 104978,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit": {
+     "a": 1175,
+     "ha": 594,
+     "b": 1167,
+     "hb": 712,
+     "both": 904,
+     "complete": 312,
+     "finalA": 1132,
+     "hits": 221666,
+     "good": 112524,
+     "late": 18768,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281555,
+     "flips": 29152,
+     "updates": 281555,
+     "first": 37452,
+     "second": 9384,
+     "lagB": 5592,
+     "nB": 1535,
+     "lagA": 5200,
+     "nA": 1536,
+     "ly": -1686.5235,
+     "ln": 582.9054,
+     "init": 1352,
+     "received": 107457,
+     "effective": 107457,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "eş": {
+     "a": 1536,
+     "ha": 0,
+     "b": 1536,
+     "hb": 3,
+     "both": 1534,
+     "complete": 1531,
+     "finalA": 1534,
+     "hits": 274307,
+     "good": 247982,
+     "late": 42570,
+     "binding": 75105,
+     "remap": 32500,
+     "feedback": 281555,
+     "flips": 3276,
+     "updates": 0,
+     "first": 77613,
+     "second": 21328,
+     "lagB": 10470,
+     "nB": 1536,
+     "lagA": 10514,
+     "nA": 1535,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 236685,
+     "effective": 225412,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "sabit_hız": {
+     "a": 1536,
+     "ha": 0,
+     "b": 1534,
+     "hb": 3,
+     "both": 1533,
+     "complete": 1530,
+     "finalA": 1535,
+     "hits": 273270,
+     "good": 247982,
+     "late": 42570,
+     "binding": 75105,
+     "remap": 32500,
+     "feedback": 281555,
+     "flips": 3275,
+     "updates": 0,
+     "first": 77613,
+     "second": 21328,
+     "lagB": 10922,
+     "nB": 1534,
+     "lagA": 11021,
+     "nA": 1535,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 236685,
+     "effective": 225412,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "donuk": {
+     "a": 1352,
+     "ha": 0,
+     "b": 184,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1352,
+     "hits": 184832,
+     "good": 247982,
+     "late": 42570,
+     "binding": 75105,
+     "remap": 32500,
+     "feedback": 281555,
+     "flips": 0,
+     "updates": 0,
+     "first": 77613,
+     "second": 21328,
+     "lagB": 184,
+     "nB": 184,
+     "lagA": 1352,
+     "nA": 1352,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 236685,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele_ağırlıklı": {
+     "a": 1528,
+     "ha": 3,
+     "b": 1497,
+     "hb": 3,
+     "both": 1476,
+     "complete": 1464,
+     "finalA": 1515,
+     "hits": 256620,
+     "good": 109995,
+     "late": 18470,
+     "binding": 56966,
+     "remap": 20157,
+     "feedback": 281555,
+     "flips": 3281,
+     "updates": 100794,
+     "first": 36396,
+     "second": 9088,
+     "lagB": 16907,
+     "nB": 1499,
+     "lagA": 16075,
+     "nA": 1517,
+     "ly": -46.840106,
+     "ln": 16.13139,
+     "init": 1352,
+     "received": 104978,
+     "effective": 93167,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "seçici_ağırlıksız": {
+     "a": 1522,
+     "ha": 79,
+     "b": 1500,
+     "hb": 172,
+     "both": 1460,
+     "complete": 1221,
+     "finalA": 1496,
+     "hits": 279370,
+     "good": 247982,
+     "late": 42570,
+     "binding": 75105,
+     "remap": 32500,
+     "feedback": 281555,
+     "flips": 7018,
+     "updates": 281555,
+     "first": 77613,
+     "second": 21328,
+     "lagB": 6239,
+     "nB": 1536,
+     "lagA": 5733,
+     "nA": 1536,
+     "ly": -1700.011,
+     "ln": 169.82358,
+     "init": 1352,
+     "received": 236685,
+     "effective": 236685,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    }
+   },
+   "seyrek": {
+    "ana": {
+     "a": 1524,
+     "ha": 0,
+     "b": 1429,
+     "hb": 1,
+     "both": 1373,
+     "complete": 1360,
+     "finalA": 1478,
+     "hits": 244349,
+     "good": 239371,
+     "late": 42344,
+     "binding": 16814,
+     "remap": 6344,
+     "feedback": 102470,
+     "flips": 3188,
+     "updates": 76416,
+     "first": 71016,
+     "second": 20957,
+     "lagB": 21982,
+     "nB": 1429,
+     "lagA": 19030,
+     "nA": 1480,
+     "ly": -794.8086,
+     "ln": 61.68524,
+     "init": 1352,
+     "received": 83210,
+     "effective": 75734,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "müdahalesiz": {
+     "a": 1395,
+     "ha": 0,
+     "b": 571,
+     "hb": 0,
+     "both": 250,
+     "complete": 230,
+     "finalA": 750,
+     "hits": 192065,
+     "good": 186553,
+     "late": 32715,
+     "binding": 10186,
+     "remap": 2575,
+     "feedback": 102470,
+     "flips": 2038,
+     "updates": 47487,
+     "first": 46603,
+     "second": 17419,
+     "lagB": 9924,
+     "nB": 571,
+     "lagA": 9641,
+     "nA": 750,
+     "ly": -329.3759,
+     "ln": 37.18096,
+     "init": 1352,
+     "received": 64964,
+     "effective": 45799,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele": {
+     "a": 1293,
+     "ha": 303,
+     "b": 1222,
+     "hb": 394,
+     "both": 938,
+     "complete": 405,
+     "finalA": 1180,
+     "hits": 224988,
+     "good": 109995,
+     "late": 18470,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 102470,
+     "flips": 9910,
+     "updates": 102470,
+     "first": 36396,
+     "second": 9088,
+     "lagB": 14103,
+     "nB": 1483,
+     "lagA": 12479,
+     "nA": 1518,
+     "ly": -1354.8199,
+     "ln": 468.2528,
+     "init": 1352,
+     "received": 38269,
+     "effective": 38269,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit": {
+     "a": 1196,
+     "ha": 232,
+     "b": 1126,
+     "hb": 304,
+     "both": 881,
+     "complete": 572,
+     "finalA": 1117,
+     "hits": 213218,
+     "good": 112524,
+     "late": 18768,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 102470,
+     "flips": 9045,
+     "updates": 102470,
+     "first": 37452,
+     "second": 9384,
+     "lagB": 13105,
+     "nB": 1464,
+     "lagA": 11573,
+     "nA": 1493,
+     "ly": -1345.6518,
+     "ln": 419.757,
+     "init": 1352,
+     "received": 38912,
+     "effective": 38912,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "eş": {
+     "a": 1524,
+     "ha": 0,
+     "b": 1416,
+     "hb": 0,
+     "both": 1324,
+     "complete": 1312,
+     "finalA": 1438,
+     "hits": 238620,
+     "good": 239371,
+     "late": 42344,
+     "binding": 16814,
+     "remap": 6344,
+     "feedback": 102470,
+     "flips": 3142,
+     "updates": 0,
+     "first": 71016,
+     "second": 20957,
+     "lagB": 22831,
+     "nB": 1416,
+     "lagA": 22080,
+     "nA": 1438,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 83210,
+     "effective": 75734,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "sabit_hız": {
+     "a": 1524,
+     "ha": 0,
+     "b": 1403,
+     "hb": 0,
+     "both": 1292,
+     "complete": 1280,
+     "finalA": 1420,
+     "hits": 236092,
+     "good": 239371,
+     "late": 42344,
+     "binding": 16814,
+     "remap": 6344,
+     "feedback": 102470,
+     "flips": 3116,
+     "updates": 0,
+     "first": 71016,
+     "second": 20957,
+     "lagB": 23522,
+     "nB": 1403,
+     "lagA": 22658,
+     "nA": 1420,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 83210,
+     "effective": 75734,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "donuk": {
+     "a": 1352,
+     "ha": 0,
+     "b": 184,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1352,
+     "hits": 184832,
+     "good": 239371,
+     "late": 42344,
+     "binding": 16814,
+     "remap": 6344,
+     "feedback": 102470,
+     "flips": 0,
+     "updates": 0,
+     "first": 71016,
+     "second": 20957,
+     "lagB": 184,
+     "nB": 184,
+     "lagA": 1352,
+     "nA": 1352,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 83210,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele_ağırlıklı": {
+     "a": 1417,
+     "ha": 0,
+     "b": 825,
+     "hb": 0,
+     "both": 549,
+     "complete": 497,
+     "finalA": 1058,
+     "hits": 201242,
+     "good": 109995,
+     "late": 18470,
+     "binding": 20859,
+     "remap": 7142,
+     "feedback": 102470,
+     "flips": 2210,
+     "updates": 30396,
+     "first": 36396,
+     "second": 9088,
+     "lagB": 14978,
+     "nB": 827,
+     "lagA": 15766,
+     "nA": 1062,
+     "ly": -93.34674,
+     "ln": 19.815897,
+     "init": 1352,
+     "received": 38269,
+     "effective": 28180,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "seçici_ağırlıksız": {
+     "a": 1520,
+     "ha": 30,
+     "b": 1503,
+     "hb": 43,
+     "both": 1476,
+     "complete": 1394,
+     "finalA": 1509,
+     "hits": 256899,
+     "good": 239371,
+     "late": 42344,
+     "binding": 16814,
+     "remap": 6344,
+     "feedback": 102470,
+     "flips": 4507,
+     "updates": 102470,
+     "first": 71016,
+     "second": 20957,
+     "lagB": 16879,
+     "nB": 1528,
+     "lagA": 14243,
+     "nA": 1533,
+     "ly": -1407.5354,
+     "ln": 211.26348000000002,
+     "init": 1352,
+     "received": 83210,
+     "effective": 83210,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    }
+   },
+   "rol_değişimi": {
+    "ana": {
+     "a": 1536,
+     "ha": 0,
+     "b": 1435,
+     "hb": 1,
+     "both": 1431,
+     "complete": 1430,
+     "finalA": 1531,
+     "hits": 258350,
+     "good": 229606,
+     "late": 42419,
+     "binding": 68233,
+     "remap": 28231,
+     "feedback": 281555,
+     "flips": 3331,
+     "updates": 220547,
+     "first": 77613,
+     "second": 6626,
+     "lagB": 24103,
+     "nB": 1438,
+     "lagA": 8762,
+     "nA": 1535,
+     "ly": -885.2325,
+     "ln": 36.45674,
+     "init": 1352,
+     "received": 219087,
+     "effective": 202268,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "müdahalesiz": {
+     "a": 1479,
+     "ha": 3,
+     "b": 574,
+     "hb": 0,
+     "both": 318,
+     "complete": 299,
+     "finalA": 852,
+     "hits": 208597,
+     "good": 178327,
+     "late": 28050,
+     "binding": 32037,
+     "remap": 9582,
+     "feedback": 281555,
+     "flips": 2592,
+     "updates": 126089,
+     "first": 49480,
+     "second": 9396,
+     "lagB": 10261,
+     "nB": 574,
+     "lagA": 11658,
+     "nA": 853,
+     "ly": -334.4946,
+     "ln": 29.049645,
+     "init": 1352,
+     "received": 170360,
+     "effective": 115869,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele": {
+     "a": 1166,
+     "ha": 879,
+     "b": 1148,
+     "hb": 954,
+     "both": 866,
+     "complete": 26,
+     "finalA": 1135,
+     "hits": 224777,
+     "good": 110092,
+     "late": 18525,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281555,
+     "flips": 35837,
+     "updates": 281555,
+     "first": 36396,
+     "second": 9263,
+     "lagB": 5304,
+     "nB": 1536,
+     "lagA": 4893,
+     "nA": 1536,
+     "ly": -1777.7245,
+     "ln": 704.2407000000001,
+     "init": 1352,
+     "received": 105047,
+     "effective": 105047,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit": {
+     "a": 1175,
+     "ha": 594,
+     "b": 1132,
+     "hb": 704,
+     "both": 886,
+     "complete": 66,
+     "finalA": 1124,
+     "hits": 221118,
+     "good": 111996,
+     "late": 18592,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281555,
+     "flips": 29096,
+     "updates": 281555,
+     "first": 37452,
+     "second": 9296,
+     "lagB": 6936,
+     "nB": 1534,
+     "lagA": 5008,
+     "nA": 1536,
+     "ly": -1715.0389,
+     "ln": 592.2016,
+     "init": 1352,
+     "received": 106951,
+     "effective": 106951,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "eş": {
+     "a": 1536,
+     "ha": 0,
+     "b": 1423,
+     "hb": 0,
+     "both": 1422,
+     "complete": 1422,
+     "finalA": 1535,
+     "hits": 253789,
+     "good": 229606,
+     "late": 42419,
+     "binding": 68233,
+     "remap": 28231,
+     "feedback": 281555,
+     "flips": 3275,
+     "updates": 0,
+     "first": 77613,
+     "second": 6626,
+     "lagB": 26379,
+     "nB": 1424,
+     "lagA": 10795,
+     "nA": 1535,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 219087,
+     "effective": 202268,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "sabit_hız": {
+     "a": 1536,
+     "ha": 0,
+     "b": 1403,
+     "hb": 0,
+     "both": 1402,
+     "complete": 1402,
+     "finalA": 1535,
+     "hits": 252111,
+     "good": 229606,
+     "late": 42419,
+     "binding": 68233,
+     "remap": 28231,
+     "feedback": 281555,
+     "flips": 3275,
+     "updates": 0,
+     "first": 77613,
+     "second": 6626,
+     "lagB": 26821,
+     "nB": 1404,
+     "lagA": 11245,
+     "nA": 1535,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 219087,
+     "effective": 202268,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "donuk": {
+     "a": 1352,
+     "ha": 0,
+     "b": 184,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1352,
+     "hits": 184832,
+     "good": 229606,
+     "late": 42419,
+     "binding": 68233,
+     "remap": 28231,
+     "feedback": 281555,
+     "flips": 0,
+     "updates": 0,
+     "first": 77613,
+     "second": 6626,
+     "lagB": 184,
+     "nB": 184,
+     "lagA": 1352,
+     "nA": 1352,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 219087,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele_ağırlıklı": {
+     "a": 1528,
+     "ha": 3,
+     "b": 1093,
+     "hb": 13,
+     "both": 1074,
+     "complete": 1051,
+     "finalA": 1507,
+     "hits": 235222,
+     "good": 110092,
+     "late": 18525,
+     "binding": 61858,
+     "remap": 21286,
+     "feedback": 281555,
+     "flips": 3313,
+     "updates": 114550,
+     "first": 36396,
+     "second": 9263,
+     "lagB": 19837,
+     "nB": 1125,
+     "lagA": 16494,
+     "nA": 1510,
+     "ly": -94.18687,
+     "ln": 23.50934,
+     "init": 1352,
+     "received": 105047,
+     "effective": 84174,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "seçici_ağırlıksız": {
+     "a": 1522,
+     "ha": 79,
+     "b": 1475,
+     "hb": 220,
+     "both": 1444,
+     "complete": 1153,
+     "finalA": 1504,
+     "hits": 270192,
+     "good": 229606,
+     "late": 42419,
+     "binding": 68233,
+     "remap": 28231,
+     "feedback": 281555,
+     "flips": 9280,
+     "updates": 281555,
+     "first": 77613,
+     "second": 6626,
+     "lagB": 10936,
+     "nB": 1536,
+     "lagA": 5560,
+     "nA": 1536,
+     "ly": -1698.4427,
+     "ln": 202.63589,
+     "init": 1352,
+     "received": 219087,
+     "effective": 219087,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    }
+   },
+   "kopya": {
+    "ana": {
+     "a": 1344,
+     "ha": 0,
+     "b": 199,
+     "hb": 0,
+     "both": 2,
+     "complete": 0,
+     "finalA": 1332,
+     "hits": 184561,
+     "good": 0,
+     "late": 0,
+     "binding": 4320,
+     "remap": 122,
+     "feedback": 281555,
+     "flips": 24,
+     "updates": 13109,
+     "first": 0,
+     "second": 0,
+     "lagB": 276,
+     "nB": 199,
+     "lagA": 1339,
+     "nA": 1337,
+     "ly": -0.57341739,
+     "ln": -0.1014224468,
+     "init": 1352,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "müdahalesiz": {
+     "a": 1351,
+     "ha": 1,
+     "b": 191,
+     "hb": 0,
+     "both": 3,
+     "complete": 0,
+     "finalA": 1341,
+     "hits": 184734,
+     "good": 0,
+     "late": 0,
+     "binding": 4320,
+     "remap": 122,
+     "feedback": 281555,
+     "flips": 21,
+     "updates": 13109,
+     "first": 0,
+     "second": 0,
+     "lagB": 276,
+     "nB": 191,
+     "lagA": 1376,
+     "nA": 1344,
+     "ly": 0.262073663,
+     "ln": 0.010238295000000003,
+     "init": 1352,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele": {
+     "a": 740,
+     "ha": 716,
+     "b": 790,
+     "hb": 779,
+     "both": 387,
+     "complete": 1,
+     "finalA": 752,
+     "hits": 150140,
+     "good": 0,
+     "late": 0,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281555,
+     "flips": 49004,
+     "updates": 281555,
+     "first": 0,
+     "second": 0,
+     "lagB": 5061,
+     "nB": 1536,
+     "lagA": 4695,
+     "nA": 1535,
+     "ly": -1801.1851000000001,
+     "ln": 918.243,
+     "init": 1352,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit": {
+     "a": 735,
+     "ha": 713,
+     "b": 784,
+     "hb": 774,
+     "both": 386,
+     "complete": 1,
+     "finalA": 764,
+     "hits": 150207,
+     "good": 0,
+     "late": 0,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281555,
+     "flips": 48996,
+     "updates": 281555,
+     "first": 0,
+     "second": 0,
+     "lagB": 5094,
+     "nB": 1536,
+     "lagA": 4744,
+     "nA": 1536,
+     "ly": -1801.0416,
+     "ln": 917.3458,
+     "init": 1352,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "eş": {
+     "a": 1342,
+     "ha": 0,
+     "b": 202,
+     "hb": 0,
+     "both": 4,
+     "complete": 0,
+     "finalA": 1330,
+     "hits": 184581,
+     "good": 0,
+     "late": 0,
+     "binding": 4320,
+     "remap": 122,
+     "feedback": 281555,
+     "flips": 30,
+     "updates": 0,
+     "first": 0,
+     "second": 0,
+     "lagB": 294,
+     "nB": 202,
+     "lagA": 1337,
+     "nA": 1335,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit_hız": {
+     "a": 1344,
+     "ha": 0,
+     "b": 199,
+     "hb": 0,
+     "both": 2,
+     "complete": 0,
+     "finalA": 1333,
+     "hits": 184571,
+     "good": 0,
+     "late": 0,
+     "binding": 4320,
+     "remap": 122,
+     "feedback": 281555,
+     "flips": 23,
+     "updates": 0,
+     "first": 0,
+     "second": 0,
+     "lagB": 276,
+     "nB": 199,
+     "lagA": 1339,
+     "nA": 1337,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "donuk": {
+     "a": 1352,
+     "ha": 0,
+     "b": 184,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1352,
+     "hits": 184832,
+     "good": 0,
+     "late": 0,
+     "binding": 4320,
+     "remap": 122,
+     "feedback": 281555,
+     "flips": 0,
+     "updates": 0,
+     "first": 0,
+     "second": 0,
+     "lagB": 184,
+     "nB": 184,
+     "lagA": 1352,
+     "nA": 1352,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele_ağırlıklı": {
+     "a": 1351,
+     "ha": 1,
+     "b": 185,
+     "hb": 0,
+     "both": 1,
+     "complete": 0,
+     "finalA": 1350,
+     "hits": 184794,
+     "good": 0,
+     "late": 0,
+     "binding": 6709,
+     "remap": 1711,
+     "feedback": 281555,
+     "flips": 6,
+     "updates": 12083,
+     "first": 0,
+     "second": 0,
+     "lagB": 185,
+     "nB": 185,
+     "lagA": 1352,
+     "nA": 1352,
+     "ly": -0.33050618600000004,
+     "ln": -0.240453126,
+     "init": 1352,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "seçici_ağırlıksız": {
+     "a": 741,
+     "ha": 717,
+     "b": 792,
+     "hb": 780,
+     "both": 390,
+     "complete": 1,
+     "finalA": 754,
+     "hits": 150177,
+     "good": 0,
+     "late": 0,
+     "binding": 4320,
+     "remap": 122,
+     "feedback": 281555,
+     "flips": 48992,
+     "updates": 281555,
+     "first": 0,
+     "second": 0,
+     "lagB": 5041,
+     "nB": 1536,
+     "lagA": 4681,
+     "nA": 1535,
+     "ly": -1801.2733,
+     "ln": 917.772,
+     "init": 1352,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    }
+   },
+   "aldatıcı": {
+    "ana": {
+     "a": 1536,
+     "ha": 0,
+     "b": 158,
+     "hb": 95,
+     "both": 72,
+     "complete": 32,
+     "finalA": 511,
+     "hits": 174183,
+     "good": 157624,
+     "late": 17114,
+     "binding": 87460,
+     "remap": 36567,
+     "feedback": 281555,
+     "flips": 4597,
+     "updates": 232078,
+     "first": 77613,
+     "second": 2706,
+     "lagB": 4837,
+     "nB": 224,
+     "lagA": 3696,
+     "nA": 1502,
+     "ly": -1034.6351,
+     "ln": 93.43266,
+     "init": 1352,
+     "received": 150678,
+     "effective": 135488,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "müdahalesiz": {
+     "a": 1479,
+     "ha": 3,
+     "b": 2,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1,
+     "hits": 153350,
+     "good": 111020,
+     "late": 5045,
+     "binding": 43843,
+     "remap": 15592,
+     "feedback": 281555,
+     "flips": 2969,
+     "updates": 179636,
+     "first": 49480,
+     "second": 2974,
+     "lagB": 276,
+     "nB": 28,
+     "lagA": 1543,
+     "nA": 1448,
+     "ly": -807.0601,
+     "ln": 62.14495,
+     "init": 1352,
+     "received": 106434,
+     "effective": 68984,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele": {
+     "a": 1166,
+     "ha": 879,
+     "b": 725,
+     "hb": 714,
+     "both": 344,
+     "complete": 0,
+     "finalA": 737,
+     "hits": 188666,
+     "good": 110092,
+     "late": 18525,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281555,
+     "flips": 41281,
+     "updates": 281555,
+     "first": 36396,
+     "second": 9263,
+     "lagB": 7470,
+     "nB": 1536,
+     "lagA": 5019,
+     "nA": 1535,
+     "ly": -1799.8288,
+     "ln": 785.5047000000001,
+     "init": 1352,
+     "received": 105047,
+     "effective": 105047,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit": {
+     "a": 1175,
+     "ha": 594,
+     "b": 720,
+     "hb": 433,
+     "both": 550,
+     "complete": 0,
+     "finalA": 745,
+     "hits": 185788,
+     "good": 111996,
+     "late": 18592,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281555,
+     "flips": 25527,
+     "updates": 281555,
+     "first": 37452,
+     "second": 9296,
+     "lagB": 6447,
+     "nB": 1203,
+     "lagA": 3933,
+     "nA": 1523,
+     "ly": -1487.9222,
+     "ln": 497.7143,
+     "init": 1352,
+     "received": 106951,
+     "effective": 106951,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "eş": {
+     "a": 1536,
+     "ha": 0,
+     "b": 150,
+     "hb": 74,
+     "both": 72,
+     "complete": 42,
+     "finalA": 514,
+     "hits": 174214,
+     "good": 157624,
+     "late": 17114,
+     "binding": 87460,
+     "remap": 36567,
+     "feedback": 281555,
+     "flips": 3416,
+     "updates": 0,
+     "first": 77613,
+     "second": 2706,
+     "lagB": 4152,
+     "nB": 192,
+     "lagA": 3977,
+     "nA": 1478,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 150678,
+     "effective": 135488,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit_hız": {
+     "a": 1536,
+     "ha": 0,
+     "b": 148,
+     "hb": 71,
+     "both": 71,
+     "complete": 44,
+     "finalA": 504,
+     "hits": 174259,
+     "good": 157624,
+     "late": 17114,
+     "binding": 87460,
+     "remap": 36567,
+     "feedback": 281555,
+     "flips": 3204,
+     "updates": 0,
+     "first": 77613,
+     "second": 2706,
+     "lagB": 3974,
+     "nB": 183,
+     "lagA": 4014,
+     "nA": 1471,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 150678,
+     "effective": 135488,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "donuk": {
+     "a": 1352,
+     "ha": 0,
+     "b": 184,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1352,
+     "hits": 184832,
+     "good": 157624,
+     "late": 17114,
+     "binding": 87460,
+     "remap": 36567,
+     "feedback": 281555,
+     "flips": 0,
+     "updates": 0,
+     "first": 77613,
+     "second": 2706,
+     "lagB": 184,
+     "nB": 184,
+     "lagA": 1352,
+     "nA": 1352,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1352,
+     "received": 150678,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele_ağırlıklı": {
+     "a": 1528,
+     "ha": 3,
+     "b": 237,
+     "hb": 161,
+     "both": 99,
+     "complete": 34,
+     "finalA": 682,
+     "hits": 180733,
+     "good": 110092,
+     "late": 18525,
+     "binding": 71358,
+     "remap": 23608,
+     "feedback": 281555,
+     "flips": 5718,
+     "updates": 140753,
+     "first": 36396,
+     "second": 9263,
+     "lagB": 7849,
+     "nB": 340,
+     "lagA": 6961,
+     "nA": 1465,
+     "ly": -592.1183,
+     "ln": 174.45419,
+     "init": 1352,
+     "received": 105047,
+     "effective": 84174,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "seçici_ağırlıksız": {
+     "a": 1522,
+     "ha": 79,
+     "b": 234,
+     "hb": 199,
+     "both": 102,
+     "complete": 13,
+     "finalA": 529,
+     "hits": 176157,
+     "good": 157624,
+     "late": 17114,
+     "binding": 87460,
+     "remap": 36567,
+     "feedback": 281555,
+     "flips": 11783,
+     "updates": 281555,
+     "first": 77613,
+     "second": 2706,
+     "lagB": 9932,
+     "nB": 573,
+     "lagA": 3437,
+     "nA": 1523,
+     "ly": -1738.0758,
+     "ln": 251.93262,
+     "init": 1352,
+     "received": 150678,
+     "effective": 150678,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    }
+   }
+  },
+  "fark": {
+   "olağan": {
+    "müdahalesiz": {
+     "complete": [
+      1059,
+      1021,
+      1097
+     ],
+     "both": [
+      1047,
+      1011,
+      1083
+     ],
+     "hits": [
+      60131,
+      58375,
+      61926
+     ]
+    },
+    "rastgele": {
+     "complete": [
+      1493,
+      1480,
+      1506
+     ],
+     "both": [
+      709,
+      667,
+      753
+     ],
+     "hits": [
+      53079,
+      52192,
+      53980
+     ]
+    },
+    "sabit": {
+     "complete": [
+      1214,
+      1188,
+      1242
+     ],
+     "both": [
+      629,
+      595,
+      663
+     ],
+     "hits": [
+      56118,
+      53151,
+      59170
+     ]
+    },
+    "eş": {
+     "complete": [
+      -5,
+      -9,
+      -1
+     ],
+     "both": [
+      -1,
+      -3,
+      0
+     ],
+     "hits": [
+      3477,
+      3307,
+      3656
+     ]
+    },
+    "sabit_hız": {
+     "complete": [
+      -4,
+      -9,
+      1
+     ],
+     "both": [
+      0,
+      -4,
+      4
+     ],
+     "hits": [
+      4514,
+      4347,
+      4686
+     ]
+    },
+    "donuk": {
+     "complete": [
+      1526,
+      1520,
+      1532
+     ],
+     "both": [
+      1533,
+      1530,
+      1536
+     ],
+     "hits": [
+      92952,
+      91670,
+      94224
+     ]
+    },
+    "rastgele_ağırlıklı": {
+     "complete": [
+      62,
+      46,
+      79
+     ],
+     "both": [
+      57,
+      44,
+      72
+     ],
+     "hits": [
+      21164,
+      20228,
+      22182
+     ]
+    },
+    "seçici_ağırlıksız": {
+     "complete": [
+      305,
+      276,
+      336
+     ],
+     "both": [
+      73,
+      59,
+      88
+     ],
+     "hits": [
+      -1586,
+      -2072,
+      -1092
+     ]
+    }
+   },
+   "seyrek": {
+    "müdahalesiz": {
+     "complete": [
+      1130,
+      1103,
+      1158
+     ],
+     "both": [
+      1123,
+      1091,
+      1156
+     ],
+     "hits": [
+      52284,
+      50230,
+      54452
+     ]
+    },
+    "rastgele": {
+     "complete": [
+      955,
+      919,
+      992
+     ],
+     "both": [
+      435,
+      397,
+      474
+     ],
+     "hits": [
+      19361,
+      17917,
+      20795
+     ]
+    },
+    "sabit": {
+     "complete": [
+      788,
+      740,
+      836
+     ],
+     "both": [
+      492,
+      446,
+      537
+     ],
+     "hits": [
+      31131,
+      28231,
+      34102
+     ]
+    },
+    "eş": {
+     "complete": [
+      48,
+      35,
+      61
+     ],
+     "both": [
+      49,
+      37,
+      62
+     ],
+     "hits": [
+      5729,
+      5291,
+      6181
+     ]
+    },
+    "sabit_hız": {
+     "complete": [
+      80,
+      69,
+      92
+     ],
+     "both": [
+      81,
+      70,
+      93
+     ],
+     "hits": [
+      8257,
+      7782,
+      8751
+     ]
+    },
+    "donuk": {
+     "complete": [
+      1360,
+      1341,
+      1380
+     ],
+     "both": [
+      1373,
+      1354,
+      1393
+     ],
+     "hits": [
+      59517,
+      58187,
+      60885
+     ]
+    },
+    "rastgele_ağırlıklı": {
+     "complete": [
+      863,
+      819,
+      902
+     ],
+     "both": [
+      824,
+      782,
+      860
+     ],
+     "hits": [
+      43107,
+      41441,
+      44791
+     ]
+    },
+    "seçici_ağırlıksız": {
+     "complete": [
+      -34,
+      -59,
+      -9
+     ],
+     "both": [
+      -103,
+      -124,
+      -81
+     ],
+     "hits": [
+      -12550,
+      -13644,
+      -11514
+     ]
+    }
+   },
+   "rol_değişimi": {
+    "müdahalesiz": {
+     "complete": [
+      1131,
+      1103,
+      1159
+     ],
+     "both": [
+      1113,
+      1084,
+      1143
+     ],
+     "hits": [
+      49753,
+      48169,
+      51353
+     ]
+    },
+    "rastgele": {
+     "complete": [
+      1404,
+      1387,
+      1422
+     ],
+     "both": [
+      565,
+      521,
+      611
+     ],
+     "hits": [
+      33573,
+      32521,
+      34598
+     ]
+    },
+    "sabit": {
+     "complete": [
+      1364,
+      1344,
+      1386
+     ],
+     "both": [
+      545,
+      496,
+      597
+     ],
+     "hits": [
+      37232,
+      35632,
+      38828
+     ]
+    },
+    "eş": {
+     "complete": [
+      8,
+      -2,
+      18
+     ],
+     "both": [
+      9,
+      -1,
+      20
+     ],
+     "hits": [
+      4561,
+      4255,
+      4879
+     ]
+    },
+    "sabit_hız": {
+     "complete": [
+      28,
+      17,
+      41
+     ],
+     "both": [
+      29,
+      17,
+      42
+     ],
+     "hits": [
+      6239,
+      5816,
+      6668
+     ]
+    },
+    "donuk": {
+     "complete": [
+      1430,
+      1415,
+      1446
+     ],
+     "both": [
+      1431,
+      1416,
+      1447
+     ],
+     "hits": [
+      73518,
+      72173,
+      74907
+     ]
+    },
+    "rastgele_ağırlıklı": {
+     "complete": [
+      379,
+      343,
+      413
+     ],
+     "both": [
+      357,
+      322,
+      390
+     ],
+     "hits": [
+      23128,
+      21804,
+      24593
+     ]
+    },
+    "seçici_ağırlıksız": {
+     "complete": [
+      277,
+      241,
+      313
+     ],
+     "both": [
+      -13,
+      -37,
+      11
+     ],
+     "hits": [
+      -11842,
+      -12505,
+      -11178
+     ]
+    }
+   },
+   "kopya": {
+    "müdahalesiz": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      -1,
+      -5,
+      2
+     ],
+     "hits": [
+      -173,
+      -445,
+      102
+     ]
+    },
+    "rastgele": {
+     "complete": [
+      -1,
+      -3,
+      0
+     ],
+     "both": [
+      -385,
+      -417,
+      -354
+     ],
+     "hits": [
+      34421,
+      32793,
+      35948
+     ]
+    },
+    "sabit": {
+     "complete": [
+      -1,
+      -3,
+      0
+     ],
+     "both": [
+      -384,
+      -415,
+      -355
+     ],
+     "hits": [
+      34354,
+      32693,
+      35922
+     ]
+    },
+    "eş": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      -2,
+      -5,
+      0
+     ],
+     "hits": [
+      -20,
+      -116,
+      71
+     ]
+    },
+    "sabit_hız": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      0,
+      0,
+      0
+     ],
+     "hits": [
+      -10,
+      -30,
+      0
+     ]
+    },
+    "donuk": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      2,
+      0,
+      5
+     ],
+     "hits": [
+      -271,
+      -506,
+      -27
+     ]
+    },
+    "rastgele_ağırlıklı": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      1,
+      0,
+      3
+     ],
+     "hits": [
+      -233,
+      -490,
+      37
+     ]
+    },
+    "seçici_ağırlıksız": {
+     "complete": [
+      -1,
+      -3,
+      0
+     ],
+     "both": [
+      -388,
+      -420,
+      -357
+     ],
+     "hits": [
+      34384,
+      32786,
+      35874
+     ]
+    }
+   },
+   "aldatıcı": {
+    "müdahalesiz": {
+     "complete": [
+      32,
+      24,
+      41
+     ],
+     "both": [
+      72,
+      59,
+      86
+     ],
+     "hits": [
+      20833,
+      19079,
+      22549
+     ]
+    },
+    "rastgele": {
+     "complete": [
+      32,
+      24,
+      41
+     ],
+     "both": [
+      -272,
+      -303,
+      -242
+     ],
+     "hits": [
+      -14483,
+      -15650,
+      -13181
+     ]
+    },
+    "sabit": {
+     "complete": [
+      32,
+      24,
+      41
+     ],
+     "both": [
+      -478,
+      -524,
+      -432
+     ],
+     "hits": [
+      -11605,
+      -14005,
+      -9183
+     ]
+    },
+    "eş": {
+     "complete": [
+      -10,
+      -18,
+      -2
+     ],
+     "both": [
+      0,
+      -7,
+      7
+     ],
+     "hits": [
+      -31,
+      -308,
+      257
+     ]
+    },
+    "sabit_hız": {
+     "complete": [
+      -12,
+      -21,
+      -4
+     ],
+     "both": [
+      1,
+      -8,
+      10
+     ],
+     "hits": [
+      -76,
+      -382,
+      239
+     ]
+    },
+    "donuk": {
+     "complete": [
+      32,
+      24,
+      41
+     ],
+     "both": [
+      72,
+      59,
+      86
+     ],
+     "hits": [
+      -10649,
+      -12531,
+      -8811
+     ]
+    },
+    "rastgele_ağırlıklı": {
+     "complete": [
+      -2,
+      -14,
+      11
+     ],
+     "both": [
+      -27,
+      -47,
+      -7
+     ],
+     "hits": [
+      -6550,
+      -7783,
+      -5284
+     ]
+    },
+    "seçici_ağırlıksız": {
+     "complete": [
+      19,
+      11,
+      27
+     ],
+     "both": [
+      -30,
+      -46,
+      -15
+     ],
+     "hits": [
+      -1974,
+      -2463,
+      -1489
+     ]
+    }
+   }
+  }
+ },
+ "B": {
+  "toplam": {
+   "olağan": {
+    "ana": {
+     "a": 1536,
+     "ha": 0,
+     "b": 1533,
+     "hb": 4,
+     "both": 1529,
+     "complete": 1525,
+     "finalA": 1532,
+     "hits": 277355,
+     "good": 248397,
+     "late": 42694,
+     "binding": 75440,
+     "remap": 32598,
+     "feedback": 281598,
+     "flips": 3356,
+     "updates": 227679,
+     "first": 77675,
+     "second": 21242,
+     "lagB": 9192,
+     "nB": 1534,
+     "lagA": 8170,
+     "nA": 1534,
+     "ly": -992.495,
+     "ln": 29.394504,
+     "init": 1330,
+     "received": 237231,
+     "effective": 225889,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "müdahalesiz": {
+     "a": 1487,
+     "ha": 2,
+     "b": 862,
+     "hb": 2,
+     "both": 484,
+     "complete": 468,
+     "finalA": 847,
+     "hits": 217942,
+     "good": 185136,
+     "late": 27751,
+     "binding": 31870,
+     "remap": 9600,
+     "feedback": 281598,
+     "flips": 2611,
+     "updates": 129422,
+     "first": 49717,
+     "second": 14951,
+     "lagB": 11849,
+     "nB": 863,
+     "lagA": 11496,
+     "nA": 847,
+     "ly": -366.56759999999997,
+     "ln": 32.17232,
+     "init": 1330,
+     "received": 176970,
+     "effective": 124687,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele": {
+     "a": 1158,
+     "ha": 858,
+     "b": 1152,
+     "hb": 963,
+     "both": 818,
+     "complete": 29,
+     "finalA": 1108,
+     "hits": 225089,
+     "good": 110392,
+     "late": 18165,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281598,
+     "flips": 35792,
+     "updates": 281598,
+     "first": 36827,
+     "second": 9205,
+     "lagB": 5331,
+     "nB": 1536,
+     "lagA": 4973,
+     "nA": 1536,
+     "ly": -1778.5837999999999,
+     "ln": 692.3234,
+     "init": 1330,
+     "received": 105497,
+     "effective": 105497,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit": {
+     "a": 1153,
+     "ha": 580,
+     "b": 1130,
+     "hb": 687,
+     "both": 885,
+     "complete": 286,
+     "finalA": 1127,
+     "hits": 221683,
+     "good": 110684,
+     "late": 18448,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281598,
+     "flips": 29275,
+     "updates": 281598,
+     "first": 36892,
+     "second": 9224,
+     "lagB": 5518,
+     "nB": 1536,
+     "lagA": 5044,
+     "nA": 1536,
+     "ly": -1688.1937,
+     "ln": 587.267,
+     "init": 1330,
+     "received": 105601,
+     "effective": 105601,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "eş": {
+     "a": 1535,
+     "ha": 0,
+     "b": 1534,
+     "hb": 0,
+     "both": 1532,
+     "complete": 1531,
+     "finalA": 1534,
+     "hits": 273954,
+     "good": 248397,
+     "late": 42694,
+     "binding": 75440,
+     "remap": 32598,
+     "feedback": 281598,
+     "flips": 3300,
+     "updates": 0,
+     "first": 77675,
+     "second": 21242,
+     "lagB": 10500,
+     "nB": 1534,
+     "lagA": 10356,
+     "nA": 1534,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 237231,
+     "effective": 225889,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "sabit_hız": {
+     "a": 1536,
+     "ha": 0,
+     "b": 1534,
+     "hb": 0,
+     "both": 1532,
+     "complete": 1532,
+     "finalA": 1534,
+     "hits": 272878,
+     "good": 248397,
+     "late": 42694,
+     "binding": 75440,
+     "remap": 32598,
+     "feedback": 281598,
+     "flips": 3294,
+     "updates": 0,
+     "first": 77675,
+     "second": 21242,
+     "lagB": 11034,
+     "nB": 1534,
+     "lagA": 10910,
+     "nA": 1534,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 237231,
+     "effective": 225889,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "donuk": {
+     "a": 1330,
+     "ha": 0,
+     "b": 206,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1330,
+     "hits": 183424,
+     "good": 248397,
+     "late": 42694,
+     "binding": 75440,
+     "remap": 32598,
+     "feedback": 281598,
+     "flips": 0,
+     "updates": 0,
+     "first": 77675,
+     "second": 21242,
+     "lagB": 206,
+     "nB": 206,
+     "lagA": 1330,
+     "nA": 1330,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 237231,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele_ağırlıklı": {
+     "a": 1525,
+     "ha": 2,
+     "b": 1508,
+     "hb": 4,
+     "both": 1488,
+     "complete": 1471,
+     "finalA": 1514,
+     "hits": 255879,
+     "good": 110392,
+     "late": 18165,
+     "binding": 57649,
+     "remap": 20304,
+     "feedback": 281598,
+     "flips": 3290,
+     "updates": 101250,
+     "first": 36827,
+     "second": 9205,
+     "lagB": 16976,
+     "nB": 1508,
+     "lagA": 16343,
+     "nA": 1515,
+     "ly": -48.282993,
+     "ln": 15.615013,
+     "init": 1330,
+     "received": 105497,
+     "effective": 94037,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "seçici_ağırlıksız": {
+     "a": 1520,
+     "ha": 78,
+     "b": 1513,
+     "hb": 168,
+     "both": 1475,
+     "complete": 1233,
+     "finalA": 1498,
+     "hits": 279215,
+     "good": 248397,
+     "late": 42694,
+     "binding": 75440,
+     "remap": 32598,
+     "feedback": 281598,
+     "flips": 6986,
+     "updates": 281598,
+     "first": 77675,
+     "second": 21242,
+     "lagB": 6238,
+     "nB": 1536,
+     "lagA": 5731,
+     "nA": 1536,
+     "ly": -1697.3252,
+     "ln": 171.80402,
+     "init": 1330,
+     "received": 237231,
+     "effective": 237231,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    }
+   },
+   "seyrek": {
+    "ana": {
+     "a": 1520,
+     "ha": 0,
+     "b": 1427,
+     "hb": 2,
+     "both": 1378,
+     "complete": 1360,
+     "finalA": 1484,
+     "hits": 243991,
+     "good": 239851,
+     "late": 42327,
+     "binding": 16909,
+     "remap": 6405,
+     "feedback": 102762,
+     "flips": 3224,
+     "updates": 76663,
+     "first": 71144,
+     "second": 21021,
+     "lagB": 21570,
+     "nB": 1428,
+     "lagA": 19347,
+     "nA": 1485,
+     "ly": -799.0901,
+     "ln": 63.945679999999996,
+     "init": 1330,
+     "received": 83508,
+     "effective": 75992,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "müdahalesiz": {
+     "a": 1387,
+     "ha": 0,
+     "b": 535,
+     "hb": 1,
+     "both": 247,
+     "complete": 215,
+     "finalA": 746,
+     "hits": 190511,
+     "good": 186415,
+     "late": 32713,
+     "binding": 10082,
+     "remap": 2556,
+     "feedback": 102762,
+     "flips": 2060,
+     "updates": 47371,
+     "first": 47341,
+     "second": 17134,
+     "lagB": 9145,
+     "nB": 536,
+     "lagA": 9377,
+     "nA": 747,
+     "ly": -329.94259999999997,
+     "ln": 37.34102,
+     "init": 1330,
+     "received": 64952,
+     "effective": 45716,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele": {
+     "a": 1294,
+     "ha": 306,
+     "b": 1217,
+     "hb": 447,
+     "both": 930,
+     "complete": 390,
+     "finalA": 1169,
+     "hits": 224131,
+     "good": 110392,
+     "late": 18165,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 102762,
+     "flips": 10003,
+     "updates": 102762,
+     "first": 36827,
+     "second": 9205,
+     "lagB": 14071,
+     "nB": 1493,
+     "lagA": 12356,
+     "nA": 1513,
+     "ly": -1367.9991,
+     "ln": 464.33660000000003,
+     "init": 1330,
+     "received": 38538,
+     "effective": 38538,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit": {
+     "a": 1196,
+     "ha": 242,
+     "b": 1175,
+     "hb": 361,
+     "both": 910,
+     "complete": 553,
+     "finalA": 1124,
+     "hits": 214600,
+     "good": 110684,
+     "late": 18448,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 102762,
+     "flips": 9174,
+     "updates": 102762,
+     "first": 36892,
+     "second": 9224,
+     "lagB": 13771,
+     "nB": 1478,
+     "lagA": 11920,
+     "nA": 1495,
+     "ly": -1342.3833,
+     "ln": 424.1876,
+     "init": 1330,
+     "received": 38240,
+     "effective": 38240,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "eş": {
+     "a": 1520,
+     "ha": 0,
+     "b": 1409,
+     "hb": 0,
+     "both": 1325,
+     "complete": 1309,
+     "finalA": 1448,
+     "hits": 237838,
+     "good": 239851,
+     "late": 42327,
+     "binding": 16909,
+     "remap": 6405,
+     "feedback": 102762,
+     "flips": 3168,
+     "updates": 0,
+     "first": 71144,
+     "second": 21021,
+     "lagB": 22361,
+     "nB": 1409,
+     "lagA": 22802,
+     "nA": 1448,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 83508,
+     "effective": 75992,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "sabit_hız": {
+     "a": 1520,
+     "ha": 0,
+     "b": 1390,
+     "hb": 0,
+     "both": 1293,
+     "complete": 1277,
+     "finalA": 1432,
+     "hits": 235290,
+     "good": 239851,
+     "late": 42327,
+     "binding": 16909,
+     "remap": 6405,
+     "feedback": 102762,
+     "flips": 3150,
+     "updates": 0,
+     "first": 71144,
+     "second": 21021,
+     "lagB": 22913,
+     "nB": 1390,
+     "lagA": 23491,
+     "nA": 1432,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 83508,
+     "effective": 75992,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "donuk": {
+     "a": 1330,
+     "ha": 0,
+     "b": 206,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1330,
+     "hits": 183424,
+     "good": 239851,
+     "late": 42327,
+     "binding": 16909,
+     "remap": 6405,
+     "feedback": 102762,
+     "flips": 0,
+     "updates": 0,
+     "first": 71144,
+     "second": 21021,
+     "lagB": 206,
+     "nB": 206,
+     "lagA": 1330,
+     "nA": 1330,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 83508,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele_ağırlıklı": {
+     "a": 1388,
+     "ha": 0,
+     "b": 814,
+     "hb": 1,
+     "both": 519,
+     "complete": 440,
+     "finalA": 1029,
+     "hits": 198257,
+     "good": 110392,
+     "late": 18165,
+     "binding": 20764,
+     "remap": 6994,
+     "feedback": 102762,
+     "flips": 2199,
+     "updates": 30576,
+     "first": 36827,
+     "second": 9205,
+     "lagB": 14632,
+     "nB": 814,
+     "lagA": 15681,
+     "nA": 1030,
+     "ly": -93.03892,
+     "ln": 20.758839000000002,
+     "init": 1330,
+     "received": 38538,
+     "effective": 28418,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "seçici_ağırlıksız": {
+     "a": 1505,
+     "ha": 19,
+     "b": 1505,
+     "hb": 45,
+     "both": 1473,
+     "complete": 1383,
+     "finalA": 1504,
+     "hits": 257526,
+     "good": 239851,
+     "late": 42327,
+     "binding": 16909,
+     "remap": 6405,
+     "feedback": 102762,
+     "flips": 4452,
+     "updates": 102762,
+     "first": 71144,
+     "second": 21021,
+     "lagB": 16689,
+     "nB": 1527,
+     "lagA": 14342,
+     "nA": 1533,
+     "ly": -1416.6463,
+     "ln": 214.55587,
+     "init": 1330,
+     "received": 83508,
+     "effective": 83508,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    }
+   },
+   "rol_değişimi": {
+    "ana": {
+     "a": 1536,
+     "ha": 0,
+     "b": 1428,
+     "hb": 4,
+     "both": 1427,
+     "complete": 1423,
+     "finalA": 1535,
+     "hits": 256916,
+     "good": 229617,
+     "late": 42437,
+     "binding": 67080,
+     "remap": 27630,
+     "feedback": 281598,
+     "flips": 3395,
+     "updates": 220355,
+     "first": 77675,
+     "second": 6715,
+     "lagB": 24573,
+     "nB": 1437,
+     "lagA": 8998,
+     "nA": 1536,
+     "ly": -883.2775,
+     "ln": 35.05201,
+     "init": 1330,
+     "received": 219135,
+     "effective": 202092,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "müdahalesiz": {
+     "a": 1487,
+     "ha": 2,
+     "b": 574,
+     "hb": 1,
+     "both": 313,
+     "complete": 304,
+     "finalA": 868,
+     "hits": 208181,
+     "good": 179044,
+     "late": 28318,
+     "binding": 31456,
+     "remap": 9305,
+     "feedback": 281598,
+     "flips": 2628,
+     "updates": 126180,
+     "first": 49717,
+     "second": 9577,
+     "lagB": 10221,
+     "nB": 574,
+     "lagA": 12131,
+     "nA": 868,
+     "ly": -336.6873,
+     "ln": 29.788068,
+     "init": 1330,
+     "received": 171074,
+     "effective": 116274,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele": {
+     "a": 1158,
+     "ha": 858,
+     "b": 1160,
+     "hb": 974,
+     "both": 839,
+     "complete": 32,
+     "finalA": 1125,
+     "hits": 225057,
+     "good": 110705,
+     "late": 18618,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281598,
+     "flips": 35905,
+     "updates": 281598,
+     "first": 36827,
+     "second": 9196,
+     "lagB": 5449,
+     "nB": 1536,
+     "lagA": 4959,
+     "nA": 1536,
+     "ly": -1775.5663,
+     "ln": 690.2957,
+     "init": 1330,
+     "received": 105704,
+     "effective": 105704,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit": {
+     "a": 1153,
+     "ha": 580,
+     "b": 1133,
+     "hb": 692,
+     "both": 876,
+     "complete": 80,
+     "finalA": 1105,
+     "hits": 219913,
+     "good": 110444,
+     "late": 18368,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281598,
+     "flips": 28951,
+     "updates": 281598,
+     "first": 36892,
+     "second": 9184,
+     "lagB": 6811,
+     "nB": 1536,
+     "lagA": 5123,
+     "nA": 1536,
+     "ly": -1712.1897,
+     "ln": 591.0266,
+     "init": 1330,
+     "received": 105429,
+     "effective": 105429,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "eş": {
+     "a": 1535,
+     "ha": 0,
+     "b": 1421,
+     "hb": 0,
+     "both": 1419,
+     "complete": 1418,
+     "finalA": 1534,
+     "hits": 252380,
+     "good": 229617,
+     "late": 42437,
+     "binding": 67080,
+     "remap": 27630,
+     "feedback": 281598,
+     "flips": 3310,
+     "updates": 0,
+     "first": 77675,
+     "second": 6715,
+     "lagB": 26842,
+     "nB": 1422,
+     "lagA": 11027,
+     "nA": 1534,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 219135,
+     "effective": 202092,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "sabit_hız": {
+     "a": 1536,
+     "ha": 0,
+     "b": 1402,
+     "hb": 0,
+     "both": 1400,
+     "complete": 1400,
+     "finalA": 1534,
+     "hits": 250802,
+     "good": 229617,
+     "late": 42437,
+     "binding": 67080,
+     "remap": 27630,
+     "feedback": 281598,
+     "flips": 3298,
+     "updates": 0,
+     "first": 77675,
+     "second": 6715,
+     "lagB": 27257,
+     "nB": 1403,
+     "lagA": 11516,
+     "nA": 1534,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 219135,
+     "effective": 202092,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": true
+    },
+    "donuk": {
+     "a": 1330,
+     "ha": 0,
+     "b": 206,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1330,
+     "hits": 183424,
+     "good": 229617,
+     "late": 42437,
+     "binding": 67080,
+     "remap": 27630,
+     "feedback": 281598,
+     "flips": 0,
+     "updates": 0,
+     "first": 77675,
+     "second": 6715,
+     "lagB": 206,
+     "nB": 206,
+     "lagA": 1330,
+     "nA": 1330,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 219135,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele_ağırlıklı": {
+     "a": 1525,
+     "ha": 2,
+     "b": 1085,
+     "hb": 15,
+     "both": 1056,
+     "complete": 1031,
+     "finalA": 1492,
+     "hits": 232676,
+     "good": 110705,
+     "late": 18618,
+     "binding": 62321,
+     "remap": 21517,
+     "feedback": 281598,
+     "flips": 3312,
+     "updates": 114910,
+     "first": 36827,
+     "second": 9196,
+     "lagB": 20106,
+     "nB": 1111,
+     "lagA": 16588,
+     "nA": 1492,
+     "ly": -88.57868,
+     "ln": 25.176906,
+     "init": 1330,
+     "received": 105704,
+     "effective": 84882,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "seçici_ağırlıksız": {
+     "a": 1520,
+     "ha": 78,
+     "b": 1464,
+     "hb": 247,
+     "both": 1421,
+     "complete": 1108,
+     "finalA": 1492,
+     "hits": 269382,
+     "good": 229617,
+     "late": 42437,
+     "binding": 67080,
+     "remap": 27630,
+     "feedback": 281598,
+     "flips": 9640,
+     "updates": 281598,
+     "first": 77675,
+     "second": 6715,
+     "lagB": 10824,
+     "nB": 1536,
+     "lagA": 5696,
+     "nA": 1536,
+     "ly": -1702.0067,
+     "ln": 212.44337,
+     "init": 1330,
+     "received": 219135,
+     "effective": 219135,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    }
+   },
+   "kopya": {
+    "ana": {
+     "a": 1327,
+     "ha": 1,
+     "b": 212,
+     "hb": 1,
+     "both": 1,
+     "complete": 0,
+     "finalA": 1317,
+     "hits": 183326,
+     "good": 0,
+     "late": 0,
+     "binding": 4235,
+     "remap": 129,
+     "feedback": 281598,
+     "flips": 23,
+     "updates": 12780,
+     "first": 0,
+     "second": 0,
+     "lagB": 264,
+     "nB": 213,
+     "lagA": 1320,
+     "nA": 1320,
+     "ly": -0.432596096,
+     "ln": -0.171127799,
+     "init": 1330,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "müdahalesiz": {
+     "a": 1334,
+     "ha": 6,
+     "b": 218,
+     "hb": 1,
+     "both": 3,
+     "complete": 1,
+     "finalA": 1316,
+     "hits": 183668,
+     "good": 0,
+     "late": 0,
+     "binding": 4235,
+     "remap": 129,
+     "feedback": 281598,
+     "flips": 36,
+     "updates": 12780,
+     "first": 0,
+     "second": 0,
+     "lagB": 434,
+     "nB": 218,
+     "lagA": 1364,
+     "nA": 1317,
+     "ly": 0.58737347,
+     "ln": -0.023359488999999997,
+     "init": 1330,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele": {
+     "a": 736,
+     "ha": 716,
+     "b": 785,
+     "hb": 774,
+     "both": 396,
+     "complete": 0,
+     "finalA": 732,
+     "hits": 150041,
+     "good": 0,
+     "late": 0,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281598,
+     "flips": 48914,
+     "updates": 281598,
+     "first": 0,
+     "second": 0,
+     "lagB": 5019,
+     "nB": 1536,
+     "lagA": 4762,
+     "nA": 1536,
+     "ly": -1800.4244,
+     "ln": 914.6061,
+     "init": 1330,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit": {
+     "a": 731,
+     "ha": 715,
+     "b": 773,
+     "hb": 758,
+     "both": 385,
+     "complete": 0,
+     "finalA": 730,
+     "hits": 150222,
+     "good": 0,
+     "late": 0,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281598,
+     "flips": 48970,
+     "updates": 281598,
+     "first": 0,
+     "second": 0,
+     "lagB": 4964,
+     "nB": 1536,
+     "lagA": 4691,
+     "nA": 1536,
+     "ly": -1801.2025,
+     "ln": 913.447,
+     "init": 1330,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "eş": {
+     "a": 1326,
+     "ha": 2,
+     "b": 215,
+     "hb": 1,
+     "both": 1,
+     "complete": 0,
+     "finalA": 1311,
+     "hits": 183288,
+     "good": 0,
+     "late": 0,
+     "binding": 4235,
+     "remap": 129,
+     "feedback": 281598,
+     "flips": 29,
+     "updates": 0,
+     "first": 0,
+     "second": 0,
+     "lagB": 273,
+     "nB": 216,
+     "lagA": 1315,
+     "nA": 1315,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit_hız": {
+     "a": 1327,
+     "ha": 1,
+     "b": 212,
+     "hb": 1,
+     "both": 1,
+     "complete": 0,
+     "finalA": 1317,
+     "hits": 183326,
+     "good": 0,
+     "late": 0,
+     "binding": 4235,
+     "remap": 129,
+     "feedback": 281598,
+     "flips": 23,
+     "updates": 0,
+     "first": 0,
+     "second": 0,
+     "lagB": 264,
+     "nB": 213,
+     "lagA": 1320,
+     "nA": 1320,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "donuk": {
+     "a": 1330,
+     "ha": 0,
+     "b": 206,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1330,
+     "hits": 183424,
+     "good": 0,
+     "late": 0,
+     "binding": 4235,
+     "remap": 129,
+     "feedback": 281598,
+     "flips": 0,
+     "updates": 0,
+     "first": 0,
+     "second": 0,
+     "lagB": 206,
+     "nB": 206,
+     "lagA": 1330,
+     "nA": 1330,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele_ağırlıklı": {
+     "a": 1330,
+     "ha": 2,
+     "b": 208,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1327,
+     "hits": 183421,
+     "good": 0,
+     "late": 0,
+     "binding": 6285,
+     "remap": 1518,
+     "feedback": 281598,
+     "flips": 3,
+     "updates": 11702,
+     "first": 0,
+     "second": 0,
+     "lagB": 208,
+     "nB": 208,
+     "lagA": 1328,
+     "nA": 1328,
+     "ly": -0.348741093,
+     "ln": -0.25561476,
+     "init": 1330,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "seçici_ağırlıksız": {
+     "a": 743,
+     "ha": 724,
+     "b": 783,
+     "hb": 772,
+     "both": 397,
+     "complete": 0,
+     "finalA": 732,
+     "hits": 150117,
+     "good": 0,
+     "late": 0,
+     "binding": 4235,
+     "remap": 129,
+     "feedback": 281598,
+     "flips": 48876,
+     "updates": 281598,
+     "first": 0,
+     "second": 0,
+     "lagB": 5024,
+     "nB": 1536,
+     "lagA": 4756,
+     "nA": 1536,
+     "ly": -1800.4379,
+     "ln": 914.6405,
+     "init": 1330,
+     "received": 0,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    }
+   },
+   "aldatıcı": {
+    "ana": {
+     "a": 1536,
+     "ha": 0,
+     "b": 165,
+     "hb": 98,
+     "both": 77,
+     "complete": 37,
+     "finalA": 544,
+     "hits": 173888,
+     "good": 157844,
+     "late": 17409,
+     "binding": 86191,
+     "remap": 35996,
+     "feedback": 281598,
+     "flips": 4586,
+     "updates": 232413,
+     "first": 77675,
+     "second": 2798,
+     "lagB": 4792,
+     "nB": 225,
+     "lagA": 3756,
+     "nA": 1499,
+     "ly": -1033.7114,
+     "ln": 92.31228,
+     "init": 1330,
+     "received": 150955,
+     "effective": 135711,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "müdahalesiz": {
+     "a": 1487,
+     "ha": 2,
+     "b": 6,
+     "hb": 4,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1,
+     "hits": 152792,
+     "good": 111082,
+     "late": 4955,
+     "binding": 44200,
+     "remap": 15788,
+     "feedback": 281598,
+     "flips": 2973,
+     "updates": 179828,
+     "first": 49717,
+     "second": 3244,
+     "lagB": 393,
+     "nB": 37,
+     "lagA": 1555,
+     "nA": 1445,
+     "ly": -803.6672,
+     "ln": 60.84475,
+     "init": 1330,
+     "received": 106484,
+     "effective": 68992,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele": {
+     "a": 1158,
+     "ha": 858,
+     "b": 750,
+     "hb": 741,
+     "both": 374,
+     "complete": 0,
+     "finalA": 761,
+     "hits": 188961,
+     "good": 110705,
+     "late": 18618,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281598,
+     "flips": 41721,
+     "updates": 281598,
+     "first": 36827,
+     "second": 9196,
+     "lagB": 7740,
+     "nB": 1534,
+     "lagA": 4679,
+     "nA": 1536,
+     "ly": -1804.0585999999998,
+     "ln": 781.2357,
+     "init": 1330,
+     "received": 105704,
+     "effective": 105704,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit": {
+     "a": 1153,
+     "ha": 580,
+     "b": 744,
+     "hb": 445,
+     "both": 543,
+     "complete": 4,
+     "finalA": 733,
+     "hits": 185270,
+     "good": 110444,
+     "late": 18368,
+     "binding": 0,
+     "remap": 0,
+     "feedback": 281598,
+     "flips": 25395,
+     "updates": 281598,
+     "first": 36892,
+     "second": 9184,
+     "lagB": 6822,
+     "nB": 1228,
+     "lagA": 4074,
+     "nA": 1531,
+     "ly": -1484.5423,
+     "ln": 494.7463,
+     "init": 1330,
+     "received": 105429,
+     "effective": 105429,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "eş": {
+     "a": 1535,
+     "ha": 0,
+     "b": 143,
+     "hb": 70,
+     "both": 60,
+     "complete": 35,
+     "finalA": 517,
+     "hits": 173901,
+     "good": 157844,
+     "late": 17409,
+     "binding": 86191,
+     "remap": 35996,
+     "feedback": 281598,
+     "flips": 3413,
+     "updates": 0,
+     "first": 77675,
+     "second": 2798,
+     "lagB": 3892,
+     "nB": 185,
+     "lagA": 4073,
+     "nA": 1481,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 150955,
+     "effective": 135711,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "sabit_hız": {
+     "a": 1536,
+     "ha": 0,
+     "b": 140,
+     "hb": 65,
+     "both": 62,
+     "complete": 37,
+     "finalA": 518,
+     "hits": 173959,
+     "good": 157844,
+     "late": 17409,
+     "binding": 86191,
+     "remap": 35996,
+     "feedback": 281598,
+     "flips": 3176,
+     "updates": 0,
+     "first": 77675,
+     "second": 2798,
+     "lagB": 3630,
+     "nB": 172,
+     "lagA": 4080,
+     "nA": 1475,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 150955,
+     "effective": 135711,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "donuk": {
+     "a": 1330,
+     "ha": 0,
+     "b": 206,
+     "hb": 0,
+     "both": 0,
+     "complete": 0,
+     "finalA": 1330,
+     "hits": 183424,
+     "good": 157844,
+     "late": 17409,
+     "binding": 86191,
+     "remap": 35996,
+     "feedback": 281598,
+     "flips": 0,
+     "updates": 0,
+     "first": 77675,
+     "second": 2798,
+     "lagB": 206,
+     "nB": 206,
+     "lagA": 1330,
+     "nA": 1330,
+     "ly": 0.0,
+     "ln": 0.0,
+     "init": 1330,
+     "received": 150955,
+     "effective": 0,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "rastgele_ağırlıklı": {
+     "a": 1525,
+     "ha": 2,
+     "b": 208,
+     "hb": 143,
+     "both": 107,
+     "complete": 39,
+     "finalA": 674,
+     "hits": 178975,
+     "good": 110705,
+     "late": 18618,
+     "binding": 72071,
+     "remap": 23943,
+     "feedback": 281598,
+     "flips": 5558,
+     "updates": 141133,
+     "first": 36827,
+     "second": 9196,
+     "lagB": 6719,
+     "nB": 284,
+     "lagA": 7149,
+     "nA": 1464,
+     "ly": -580.2145,
+     "ln": 171.56608,
+     "init": 1330,
+     "received": 105704,
+     "effective": 84882,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    },
+    "seçici_ağırlıksız": {
+     "a": 1520,
+     "ha": 78,
+     "b": 239,
+     "hb": 207,
+     "both": 114,
+     "complete": 18,
+     "finalA": 562,
+     "hits": 175784,
+     "good": 157844,
+     "late": 17409,
+     "binding": 86191,
+     "remap": 35996,
+     "feedback": 281598,
+     "flips": 11954,
+     "updates": 281598,
+     "first": 77675,
+     "second": 2798,
+     "lagB": 10054,
+     "nB": 590,
+     "lagA": 3410,
+     "nA": 1526,
+     "ly": -1735.2395999999999,
+     "ln": 258.09159999999997,
+     "init": 1330,
+     "received": 150955,
+     "effective": 150955,
+     "N": 1536,
+     "events": 294912,
+     "brain": 4160,
+     "slot": 64,
+     "geçti": false
+    }
+   }
+  },
+  "fark": {
+   "olağan": {
+    "müdahalesiz": {
+     "complete": [
+      1057,
+      1023,
+      1092
+     ],
+     "both": [
+      1045,
+      1008,
+      1083
+     ],
+     "hits": [
+      59413,
+      57864,
+      60996
+     ]
+    },
+    "rastgele": {
+     "complete": [
+      1496,
+      1487,
+      1505
+     ],
+     "both": [
+      711,
+      679,
+      743
+     ],
+     "hits": [
+      52266,
+      51469,
+      53096
+     ]
+    },
+    "sabit": {
+     "complete": [
+      1239,
+      1208,
+      1271
+     ],
+     "both": [
+      644,
+      611,
+      675
+     ],
+     "hits": [
+      55672,
+      52919,
+      58406
+     ]
+    },
+    "eş": {
+     "complete": [
+      -6,
+      -12,
+      -1
+     ],
+     "both": [
+      -3,
+      -6,
+      0
+     ],
+     "hits": [
+      3401,
+      3269,
+      3550
+     ]
+    },
+    "sabit_hız": {
+     "complete": [
+      -7,
+      -13,
+      -2
+     ],
+     "both": [
+      -3,
+      -6,
+      0
+     ],
+     "hits": [
+      4477,
+      4303,
+      4662
+     ]
+    },
+    "donuk": {
+     "complete": [
+      1525,
+      1519,
+      1530
+     ],
+     "both": [
+      1529,
+      1525,
+      1533
+     ],
+     "hits": [
+      93931,
+      92311,
+      95513
+     ]
+    },
+    "rastgele_ağırlıklı": {
+     "complete": [
+      54,
+      37,
+      72
+     ],
+     "both": [
+      41,
+      27,
+      56
+     ],
+     "hits": [
+      21476,
+      20303,
+      22682
+     ]
+    },
+    "seçici_ağırlıksız": {
+     "complete": [
+      292,
+      258,
+      328
+     ],
+     "both": [
+      54,
+      36,
+      75
+     ],
+     "hits": [
+      -1860,
+      -2262,
+      -1432
+     ]
+    }
+   },
+   "seyrek": {
+    "müdahalesiz": {
+     "complete": [
+      1145,
+      1119,
+      1174
+     ],
+     "both": [
+      1131,
+      1103,
+      1160
+     ],
+     "hits": [
+      53480,
+      51573,
+      55562
+     ]
+    },
+    "rastgele": {
+     "complete": [
+      970,
+      928,
+      1010
+     ],
+     "both": [
+      448,
+      409,
+      485
+     ],
+     "hits": [
+      19860,
+      18420,
+      21617
+     ]
+    },
+    "sabit": {
+     "complete": [
+      807,
+      763,
+      854
+     ],
+     "both": [
+      468,
+      433,
+      502
+     ],
+     "hits": [
+      29391,
+      27187,
+      31755
+     ]
+    },
+    "eş": {
+     "complete": [
+      51,
+      36,
+      69
+     ],
+     "both": [
+      53,
+      38,
+      71
+     ],
+     "hits": [
+      6153,
+      5789,
+      6525
+     ]
+    },
+    "sabit_hız": {
+     "complete": [
+      83,
+      65,
+      101
+     ],
+     "both": [
+      85,
+      67,
+      103
+     ],
+     "hits": [
+      8701,
+      8279,
+      9151
+     ]
+    },
+    "donuk": {
+     "complete": [
+      1360,
+      1339,
+      1381
+     ],
+     "both": [
+      1378,
+      1357,
+      1399
+     ],
+     "hits": [
+      60567,
+      59182,
+      61957
+     ]
+    },
+    "rastgele_ağırlıklı": {
+     "complete": [
+      920,
+      882,
+      957
+     ],
+     "both": [
+      859,
+      819,
+      898
+     ],
+     "hits": [
+      45734,
+      43996,
+      47655
+     ]
+    },
+    "seçici_ağırlıksız": {
+     "complete": [
+      -23,
+      -54,
+      7
+     ],
+     "both": [
+      -95,
+      -121,
+      -69
+     ],
+     "hits": [
+      -13535,
+      -14551,
+      -12388
+     ]
+    }
+   },
+   "rol_değişimi": {
+    "müdahalesiz": {
+     "complete": [
+      1119,
+      1084,
+      1151
+     ],
+     "both": [
+      1114,
+      1080,
+      1146
+     ],
+     "hits": [
+      48735,
+      46970,
+      50356
+     ]
+    },
+    "rastgele": {
+     "complete": [
+      1391,
+      1363,
+      1418
+     ],
+     "both": [
+      588,
+      537,
+      642
+     ],
+     "hits": [
+      31859,
+      30706,
+      32950
+     ]
+    },
+    "sabit": {
+     "complete": [
+      1343,
+      1315,
+      1371
+     ],
+     "both": [
+      551,
+      513,
+      591
+     ],
+     "hits": [
+      37003,
+      35675,
+      38297
+     ]
+    },
+    "eş": {
+     "complete": [
+      5,
+      -5,
+      15
+     ],
+     "both": [
+      8,
+      -2,
+      19
+     ],
+     "hits": [
+      4536,
+      4137,
+      4943
+     ]
+    },
+    "sabit_hız": {
+     "complete": [
+      23,
+      10,
+      36
+     ],
+     "both": [
+      27,
+      14,
+      41
+     ],
+     "hits": [
+      6114,
+      5699,
+      6544
+     ]
+    },
+    "donuk": {
+     "complete": [
+      1423,
+      1401,
+      1445
+     ],
+     "both": [
+      1427,
+      1406,
+      1448
+     ],
+     "hits": [
+      73492,
+      71924,
+      74990
+     ]
+    },
+    "rastgele_ağırlıklı": {
+     "complete": [
+      392,
+      352,
+      431
+     ],
+     "both": [
+      371,
+      331,
+      410
+     ],
+     "hits": [
+      24240,
+      22857,
+      25690
+     ]
+    },
+    "seçici_ağırlıksız": {
+     "complete": [
+      315,
+      271,
+      358
+     ],
+     "both": [
+      6,
+      -22,
+      34
+     ],
+     "hits": [
+      -12466,
+      -13342,
+      -11626
+     ]
+    }
+   },
+   "kopya": {
+    "müdahalesiz": {
+     "complete": [
+      -1,
+      -3,
+      0
+     ],
+     "both": [
+      -2,
+      -5,
+      0
+     ],
+     "hits": [
+      -342,
+      -573,
+      -131
+     ]
+    },
+    "rastgele": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      -395,
+      -421,
+      -370
+     ],
+     "hits": [
+      33285,
+      31527,
+      35216
+     ]
+    },
+    "sabit": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      -384,
+      -414,
+      -353
+     ],
+     "hits": [
+      33104,
+      31319,
+      35033
+     ]
+    },
+    "eş": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      0,
+      0,
+      0
+     ],
+     "hits": [
+      38,
+      -53,
+      129
+     ]
+    },
+    "sabit_hız": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      0,
+      0,
+      0
+     ],
+     "hits": [
+      0,
+      0,
+      0
+     ]
+    },
+    "donuk": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      1,
+      0,
+      3
+     ],
+     "hits": [
+      -98,
+      -285,
+      80
+     ]
+    },
+    "rastgele_ağırlıklı": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      1,
+      0,
+      3
+     ],
+     "hits": [
+      -95,
+      -277,
+      77
+     ]
+    },
+    "seçici_ağırlıksız": {
+     "complete": [
+      0,
+      0,
+      0
+     ],
+     "both": [
+      -396,
+      -422,
+      -371
+     ],
+     "hits": [
+      33209,
+      31433,
+      35158
+     ]
+    }
+   },
+   "aldatıcı": {
+    "müdahalesiz": {
+     "complete": [
+      37,
+      24,
+      52
+     ],
+     "both": [
+      77,
+      59,
+      95
+     ],
+     "hits": [
+      21096,
+      19371,
+      22947
+     ]
+    },
+    "rastgele": {
+     "complete": [
+      37,
+      24,
+      52
+     ],
+     "both": [
+      -297,
+      -331,
+      -265
+     ],
+     "hits": [
+      -15073,
+      -16201,
+      -13878
+     ]
+    },
+    "sabit": {
+     "complete": [
+      33,
+      19,
+      49
+     ],
+     "both": [
+      -466,
+      -510,
+      -422
+     ],
+     "hits": [
+      -11382,
+      -12704,
+      -9945
+     ]
+    },
+    "eş": {
+     "complete": [
+      2,
+      -6,
+      11
+     ],
+     "both": [
+      17,
+      6,
+      28
+     ],
+     "hits": [
+      -13,
+      -179,
+      163
+     ]
+    },
+    "sabit_hız": {
+     "complete": [
+      0,
+      -8,
+      9
+     ],
+     "both": [
+      15,
+      3,
+      27
+     ],
+     "hits": [
+      -71,
+      -315,
+      191
+     ]
+    },
+    "donuk": {
+     "complete": [
+      37,
+      24,
+      52
+     ],
+     "both": [
+      77,
+      59,
+      95
+     ],
+     "hits": [
+      -9536,
+      -11924,
+      -7126
+     ]
+    },
+    "rastgele_ağırlıklı": {
+     "complete": [
+      -2,
+      -21,
+      18
+     ],
+     "both": [
+      -30,
+      -57,
+      -3
+     ],
+     "hits": [
+      -5087,
+      -6629,
+      -3491
+     ]
+    },
+    "seçici_ağırlıksız": {
+     "complete": [
+      19,
+      9,
+      31
+     ],
+     "both": [
+      -37,
+      -52,
+      -22
+     ],
+     "hits": [
+      -1896,
+      -2281,
+      -1468
+     ]
+    }
+   }
+  }
+ },
+ "denetim": {
+  "eslesen_son_durum": 2160,
+  "eslesen_karar": 424673280,
+  "eslesen_ikiz": 432
+ }
+}

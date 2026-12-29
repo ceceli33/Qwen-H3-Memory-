@@ -1,0 +1,7 @@
+# Ek araştırma • Tek olaydan daha uzun süreyi öğrenmek
+
+Bu kol ana sonuçlar görüldükten sonra tasarlandı. Ana karar ve 0,80 eşiği korunur. Ana kolda tam kopya ve kaymış başlangıç zayıf. Bir ziyaretteki başarının ötesinde, bir yazının sonraki ziyaretlerdeki etkisini görünür sonuçlarla ölçen bir devre ekle. Yeni ağın girdileri eski 16 özellik, önceki öğrenilmiş güven puanı ve etkin işaret ile sürekli iz arasındaki uyumdan ibaret. Faz bilgisini verme. Her ziyarette yazım payı 0–1 arasında öğrenilir, son işaret sürekli izin işaretidir. Elle uyuşma kapısı, sabit asgari kanıt sayısı veya 0,80 kuralı yok. Sıfır iz boş kalır.
+
+Yalnız yeni 115070–089 ve 115130–149 dünyalarında, standart ve kaydırılmış akışta öğren. Görülen sonuçlarda sürekli izin karesel hatasını azalt. Geleceğin iz üzerindeki etkisi yalnız geliştirmede türeve girer. Sabit 10 dönem, dünyaları karıştır, dönem seçme. Yeni kapı testte donuk. Önceki dört devre ve puan başlığı normal biçimde yaşamaya devam eder. Dereceyi ve birikimi ayırmak için aynı ağın sabit 0,2 yazma payı ve ana aday kontrollerini ekle. Birinci gelişim adımından önce türev denetimi yap.
+
+Yeni C 115330–353 ve D 115360–383. QHM 113 ve elle uzlaşmayla tam başarı, 5/5 eşikleri, dünya bazlı eşli aralıklar aynı. Kaydırılmış görev, kopya ve ters ödül ayrı. Bu ek sınama ana ön kararın yerini almaz. Sınamadan sonra yeni seçim yapılmaz. Sürekli iz her adreste ayrıca 4 bayt ister, ilk arşivde bu değer yoktur.

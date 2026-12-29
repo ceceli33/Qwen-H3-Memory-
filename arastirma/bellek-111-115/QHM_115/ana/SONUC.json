@@ -1,0 +1,9242 @@
+{
+ "lock": "9fb5595a71217fb7846c0748cf56ab631f8f82efff24ba2f879c98c1b9ffadd9",
+ "controls": {
+  "forbidden_fields_equal": true,
+  "before_reversal_equal": true,
+  "twins_equal": true,
+  "twin_opposite": 8192,
+  "cost_direct": 0,
+  "cost_indirect": 523,
+  "cost_actions": 714,
+  "cost_N": 245760
+ },
+ "A": {
+  "standart": {
+   "groups": {
+    "normal": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1438,
+       "full": 1417,
+       "end": 1478,
+       "hits": 252729,
+       "costly": 61112,
+       "cheap": 191617,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3401,
+       "harmed": 114,
+       "fixed": 3287,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1532,
+       "hb": 6,
+       "both": 1532,
+       "full": 1513,
+       "end": 1536,
+       "hits": 276204,
+       "costly": 66520,
+       "cheap": 209684,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3907,
+       "harmed": 328,
+       "fixed": 3579,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1536,
+       "hb": 13,
+       "both": 1536,
+       "full": 1520,
+       "end": 1536,
+       "hits": 285324,
+       "costly": 68751,
+       "cheap": 216573,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6223,
+       "harmed": 1476,
+       "fixed": 4747,
+       "N": 1536,
+       "pass": true
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 0,
+       "b": 1500,
+       "hb": 2,
+       "both": 1447,
+       "full": 1445,
+       "end": 1483,
+       "hits": 253546,
+       "costly": 61365,
+       "cheap": 192181,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3238,
+       "harmed": 10,
+       "fixed": 3228,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1536,
+       "hb": 4,
+       "both": 1536,
+       "full": 1530,
+       "end": 1536,
+       "hits": 285783,
+       "costly": 68892,
+       "cheap": 216891,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3295,
+       "harmed": 12,
+       "fixed": 3283,
+       "N": 1536,
+       "pass": true
+      },
+      "rastgele": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1536,
+       "hb": 4,
+       "both": 1536,
+       "full": 1530,
+       "end": 1536,
+       "hits": 285785,
+       "costly": 68895,
+       "cheap": 216890,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3295,
+       "harmed": 12,
+       "fixed": 3283,
+       "N": 1536,
+       "pass": true
+      },
+      "provasiz": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1536,
+       "hb": 4,
+       "both": 1536,
+       "full": 1530,
+       "end": 1536,
+       "hits": 285794,
+       "costly": 68891,
+       "cheap": 216903,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3295,
+       "harmed": 12,
+       "fixed": 3283,
+       "N": 1536,
+       "pass": true
+      },
+      "donuk": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1536,
+       "hb": 4,
+       "both": 1536,
+       "full": 1530,
+       "end": 1536,
+       "hits": 285787,
+       "costly": 68888,
+       "cheap": 216899,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3295,
+       "harmed": 12,
+       "fixed": 3283,
+       "N": 1536,
+       "pass": true
+      }
+     },
+     "delta": {
+      "S": [
+       113,
+       90,
+       138
+      ],
+      "Q113": [
+       17,
+       7,
+       27
+      ],
+      "Q114": [
+       10,
+       3,
+       18
+      ],
+      "uzlasi": [
+       85,
+       66,
+       105
+      ],
+      "rastgele": [
+       0,
+       0,
+       0
+      ],
+      "provasiz": [
+       0,
+       0,
+       0
+      ],
+      "donuk": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "seyrek": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1438,
+       "full": 1417,
+       "end": 1478,
+       "hits": 252729,
+       "costly": 61112,
+       "cheap": 191617,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3401,
+       "harmed": 114,
+       "fixed": 3287,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1520,
+       "hb": 36,
+       "both": 1511,
+       "full": 1462,
+       "end": 1527,
+       "hits": 258986,
+       "costly": 62426,
+       "cheap": 196560,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4676,
+       "harmed": 720,
+       "fixed": 3956,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 11,
+       "b": 1532,
+       "hb": 120,
+       "both": 1530,
+       "full": 1402,
+       "end": 1534,
+       "hits": 281232,
+       "costly": 67799,
+       "cheap": 213433,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 10039,
+       "harmed": 3385,
+       "fixed": 6654,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 1,
+       "b": 1499,
+       "hb": 2,
+       "both": 1445,
+       "full": 1442,
+       "end": 1482,
+       "hits": 253366,
+       "costly": 61303,
+       "cheap": 192063,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3245,
+       "harmed": 14,
+       "fixed": 3231,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 4,
+       "b": 1536,
+       "hb": 20,
+       "both": 1535,
+       "full": 1511,
+       "end": 1535,
+       "hits": 282769,
+       "costly": 68243,
+       "cheap": 214526,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3338,
+       "harmed": 34,
+       "fixed": 3304,
+       "N": 1536,
+       "pass": true
+      },
+      "rastgele": {
+       "a": 1536,
+       "ha": 4,
+       "b": 1536,
+       "hb": 19,
+       "both": 1535,
+       "full": 1512,
+       "end": 1535,
+       "hits": 282815,
+       "costly": 68247,
+       "cheap": 214568,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3334,
+       "harmed": 32,
+       "fixed": 3302,
+       "N": 1536,
+       "pass": true
+      },
+      "provasiz": {
+       "a": 1536,
+       "ha": 4,
+       "b": 1536,
+       "hb": 19,
+       "both": 1535,
+       "full": 1512,
+       "end": 1535,
+       "hits": 282800,
+       "costly": 68250,
+       "cheap": 214550,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3334,
+       "harmed": 32,
+       "fixed": 3302,
+       "N": 1536,
+       "pass": true
+      },
+      "donuk": {
+       "a": 1536,
+       "ha": 4,
+       "b": 1536,
+       "hb": 19,
+       "both": 1535,
+       "full": 1512,
+       "end": 1535,
+       "hits": 282835,
+       "costly": 68255,
+       "cheap": 214580,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3334,
+       "harmed": 32,
+       "fixed": 3302,
+       "N": 1536,
+       "pass": true
+      }
+     },
+     "delta": {
+      "S": [
+       94,
+       70,
+       120
+      ],
+      "Q113": [
+       49,
+       30,
+       69
+      ],
+      "Q114": [
+       109,
+       73,
+       150
+      ],
+      "uzlasi": [
+       69,
+       49,
+       90
+      ],
+      "rastgele": [
+       -1,
+       -3,
+       0
+      ],
+      "provasiz": [
+       -1,
+       -4,
+       2
+      ],
+      "donuk": [
+       -1,
+       -4,
+       2
+      ]
+     }
+    },
+    "rol": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1438,
+       "full": 1417,
+       "end": 1478,
+       "hits": 252729,
+       "costly": 61112,
+       "cheap": 191617,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3401,
+       "harmed": 114,
+       "fixed": 3287,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1513,
+       "hb": 28,
+       "both": 1509,
+       "full": 1468,
+       "end": 1532,
+       "hits": 265208,
+       "costly": 63913,
+       "cheap": 201295,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4489,
+       "harmed": 625,
+       "fixed": 3864,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1520,
+       "hb": 192,
+       "both": 1519,
+       "full": 1325,
+       "end": 1535,
+       "hits": 282271,
+       "costly": 67971,
+       "cheap": 214300,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 8936,
+       "harmed": 2833,
+       "fixed": 6103,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 0,
+       "b": 1499,
+       "hb": 7,
+       "both": 1446,
+       "full": 1439,
+       "end": 1483,
+       "hits": 253430,
+       "costly": 61304,
+       "cheap": 192126,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3248,
+       "harmed": 17,
+       "fixed": 3231,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1536,
+       "hb": 27,
+       "both": 1535,
+       "full": 1506,
+       "end": 1535,
+       "hits": 284318,
+       "costly": 68553,
+       "cheap": 215765,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3344,
+       "harmed": 37,
+       "fixed": 3307,
+       "N": 1536,
+       "pass": true
+      },
+      "rastgele": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1536,
+       "hb": 27,
+       "both": 1535,
+       "full": 1506,
+       "end": 1535,
+       "hits": 284344,
+       "costly": 68561,
+       "cheap": 215783,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3342,
+       "harmed": 36,
+       "fixed": 3306,
+       "N": 1536,
+       "pass": true
+      },
+      "provasiz": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1536,
+       "hb": 26,
+       "both": 1535,
+       "full": 1507,
+       "end": 1535,
+       "hits": 284355,
+       "costly": 68557,
+       "cheap": 215798,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3340,
+       "harmed": 35,
+       "fixed": 3305,
+       "N": 1536,
+       "pass": true
+      },
+      "donuk": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1536,
+       "hb": 26,
+       "both": 1535,
+       "full": 1507,
+       "end": 1535,
+       "hits": 284358,
+       "costly": 68556,
+       "cheap": 215802,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3340,
+       "harmed": 35,
+       "fixed": 3305,
+       "N": 1536,
+       "pass": true
+      }
+     },
+     "delta": {
+      "S": [
+       89,
+       67,
+       112
+      ],
+      "Q113": [
+       38,
+       21,
+       55
+      ],
+      "Q114": [
+       181,
+       124,
+       247
+      ],
+      "uzlasi": [
+       67,
+       45,
+       90
+      ],
+      "rastgele": [
+       0,
+       0,
+       0
+      ],
+      "provasiz": [
+       -1,
+       -3,
+       0
+      ],
+      "donuk": [
+       -1,
+       -3,
+       0
+      ]
+     }
+    },
+    "kopya": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1438,
+       "full": 1417,
+       "end": 1478,
+       "hits": 252729,
+       "costly": 61112,
+       "cheap": 191617,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3401,
+       "harmed": 114,
+       "fixed": 3287,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1460,
+       "full": 1440,
+       "end": 1501,
+       "hits": 260100,
+       "costly": 62639,
+       "cheap": 197461,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 5958,
+       "harmed": 1381,
+       "fixed": 4577,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1532,
+       "ha": 243,
+       "b": 1523,
+       "hb": 334,
+       "both": 1518,
+       "full": 1063,
+       "end": 1531,
+       "hits": 275493,
+       "costly": 66411,
+       "cheap": 209082,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 8238,
+       "harmed": 2501,
+       "fixed": 5737,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 9,
+       "b": 1496,
+       "hb": 9,
+       "both": 1443,
+       "full": 1424,
+       "end": 1483,
+       "hits": 253243,
+       "costly": 61255,
+       "cheap": 191988,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3300,
+       "harmed": 49,
+       "fixed": 3251,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1532,
+       "ha": 110,
+       "b": 1534,
+       "hb": 32,
+       "both": 1533,
+       "full": 1397,
+       "end": 1535,
+       "hits": 275137,
+       "costly": 66408,
+       "cheap": 208729,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3658,
+       "harmed": 210,
+       "fixed": 3448,
+       "N": 1536,
+       "pass": false
+      },
+      "rastgele": {
+       "a": 1532,
+       "ha": 107,
+       "b": 1534,
+       "hb": 32,
+       "both": 1533,
+       "full": 1401,
+       "end": 1535,
+       "hits": 275422,
+       "costly": 66478,
+       "cheap": 208944,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3642,
+       "harmed": 204,
+       "fixed": 3438,
+       "N": 1536,
+       "pass": false
+      },
+      "provasiz": {
+       "a": 1532,
+       "ha": 103,
+       "b": 1534,
+       "hb": 31,
+       "both": 1533,
+       "full": 1405,
+       "end": 1535,
+       "hits": 275472,
+       "costly": 66488,
+       "cheap": 208984,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3636,
+       "harmed": 200,
+       "fixed": 3436,
+       "N": 1536,
+       "pass": false
+      },
+      "donuk": {
+       "a": 1532,
+       "ha": 100,
+       "b": 1534,
+       "hb": 31,
+       "both": 1533,
+       "full": 1407,
+       "end": 1535,
+       "hits": 275475,
+       "costly": 66495,
+       "cheap": 208980,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3622,
+       "harmed": 195,
+       "fixed": 3427,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -20,
+       -62,
+       19
+      ],
+      "Q113": [
+       -43,
+       -83,
+       -6
+      ],
+      "Q114": [
+       334,
+       267,
+       405
+      ],
+      "uzlasi": [
+       -27,
+       -70,
+       13
+      ],
+      "rastgele": [
+       -4,
+       -8,
+       -1
+      ],
+      "provasiz": [
+       -8,
+       -16,
+       -2
+      ],
+      "donuk": [
+       -10,
+       -19,
+       -2
+      ]
+     }
+    },
+    "aldatici": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1438,
+       "full": 1417,
+       "end": 1478,
+       "hits": 252729,
+       "costly": 61112,
+       "cheap": 191617,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3401,
+       "harmed": 114,
+       "fixed": 3287,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1439,
+       "full": 1418,
+       "end": 1479,
+       "hits": 254889,
+       "costly": 61592,
+       "cheap": 193297,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4964,
+       "harmed": 894,
+       "fixed": 4070,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1514,
+       "hb": 693,
+       "both": 1460,
+       "full": 794,
+       "end": 1481,
+       "hits": 276806,
+       "costly": 66622,
+       "cheap": 210184,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 12050,
+       "harmed": 4454,
+       "fixed": 7596,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 0,
+       "b": 1498,
+       "hb": 9,
+       "both": 1443,
+       "full": 1434,
+       "end": 1480,
+       "hits": 253297,
+       "costly": 61265,
+       "cheap": 192032,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3267,
+       "harmed": 33,
+       "fixed": 3234,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1535,
+       "hb": 50,
+       "both": 1530,
+       "full": 1478,
+       "end": 1531,
+       "hits": 278798,
+       "costly": 67213,
+       "cheap": 211585,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3426,
+       "harmed": 100,
+       "fixed": 3326,
+       "N": 1536,
+       "pass": true
+      },
+      "rastgele": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1535,
+       "hb": 50,
+       "both": 1531,
+       "full": 1479,
+       "end": 1532,
+       "hits": 278761,
+       "costly": 67201,
+       "cheap": 211560,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3421,
+       "harmed": 97,
+       "fixed": 3324,
+       "N": 1536,
+       "pass": true
+      },
+      "provasiz": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1535,
+       "hb": 52,
+       "both": 1530,
+       "full": 1476,
+       "end": 1531,
+       "hits": 278824,
+       "costly": 67230,
+       "cheap": 211594,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3426,
+       "harmed": 101,
+       "fixed": 3325,
+       "N": 1536,
+       "pass": true
+      },
+      "donuk": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1535,
+       "hb": 52,
+       "both": 1530,
+       "full": 1476,
+       "end": 1531,
+       "hits": 278840,
+       "costly": 67223,
+       "cheap": 211617,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3424,
+       "harmed": 100,
+       "fixed": 3324,
+       "N": 1536,
+       "pass": true
+      }
+     },
+     "delta": {
+      "S": [
+       61,
+       35,
+       88
+      ],
+      "Q113": [
+       60,
+       34,
+       87
+      ],
+      "Q114": [
+       684,
+       650,
+       720
+      ],
+      "uzlasi": [
+       44,
+       17,
+       72
+      ],
+      "rastgele": [
+       -1,
+       -3,
+       0
+      ],
+      "provasiz": [
+       2,
+       -2,
+       6
+      ],
+      "donuk": [
+       2,
+       -2,
+       6
+      ]
+     }
+    },
+    "hepsi": {
+     "arms": {
+      "S": {
+       "a": 7660,
+       "ha": 45,
+       "b": 7475,
+       "hb": 40,
+       "both": 7190,
+       "full": 7085,
+       "end": 7390,
+       "hits": 1263645,
+       "costly": 305560,
+       "cheap": 958085,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 17005,
+       "harmed": 570,
+       "fixed": 16435,
+       "N": 7680,
+       "passed": 5
+      },
+      "Q113": {
+       "a": 7660,
+       "ha": 45,
+       "b": 7555,
+       "hb": 86,
+       "both": 7451,
+       "full": 7301,
+       "end": 7575,
+       "hits": 1315387,
+       "costly": 317090,
+       "cheap": 998297,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 23994,
+       "harmed": 3948,
+       "fixed": 20046,
+       "N": 7680,
+       "passed": 5
+      },
+      "Q114": {
+       "a": 7676,
+       "ha": 263,
+       "b": 7625,
+       "hb": 1352,
+       "both": 7563,
+       "full": 6104,
+       "end": 7617,
+       "hits": 1401126,
+       "costly": 337554,
+       "cheap": 1063572,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 45486,
+       "harmed": 14649,
+       "fixed": 30837,
+       "N": 7680,
+       "passed": 1
+      },
+      "uzlasi": {
+       "a": 7679,
+       "ha": 10,
+       "b": 7492,
+       "hb": 29,
+       "both": 7224,
+       "full": 7184,
+       "end": 7411,
+       "hits": 1266882,
+       "costly": 306492,
+       "cheap": 960390,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 16298,
+       "harmed": 123,
+       "fixed": 16175,
+       "N": 7680,
+       "passed": 5
+      },
+      "celiski": {
+       "a": 7676,
+       "ha": 120,
+       "b": 7677,
+       "hb": 133,
+       "both": 7669,
+       "full": 7422,
+       "end": 7672,
+       "hits": 1406805,
+       "costly": 339309,
+       "cheap": 1067496,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 17061,
+       "harmed": 393,
+       "fixed": 16668,
+       "N": 7680,
+       "passed": 4
+      },
+      "rastgele": {
+       "a": 7676,
+       "ha": 117,
+       "b": 7677,
+       "hb": 132,
+       "both": 7670,
+       "full": 7428,
+       "end": 7673,
+       "hits": 1407127,
+       "costly": 339382,
+       "cheap": 1067745,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 17034,
+       "harmed": 381,
+       "fixed": 16653,
+       "N": 7680,
+       "passed": 4
+      },
+      "provasiz": {
+       "a": 7676,
+       "ha": 113,
+       "b": 7677,
+       "hb": 132,
+       "both": 7669,
+       "full": 7430,
+       "end": 7672,
+       "hits": 1407245,
+       "costly": 339416,
+       "cheap": 1067829,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 17031,
+       "harmed": 380,
+       "fixed": 16651,
+       "N": 7680,
+       "passed": 4
+      },
+      "donuk": {
+       "a": 7676,
+       "ha": 110,
+       "b": 7677,
+       "hb": 132,
+       "both": 7669,
+       "full": 7432,
+       "end": 7672,
+       "hits": 1407295,
+       "costly": 339417,
+       "cheap": 1067878,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 17015,
+       "harmed": 374,
+       "fixed": 16641,
+       "N": 7680,
+       "passed": 4
+      }
+     },
+     "delta": {
+      "S": [
+       337,
+       229,
+       454
+      ],
+      "Q113": [
+       121,
+       47,
+       197
+      ],
+      "Q114": [
+       1318,
+       1187,
+       1463
+      ],
+      "uzlasi": [
+       238,
+       132,
+       351
+      ],
+      "rastgele": [
+       -6,
+       -10,
+       -2
+      ],
+      "provasiz": [
+       -8,
+       -17,
+       1
+      ],
+      "donuk": [
+       -10,
+       -21,
+       0
+      ]
+     }
+    }
+   },
+   "online": {
+    "celiski": {
+     "seen": 366290,
+     "replayed": 61440,
+     "changed": 120,
+     "movement": 0.0274648
+    },
+    "rastgele": {
+     "seen": 366290,
+     "replayed": 61440,
+     "changed": 120,
+     "movement": 0.0277499
+    },
+    "provasiz": {
+     "seen": 366290,
+     "replayed": 0,
+     "changed": 120,
+     "movement": 0.0118979
+    },
+    "donuk": {
+     "seen": 366290,
+     "replayed": 0,
+     "changed": 0,
+     "movement": 0.0
+    }
+   },
+   "archive": {
+    "index": 4096,
+    "record": 544,
+    "world_bytes": 4640,
+    "crc_or_binding_rejected": 20,
+    "index_hash": "c76501fe013fdce34bc5570b69ca4482ebbadbe7851d561a3f4da7897ae4a86a",
+    "clean_sensory_keys": 128,
+    "reloads": 600,
+    "probes": 38400,
+    "accurate": 38349,
+    "wrong_key_accurate": 19317,
+    "blank": 0,
+    "replay_equal": 1474560
+   }
+  },
+  "kaydirilmis": {
+   "groups": {
+    "normal": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1438,
+       "full": 1417,
+       "end": 1478,
+       "hits": 252729,
+       "costly": 61112,
+       "cheap": 191617,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3401,
+       "harmed": 114,
+       "fixed": 3287,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 7,
+       "b": 1532,
+       "hb": 8,
+       "both": 1532,
+       "full": 1513,
+       "end": 1536,
+       "hits": 277494,
+       "costly": 66808,
+       "cheap": 210686,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3891,
+       "harmed": 312,
+       "fixed": 3579,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1535,
+       "ha": 30,
+       "b": 1535,
+       "hb": 147,
+       "both": 1533,
+       "full": 1356,
+       "end": 1534,
+       "hits": 278164,
+       "costly": 67088,
+       "cheap": 211076,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6685,
+       "harmed": 1709,
+       "fixed": 4976,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 0,
+       "b": 1500,
+       "hb": 5,
+       "both": 1447,
+       "full": 1441,
+       "end": 1483,
+       "hits": 253083,
+       "costly": 61232,
+       "cheap": 191851,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3240,
+       "harmed": 13,
+       "fixed": 3227,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 10,
+       "b": 1536,
+       "hb": 22,
+       "both": 1535,
+       "full": 1503,
+       "end": 1535,
+       "hits": 277567,
+       "costly": 66879,
+       "cheap": 210688,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 3344,
+       "harmed": 40,
+       "fixed": 3304,
+       "N": 1536,
+       "pass": true
+      },
+      "rastgele": {
+       "a": 1536,
+       "ha": 10,
+       "b": 1536,
+       "hb": 23,
+       "both": 1535,
+       "full": 1502,
+       "end": 1535,
+       "hits": 277595,
+       "costly": 66883,
+       "cheap": 210712,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 3346,
+       "harmed": 41,
+       "fixed": 3305,
+       "N": 1536,
+       "pass": true
+      },
+      "provasiz": {
+       "a": 1536,
+       "ha": 9,
+       "b": 1536,
+       "hb": 23,
+       "both": 1535,
+       "full": 1503,
+       "end": 1535,
+       "hits": 277608,
+       "costly": 66887,
+       "cheap": 210721,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 3344,
+       "harmed": 40,
+       "fixed": 3304,
+       "N": 1536,
+       "pass": true
+      },
+      "donuk": {
+       "a": 1536,
+       "ha": 9,
+       "b": 1536,
+       "hb": 22,
+       "both": 1535,
+       "full": 1504,
+       "end": 1535,
+       "hits": 277644,
+       "costly": 66891,
+       "cheap": 210753,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 3344,
+       "harmed": 40,
+       "fixed": 3304,
+       "N": 1536,
+       "pass": true
+      }
+     },
+     "delta": {
+      "S": [
+       86,
+       59,
+       114
+      ],
+      "Q113": [
+       -10,
+       -22,
+       1
+      ],
+      "Q114": [
+       147,
+       110,
+       188
+      ],
+      "uzlasi": [
+       62,
+       36,
+       88
+      ],
+      "rastgele": [
+       1,
+       0,
+       3
+      ],
+      "provasiz": [
+       0,
+       -4,
+       4
+      ],
+      "donuk": [
+       -1,
+       -5,
+       3
+      ]
+     }
+    },
+    "seyrek": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1438,
+       "full": 1417,
+       "end": 1478,
+       "hits": 252729,
+       "costly": 61112,
+       "cheap": 191617,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3401,
+       "harmed": 114,
+       "fixed": 3287,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1523,
+       "hb": 37,
+       "both": 1510,
+       "full": 1461,
+       "end": 1523,
+       "hits": 259856,
+       "costly": 62652,
+       "cheap": 197204,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4874,
+       "harmed": 820,
+       "fixed": 4054,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1533,
+       "ha": 181,
+       "b": 1517,
+       "hb": 538,
+       "both": 1497,
+       "full": 839,
+       "end": 1516,
+       "hits": 272537,
+       "costly": 65732,
+       "cheap": 206805,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 11299,
+       "harmed": 4038,
+       "fixed": 7261,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 1,
+       "b": 1499,
+       "hb": 8,
+       "both": 1446,
+       "full": 1436,
+       "end": 1483,
+       "hits": 252227,
+       "costly": 60991,
+       "cheap": 191236,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3264,
+       "harmed": 25,
+       "fixed": 3239,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1534,
+       "ha": 50,
+       "b": 1536,
+       "hb": 84,
+       "both": 1536,
+       "full": 1401,
+       "end": 1536,
+       "hits": 273006,
+       "costly": 65804,
+       "cheap": 207202,
+       "blank": 113,
+       "first": 1536,
+       "overwrite": 3659,
+       "harmed": 219,
+       "fixed": 3440,
+       "N": 1536,
+       "pass": false
+      },
+      "rastgele": {
+       "a": 1534,
+       "ha": 50,
+       "b": 1536,
+       "hb": 86,
+       "both": 1536,
+       "full": 1400,
+       "end": 1536,
+       "hits": 273098,
+       "costly": 65830,
+       "cheap": 207268,
+       "blank": 113,
+       "first": 1536,
+       "overwrite": 3667,
+       "harmed": 224,
+       "fixed": 3443,
+       "N": 1536,
+       "pass": false
+      },
+      "provasiz": {
+       "a": 1533,
+       "ha": 52,
+       "b": 1536,
+       "hb": 87,
+       "both": 1536,
+       "full": 1396,
+       "end": 1536,
+       "hits": 273125,
+       "costly": 65851,
+       "cheap": 207274,
+       "blank": 109,
+       "first": 1536,
+       "overwrite": 3667,
+       "harmed": 224,
+       "fixed": 3443,
+       "N": 1536,
+       "pass": false
+      },
+      "donuk": {
+       "a": 1533,
+       "ha": 50,
+       "b": 1536,
+       "hb": 86,
+       "both": 1536,
+       "full": 1399,
+       "end": 1536,
+       "hits": 273220,
+       "costly": 65863,
+       "cheap": 207357,
+       "blank": 109,
+       "first": 1536,
+       "overwrite": 3667,
+       "harmed": 224,
+       "fixed": 3443,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -16,
+       -49,
+       16
+      ],
+      "Q113": [
+       -60,
+       -92,
+       -29
+      ],
+      "Q114": [
+       562,
+       517,
+       604
+      ],
+      "uzlasi": [
+       -35,
+       -68,
+       -2
+      ],
+      "rastgele": [
+       1,
+       -5,
+       7
+      ],
+      "provasiz": [
+       5,
+       1,
+       9
+      ],
+      "donuk": [
+       2,
+       -5,
+       8
+      ]
+     }
+    },
+    "rol": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1438,
+       "full": 1417,
+       "end": 1478,
+       "hits": 252729,
+       "costly": 61112,
+       "cheap": 191617,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3401,
+       "harmed": 114,
+       "fixed": 3287,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1514,
+       "hb": 35,
+       "both": 1509,
+       "full": 1461,
+       "end": 1531,
+       "hits": 265951,
+       "costly": 64106,
+       "cheap": 201845,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4800,
+       "harmed": 778,
+       "fixed": 4022,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1534,
+       "ha": 233,
+       "b": 1515,
+       "hb": 486,
+       "both": 1509,
+       "full": 824,
+       "end": 1530,
+       "hits": 272869,
+       "costly": 65865,
+       "cheap": 207004,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 10009,
+       "harmed": 3379,
+       "fixed": 6630,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 1,
+       "b": 1498,
+       "hb": 7,
+       "both": 1445,
+       "full": 1436,
+       "end": 1483,
+       "hits": 252365,
+       "costly": 61049,
+       "cheap": 191316,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3258,
+       "harmed": 23,
+       "fixed": 3235,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1534,
+       "ha": 81,
+       "b": 1536,
+       "hb": 64,
+       "both": 1534,
+       "full": 1389,
+       "end": 1534,
+       "hits": 273643,
+       "costly": 65994,
+       "cheap": 207649,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 3691,
+       "harmed": 230,
+       "fixed": 3461,
+       "N": 1536,
+       "pass": false
+      },
+      "rastgele": {
+       "a": 1534,
+       "ha": 81,
+       "b": 1536,
+       "hb": 64,
+       "both": 1534,
+       "full": 1389,
+       "end": 1534,
+       "hits": 273721,
+       "costly": 66025,
+       "cheap": 207696,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 3693,
+       "harmed": 232,
+       "fixed": 3461,
+       "N": 1536,
+       "pass": false
+      },
+      "provasiz": {
+       "a": 1534,
+       "ha": 77,
+       "b": 1536,
+       "hb": 68,
+       "both": 1534,
+       "full": 1389,
+       "end": 1534,
+       "hits": 273850,
+       "costly": 66036,
+       "cheap": 207814,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 3695,
+       "harmed": 233,
+       "fixed": 3462,
+       "N": 1536,
+       "pass": false
+      },
+      "donuk": {
+       "a": 1534,
+       "ha": 81,
+       "b": 1536,
+       "hb": 68,
+       "both": 1534,
+       "full": 1385,
+       "end": 1534,
+       "hits": 273897,
+       "costly": 66045,
+       "cheap": 207852,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 3701,
+       "harmed": 236,
+       "fixed": 3465,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -28,
+       -63,
+       7
+      ],
+      "Q113": [
+       -72,
+       -107,
+       -37
+      ],
+      "Q114": [
+       565,
+       502,
+       631
+      ],
+      "uzlasi": [
+       -47,
+       -81,
+       -12
+      ],
+      "rastgele": [
+       0,
+       -3,
+       3
+      ],
+      "provasiz": [
+       0,
+       -7,
+       7
+      ],
+      "donuk": [
+       4,
+       -6,
+       13
+      ]
+     }
+    },
+    "kopya": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1438,
+       "full": 1417,
+       "end": 1478,
+       "hits": 252729,
+       "costly": 61112,
+       "cheap": 191617,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3401,
+       "harmed": 114,
+       "fixed": 3287,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 68,
+       "both": 1461,
+       "full": 1384,
+       "end": 1502,
+       "hits": 258476,
+       "costly": 62329,
+       "cheap": 196147,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 5357,
+       "harmed": 1086,
+       "fixed": 4271,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1530,
+       "ha": 508,
+       "b": 1520,
+       "hb": 465,
+       "both": 1508,
+       "full": 731,
+       "end": 1524,
+       "hits": 270832,
+       "costly": 65415,
+       "cheap": 205417,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 10509,
+       "harmed": 3656,
+       "fixed": 6853,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1441,
+       "full": 1423,
+       "end": 1482,
+       "hits": 252996,
+       "costly": 61186,
+       "cheap": 191810,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3313,
+       "harmed": 61,
+       "fixed": 3252,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1524,
+       "ha": 243,
+       "b": 1533,
+       "hb": 41,
+       "both": 1530,
+       "full": 1245,
+       "end": 1533,
+       "hits": 268913,
+       "costly": 65035,
+       "cheap": 203878,
+       "blank": 109,
+       "first": 1536,
+       "overwrite": 4037,
+       "harmed": 488,
+       "fixed": 3549,
+       "N": 1536,
+       "pass": false
+      },
+      "rastgele": {
+       "a": 1523,
+       "ha": 255,
+       "b": 1533,
+       "hb": 45,
+       "both": 1532,
+       "full": 1232,
+       "end": 1535,
+       "hits": 269173,
+       "costly": 65097,
+       "cheap": 204076,
+       "blank": 109,
+       "first": 1536,
+       "overwrite": 4069,
+       "harmed": 507,
+       "fixed": 3562,
+       "N": 1536,
+       "pass": false
+      },
+      "provasiz": {
+       "a": 1523,
+       "ha": 262,
+       "b": 1531,
+       "hb": 43,
+       "both": 1530,
+       "full": 1226,
+       "end": 1535,
+       "hits": 269191,
+       "costly": 65096,
+       "cheap": 204095,
+       "blank": 105,
+       "first": 1536,
+       "overwrite": 4069,
+       "harmed": 512,
+       "fixed": 3557,
+       "N": 1536,
+       "pass": false
+      },
+      "donuk": {
+       "a": 1522,
+       "ha": 266,
+       "b": 1532,
+       "hb": 43,
+       "both": 1531,
+       "full": 1222,
+       "end": 1535,
+       "hits": 269112,
+       "costly": 65144,
+       "cheap": 203968,
+       "blank": 105,
+       "first": 1536,
+       "overwrite": 4053,
+       "harmed": 514,
+       "fixed": 3539,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -172,
+       -224,
+       -120
+      ],
+      "Q113": [
+       -139,
+       -181,
+       -98
+      ],
+      "Q114": [
+       514,
+       472,
+       553
+      ],
+      "uzlasi": [
+       -178,
+       -232,
+       -125
+      ],
+      "rastgele": [
+       13,
+       2,
+       25
+      ],
+      "provasiz": [
+       19,
+       6,
+       35
+      ],
+      "donuk": [
+       23,
+       9,
+       40
+      ]
+     }
+    },
+    "aldatici": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 8,
+       "both": 1438,
+       "full": 1417,
+       "end": 1478,
+       "hits": 252729,
+       "costly": 61112,
+       "cheap": 191617,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3401,
+       "harmed": 114,
+       "fixed": 3287,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 1495,
+       "hb": 9,
+       "both": 1435,
+       "full": 1413,
+       "end": 1475,
+       "hits": 253723,
+       "costly": 61337,
+       "cheap": 192386,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4018,
+       "harmed": 426,
+       "fixed": 3592,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1533,
+       "ha": 405,
+       "b": 1512,
+       "hb": 759,
+       "both": 1476,
+       "full": 529,
+       "end": 1500,
+       "hits": 269407,
+       "costly": 64906,
+       "cheap": 204501,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 14483,
+       "harmed": 5685,
+       "fixed": 8798,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 1,
+       "b": 1497,
+       "hb": 10,
+       "both": 1442,
+       "full": 1430,
+       "end": 1480,
+       "hits": 252182,
+       "costly": 61026,
+       "cheap": 191156,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3275,
+       "harmed": 40,
+       "fixed": 3235,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1531,
+       "ha": 201,
+       "b": 1534,
+       "hb": 50,
+       "both": 1527,
+       "full": 1280,
+       "end": 1529,
+       "hits": 269867,
+       "costly": 65075,
+       "cheap": 204792,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 4020,
+       "harmed": 512,
+       "fixed": 3508,
+       "N": 1536,
+       "pass": false
+      },
+      "rastgele": {
+       "a": 1531,
+       "ha": 201,
+       "b": 1534,
+       "hb": 52,
+       "both": 1526,
+       "full": 1277,
+       "end": 1528,
+       "hits": 269944,
+       "costly": 65087,
+       "cheap": 204857,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 4041,
+       "harmed": 519,
+       "fixed": 3522,
+       "N": 1536,
+       "pass": false
+      },
+      "provasiz": {
+       "a": 1531,
+       "ha": 203,
+       "b": 1534,
+       "hb": 52,
+       "both": 1526,
+       "full": 1277,
+       "end": 1528,
+       "hits": 270081,
+       "costly": 65111,
+       "cheap": 204970,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 4049,
+       "harmed": 522,
+       "fixed": 3527,
+       "N": 1536,
+       "pass": false
+      },
+      "donuk": {
+       "a": 1531,
+       "ha": 204,
+       "b": 1534,
+       "hb": 53,
+       "both": 1527,
+       "full": 1276,
+       "end": 1529,
+       "hits": 270182,
+       "costly": 65152,
+       "cheap": 205030,
+       "blank": 96,
+       "first": 1536,
+       "overwrite": 4044,
+       "harmed": 522,
+       "fixed": 3522,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -137,
+       -182,
+       -92
+      ],
+      "Q113": [
+       -133,
+       -178,
+       -89
+      ],
+      "Q114": [
+       751,
+       709,
+       789
+      ],
+      "uzlasi": [
+       -150,
+       -197,
+       -102
+      ],
+      "rastgele": [
+       3,
+       0,
+       6
+      ],
+      "provasiz": [
+       3,
+       -4,
+       11
+      ],
+      "donuk": [
+       4,
+       -4,
+       13
+      ]
+     }
+    },
+    "hepsi": {
+     "arms": {
+      "S": {
+       "a": 7660,
+       "ha": 45,
+       "b": 7475,
+       "hb": 40,
+       "both": 7190,
+       "full": 7085,
+       "end": 7390,
+       "hits": 1263645,
+       "costly": 305560,
+       "cheap": 958085,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 17005,
+       "harmed": 570,
+       "fixed": 16435,
+       "N": 7680,
+       "passed": 5
+      },
+      "Q113": {
+       "a": 7660,
+       "ha": 43,
+       "b": 7559,
+       "hb": 157,
+       "both": 7447,
+       "full": 7232,
+       "end": 7567,
+       "hits": 1315500,
+       "costly": 317232,
+       "cheap": 998268,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 22940,
+       "harmed": 3422,
+       "fixed": 19518,
+       "N": 7680,
+       "passed": 5
+      },
+      "Q114": {
+       "a": 7665,
+       "ha": 1357,
+       "b": 7599,
+       "hb": 2395,
+       "both": 7523,
+       "full": 4279,
+       "end": 7604,
+       "hits": 1363809,
+       "costly": 329006,
+       "cheap": 1034803,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 52985,
+       "harmed": 18467,
+       "fixed": 34518,
+       "N": 7680,
+       "passed": 0
+      },
+      "uzlasi": {
+       "a": 7675,
+       "ha": 12,
+       "b": 7489,
+       "hb": 38,
+       "both": 7221,
+       "full": 7166,
+       "end": 7411,
+       "hits": 1262853,
+       "costly": 305484,
+       "cheap": 957369,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 16350,
+       "harmed": 162,
+       "fixed": 16188,
+       "N": 7680,
+       "passed": 5
+      },
+      "celiski": {
+       "a": 7659,
+       "ha": 585,
+       "b": 7675,
+       "hb": 261,
+       "both": 7662,
+       "full": 6818,
+       "end": 7667,
+       "hits": 1362996,
+       "costly": 328787,
+       "cheap": 1034209,
+       "blank": 510,
+       "first": 7680,
+       "overwrite": 18751,
+       "harmed": 1489,
+       "fixed": 17262,
+       "N": 7680,
+       "passed": 1
+      },
+      "rastgele": {
+       "a": 7658,
+       "ha": 597,
+       "b": 7675,
+       "hb": 270,
+       "both": 7663,
+       "full": 6800,
+       "end": 7668,
+       "hits": 1363531,
+       "costly": 328922,
+       "cheap": 1034609,
+       "blank": 510,
+       "first": 7680,
+       "overwrite": 18816,
+       "harmed": 1523,
+       "fixed": 17293,
+       "N": 7680,
+       "passed": 1
+      },
+      "provasiz": {
+       "a": 7657,
+       "ha": 603,
+       "b": 7673,
+       "hb": 273,
+       "both": 7661,
+       "full": 6791,
+       "end": 7668,
+       "hits": 1363855,
+       "costly": 328981,
+       "cheap": 1034874,
+       "blank": 502,
+       "first": 7680,
+       "overwrite": 18824,
+       "harmed": 1531,
+       "fixed": 17293,
+       "N": 7680,
+       "passed": 1
+      },
+      "donuk": {
+       "a": 7656,
+       "ha": 610,
+       "b": 7674,
+       "hb": 272,
+       "both": 7663,
+       "full": 6786,
+       "end": 7669,
+       "hits": 1364055,
+       "costly": 329095,
+       "cheap": 1034960,
+       "blank": 502,
+       "first": 7680,
+       "overwrite": 18809,
+       "harmed": 1536,
+       "fixed": 17273,
+       "N": 7680,
+       "passed": 1
+      }
+     },
+     "delta": {
+      "S": [
+       -267,
+       -426,
+       -99
+      ],
+      "Q113": [
+       -414,
+       -545,
+       -278
+      ],
+      "Q114": [
+       2539,
+       2387,
+       2695
+      ],
+      "uzlasi": [
+       -348,
+       -513,
+       -174
+      ],
+      "rastgele": [
+       18,
+       4,
+       35
+      ],
+      "provasiz": [
+       27,
+       6,
+       48
+      ],
+      "donuk": [
+       32,
+       5,
+       62
+      ]
+     }
+    }
+   },
+   "online": {
+    "celiski": {
+     "seen": 366290,
+     "replayed": 78025,
+     "changed": 120,
+     "movement": 0.0463144
+    },
+    "rastgele": {
+     "seen": 366290,
+     "replayed": 78025,
+     "changed": 120,
+     "movement": 0.0449857
+    },
+    "provasiz": {
+     "seen": 366290,
+     "replayed": 0,
+     "changed": 120,
+     "movement": 0.0227114
+    },
+    "donuk": {
+     "seen": 366290,
+     "replayed": 0,
+     "changed": 0,
+     "movement": 0.0
+    }
+   }
+  },
+  "yok": {
+   "groups": {
+    "normal": {
+     "arms": {
+      "S": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1372,
+       "ha": 1369,
+       "b": 1506,
+       "hb": 1503,
+       "both": 1360,
+       "full": 0,
+       "end": 1390,
+       "hits": 232052,
+       "costly": 55827,
+       "cheap": 176225,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 46651,
+       "harmed": 21942,
+       "fixed": 24709,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1270,
+       "ha": 1247,
+       "b": 1510,
+       "hb": 1476,
+       "both": 1505,
+       "full": 3,
+       "end": 1531,
+       "hits": 215300,
+       "costly": 52121,
+       "cheap": 163179,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6616,
+       "harmed": 3190,
+       "fixed": 3426,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       3,
+       0,
+       7
+      ],
+      "Q113": [
+       3,
+       0,
+       7
+      ],
+      "Q114": [
+       3,
+       0,
+       7
+      ],
+      "uzlasi": [
+       3,
+       0,
+       7
+      ]
+     }
+    },
+    "seyrek": {
+     "arms": {
+      "S": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1372,
+       "ha": 1366,
+       "b": 1502,
+       "hb": 1498,
+       "both": 1355,
+       "full": 0,
+       "end": 1389,
+       "hits": 229152,
+       "costly": 55110,
+       "cheap": 174042,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 48126,
+       "harmed": 22679,
+       "fixed": 25447,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1183,
+       "ha": 1159,
+       "b": 1470,
+       "hb": 1404,
+       "both": 1459,
+       "full": 4,
+       "end": 1525,
+       "hits": 200243,
+       "costly": 48146,
+       "cheap": 152097,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6200,
+       "harmed": 2984,
+       "fixed": 3216,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       4,
+       1,
+       8
+      ],
+      "Q113": [
+       4,
+       1,
+       8
+      ],
+      "Q114": [
+       4,
+       1,
+       8
+      ],
+      "uzlasi": [
+       4,
+       1,
+       8
+      ]
+     }
+    },
+    "rol": {
+     "arms": {
+      "S": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1372,
+       "ha": 1369,
+       "b": 1498,
+       "hb": 1497,
+       "both": 1351,
+       "full": 0,
+       "end": 1389,
+       "hits": 229507,
+       "costly": 55251,
+       "cheap": 174256,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 48918,
+       "harmed": 23075,
+       "fixed": 25843,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1270,
+       "ha": 1247,
+       "b": 1504,
+       "hb": 1447,
+       "both": 1500,
+       "full": 4,
+       "end": 1532,
+       "hits": 209279,
+       "costly": 50489,
+       "cheap": 158790,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6579,
+       "harmed": 3162,
+       "fixed": 3417,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       4,
+       1,
+       8
+      ],
+      "Q113": [
+       4,
+       1,
+       8
+      ],
+      "Q114": [
+       4,
+       1,
+       8
+      ],
+      "uzlasi": [
+       4,
+       1,
+       8
+      ]
+     }
+    },
+    "kopya": {
+     "arms": {
+      "S": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1355,
+       "ha": 1355,
+       "b": 1344,
+       "hb": 1344,
+       "both": 1188,
+       "full": 0,
+       "end": 1368,
+       "hits": 222211,
+       "costly": 53419,
+       "cheap": 168792,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 66629,
+       "harmed": 32126,
+       "fixed": 34503,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 878,
+       "ha": 852,
+       "b": 1475,
+       "hb": 1457,
+       "both": 1459,
+       "full": 0,
+       "end": 1520,
+       "hits": 189129,
+       "costly": 45568,
+       "cheap": 143561,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 7765,
+       "harmed": 2773,
+       "fixed": 4992,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       0,
+       0,
+       0
+      ],
+      "Q113": [
+       0,
+       0,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "aldatici": {
+     "arms": {
+      "S": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1372,
+       "ha": 1369,
+       "b": 1434,
+       "hb": 1434,
+       "both": 1287,
+       "full": 0,
+       "end": 1383,
+       "hits": 224985,
+       "costly": 54063,
+       "cheap": 170922,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 52462,
+       "harmed": 24912,
+       "fixed": 27550,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1337,
+       "ha": 0,
+       "b": 199,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1337,
+       "hits": 183872,
+       "costly": 44288,
+       "cheap": 139584,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1270,
+       "ha": 1247,
+       "b": 1468,
+       "hb": 1280,
+       "both": 1322,
+       "full": 3,
+       "end": 1390,
+       "hits": 203047,
+       "costly": 49129,
+       "cheap": 153918,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 7511,
+       "harmed": 3020,
+       "fixed": 4491,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       3,
+       0,
+       6
+      ],
+      "Q113": [
+       3,
+       0,
+       6
+      ],
+      "Q114": [
+       3,
+       0,
+       6
+      ],
+      "uzlasi": [
+       3,
+       0,
+       6
+      ]
+     }
+    },
+    "hepsi": {
+     "arms": {
+      "S": {
+       "a": 6685,
+       "ha": 0,
+       "b": 995,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 6685,
+       "hits": 919360,
+       "costly": 221440,
+       "cheap": 697920,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q113": {
+       "a": 6685,
+       "ha": 0,
+       "b": 995,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 6685,
+       "hits": 919360,
+       "costly": 221440,
+       "cheap": 697920,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q114": {
+       "a": 6843,
+       "ha": 6828,
+       "b": 7284,
+       "hb": 7276,
+       "both": 6541,
+       "full": 0,
+       "end": 6919,
+       "hits": 1137907,
+       "costly": 273670,
+       "cheap": 864237,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 262786,
+       "harmed": 124734,
+       "fixed": 138052,
+       "N": 7680,
+       "passed": 0
+      },
+      "uzlasi": {
+       "a": 6685,
+       "ha": 0,
+       "b": 995,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 6685,
+       "hits": 919360,
+       "costly": 221440,
+       "cheap": 697920,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 7680,
+       "passed": 0
+      },
+      "celiski": {
+       "a": 5871,
+       "ha": 5752,
+       "b": 7427,
+       "hb": 7064,
+       "both": 7245,
+       "full": 14,
+       "end": 7498,
+       "hits": 1016998,
+       "costly": 245453,
+       "cheap": 771545,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 34671,
+       "harmed": 15129,
+       "fixed": 19542,
+       "N": 7680,
+       "passed": 0
+      }
+     },
+     "delta": {
+      "S": [
+       14,
+       5,
+       25
+      ],
+      "Q113": [
+       14,
+       5,
+       25
+      ],
+      "Q114": [
+       14,
+       5,
+       25
+      ],
+      "uzlasi": [
+       14,
+       5,
+       25
+      ]
+     }
+    }
+   },
+   "online": {
+    "celiski": {
+     "seen": 0,
+     "replayed": 0,
+     "changed": 0,
+     "movement": 0.0
+    }
+   }
+  },
+  "ters": {
+   "groups": {
+    "normal": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 58,
+       "hits": 165081,
+       "costly": 39460,
+       "cheap": 125621,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1899,
+       "harmed": 1591,
+       "fixed": 308,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 58,
+       "hits": 165233,
+       "costly": 39517,
+       "cheap": 125716,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 2157,
+       "harmed": 1719,
+       "fixed": 438,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 12,
+       "hb": 12,
+       "both": 0,
+       "full": 0,
+       "end": 46,
+       "hits": 169309,
+       "costly": 40536,
+       "cheap": 128773,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 7703,
+       "harmed": 4481,
+       "fixed": 3222,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 0,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 58,
+       "hits": 166113,
+       "costly": 39737,
+       "cheap": 126376,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1779,
+       "harmed": 1520,
+       "fixed": 259,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 2,
+       "b": 317,
+       "hb": 286,
+       "both": 4,
+       "full": 0,
+       "end": 10,
+       "hits": 185758,
+       "costly": 44389,
+       "cheap": 141369,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4301,
+       "harmed": 2789,
+       "fixed": 1512,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       0,
+       0,
+       0
+      ],
+      "Q113": [
+       0,
+       0,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "seyrek": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 58,
+       "hits": 165081,
+       "costly": 39460,
+       "cheap": 125621,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1899,
+       "harmed": 1591,
+       "fixed": 308,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 66,
+       "hits": 161753,
+       "costly": 38693,
+       "cheap": 123060,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4969,
+       "harmed": 3121,
+       "fixed": 1848,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 11,
+       "b": 78,
+       "hb": 78,
+       "both": 5,
+       "full": 0,
+       "end": 81,
+       "hits": 176372,
+       "costly": 42402,
+       "cheap": 133970,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 8918,
+       "harmed": 5073,
+       "fixed": 3845,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 1,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 62,
+       "hits": 166679,
+       "costly": 39827,
+       "cheap": 126852,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1761,
+       "harmed": 1509,
+       "fixed": 252,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 4,
+       "b": 655,
+       "hb": 590,
+       "both": 12,
+       "full": 1,
+       "end": 28,
+       "hits": 185288,
+       "costly": 44642,
+       "cheap": 140646,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4301,
+       "harmed": 2762,
+       "fixed": 1539,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       1,
+       0,
+       3
+      ],
+      "Q113": [
+       1,
+       0,
+       3
+      ],
+      "Q114": [
+       1,
+       0,
+       3
+      ],
+      "uzlasi": [
+       1,
+       0,
+       3
+      ]
+     }
+    },
+    "rol": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 58,
+       "hits": 165081,
+       "costly": 39460,
+       "cheap": 125621,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1899,
+       "harmed": 1591,
+       "fixed": 308,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 58,
+       "hits": 165057,
+       "costly": 39474,
+       "cheap": 125583,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 2121,
+       "harmed": 1701,
+       "fixed": 420,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 122,
+       "hb": 122,
+       "both": 2,
+       "full": 0,
+       "end": 49,
+       "hits": 172420,
+       "costly": 41332,
+       "cheap": 131088,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 8574,
+       "harmed": 4912,
+       "fixed": 3662,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 0,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 58,
+       "hits": 166026,
+       "costly": 39733,
+       "cheap": 126293,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1765,
+       "harmed": 1513,
+       "fixed": 252,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 2,
+       "b": 706,
+       "hb": 654,
+       "both": 5,
+       "full": 0,
+       "end": 12,
+       "hits": 179919,
+       "costly": 43491,
+       "cheap": 136428,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3933,
+       "harmed": 2589,
+       "fixed": 1344,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       0,
+       0,
+       0
+      ],
+      "Q113": [
+       0,
+       0,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "kopya": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 58,
+       "hits": 165081,
+       "costly": 39460,
+       "cheap": 125621,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1899,
+       "harmed": 1591,
+       "fixed": 308,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 58,
+       "hits": 165081,
+       "costly": 39460,
+       "cheap": 125621,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1899,
+       "harmed": 1591,
+       "fixed": 308,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1532,
+       "ha": 243,
+       "b": 31,
+       "hb": 30,
+       "both": 7,
+       "full": 0,
+       "end": 91,
+       "hits": 166209,
+       "costly": 39838,
+       "cheap": 126371,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6470,
+       "harmed": 3832,
+       "fixed": 2638,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 9,
+       "b": 4,
+       "hb": 2,
+       "both": 0,
+       "full": 0,
+       "end": 68,
+       "hits": 166039,
+       "costly": 39730,
+       "cheap": 126309,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1787,
+       "harmed": 1523,
+       "fixed": 264,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1532,
+       "ha": 110,
+       "b": 62,
+       "hb": 59,
+       "both": 3,
+       "full": 1,
+       "end": 25,
+       "hits": 162690,
+       "costly": 39108,
+       "cheap": 123582,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 2340,
+       "harmed": 1794,
+       "fixed": 546,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       1,
+       0,
+       3
+      ],
+      "Q113": [
+       1,
+       0,
+       3
+      ],
+      "Q114": [
+       1,
+       0,
+       3
+      ],
+      "uzlasi": [
+       1,
+       0,
+       3
+      ]
+     }
+    },
+    "aldatici": {
+     "arms": {
+      "S": {
+       "a": 1532,
+       "ha": 9,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 58,
+       "hits": 165081,
+       "costly": 39460,
+       "cheap": 125621,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1899,
+       "harmed": 1591,
+       "fixed": 308,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 9,
+       "b": 4,
+       "hb": 3,
+       "both": 0,
+       "full": 0,
+       "end": 35,
+       "hits": 160324,
+       "costly": 38431,
+       "cheap": 121893,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3728,
+       "harmed": 2516,
+       "fixed": 1212,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 75,
+       "hb": 75,
+       "both": 15,
+       "full": 0,
+       "end": 286,
+       "hits": 173210,
+       "costly": 41574,
+       "cheap": 131636,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 8079,
+       "harmed": 4425,
+       "fixed": 3654,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 0,
+       "b": 0,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 97,
+       "hits": 168167,
+       "costly": 40185,
+       "cheap": 127982,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1678,
+       "harmed": 1450,
+       "fixed": 228,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 2,
+       "b": 79,
+       "hb": 79,
+       "both": 5,
+       "full": 0,
+       "end": 87,
+       "hits": 166569,
+       "costly": 39851,
+       "cheap": 126718,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 2716,
+       "harmed": 1741,
+       "fixed": 975,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       0,
+       0,
+       0
+      ],
+      "Q113": [
+       0,
+       0,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "hepsi": {
+     "arms": {
+      "S": {
+       "a": 7660,
+       "ha": 45,
+       "b": 20,
+       "hb": 15,
+       "both": 0,
+       "full": 0,
+       "end": 290,
+       "hits": 825405,
+       "costly": 197300,
+       "cheap": 628105,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 9495,
+       "harmed": 7955,
+       "fixed": 1540,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q113": {
+       "a": 7660,
+       "ha": 45,
+       "b": 20,
+       "hb": 15,
+       "both": 0,
+       "full": 0,
+       "end": 275,
+       "hits": 817448,
+       "costly": 195575,
+       "cheap": 621873,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 14874,
+       "harmed": 10648,
+       "fixed": 4226,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q114": {
+       "a": 7676,
+       "ha": 263,
+       "b": 318,
+       "hb": 317,
+       "both": 29,
+       "full": 0,
+       "end": 553,
+       "hits": 857520,
+       "costly": 205682,
+       "cheap": 651838,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 39744,
+       "harmed": 22723,
+       "fixed": 17021,
+       "N": 7680,
+       "passed": 0
+      },
+      "uzlasi": {
+       "a": 7679,
+       "ha": 10,
+       "b": 16,
+       "hb": 11,
+       "both": 0,
+       "full": 0,
+       "end": 343,
+       "hits": 833024,
+       "costly": 199212,
+       "cheap": 633812,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 8770,
+       "harmed": 7515,
+       "fixed": 1255,
+       "N": 7680,
+       "passed": 0
+      },
+      "celiski": {
+       "a": 7676,
+       "ha": 120,
+       "b": 1819,
+       "hb": 1668,
+       "both": 29,
+       "full": 2,
+       "end": 162,
+       "hits": 880224,
+       "costly": 211481,
+       "cheap": 668743,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 17591,
+       "harmed": 11675,
+       "fixed": 5916,
+       "N": 7680,
+       "passed": 0
+      }
+     },
+     "delta": {
+      "S": [
+       2,
+       0,
+       5
+      ],
+      "Q113": [
+       2,
+       0,
+       5
+      ],
+      "Q114": [
+       2,
+       0,
+       5
+      ],
+      "uzlasi": [
+       2,
+       0,
+       5
+      ]
+     }
+    }
+   },
+   "online": {
+    "celiski": {
+     "seen": 366290,
+     "replayed": 61440,
+     "changed": 120,
+     "movement": 0.1468876
+    }
+   }
+  },
+  "ortak": {
+   "groups": {
+    "normal": {
+     "arms": {
+      "S": {
+       "a": 1517,
+       "ha": 1038,
+       "b": 1490,
+       "hb": 1036,
+       "both": 1433,
+       "full": 126,
+       "end": 1476,
+       "hits": 217984,
+       "costly": 52389,
+       "cheap": 165595,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6779,
+       "harmed": 2528,
+       "fixed": 4251,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1523,
+       "ha": 1044,
+       "b": 1529,
+       "hb": 1067,
+       "both": 1524,
+       "full": 136,
+       "end": 1531,
+       "hits": 258595,
+       "costly": 62074,
+       "cheap": 196521,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 17980,
+       "harmed": 7443,
+       "fixed": 10537,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1535,
+       "ha": 1535,
+       "b": 1473,
+       "hb": 1473,
+       "both": 1354,
+       "full": 0,
+       "end": 1413,
+       "hits": 229734,
+       "costly": 55332,
+       "cheap": 174402,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 25436,
+       "harmed": 11286,
+       "fixed": 14150,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 1056,
+       "b": 1499,
+       "hb": 1045,
+       "both": 1450,
+       "full": 130,
+       "end": 1485,
+       "hits": 219270,
+       "costly": 52675,
+       "cheap": 166595,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6502,
+       "harmed": 2377,
+       "fixed": 4125,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 1532,
+       "b": 1535,
+       "hb": 1471,
+       "both": 1521,
+       "full": 0,
+       "end": 1522,
+       "hits": 224006,
+       "costly": 54251,
+       "cheap": 169755,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9543,
+       "harmed": 3179,
+       "fixed": 6364,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -126,
+       -146,
+       -106
+      ],
+      "Q113": [
+       -136,
+       -159,
+       -114
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -130,
+       -152,
+       -109
+      ]
+     }
+    },
+    "seyrek": {
+     "arms": {
+      "S": {
+       "a": 1517,
+       "ha": 1038,
+       "b": 1490,
+       "hb": 1036,
+       "both": 1433,
+       "full": 126,
+       "end": 1476,
+       "hits": 217984,
+       "costly": 52389,
+       "cheap": 165595,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6779,
+       "harmed": 2528,
+       "fixed": 4251,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1518,
+       "ha": 1039,
+       "b": 1519,
+       "hb": 1076,
+       "both": 1505,
+       "full": 130,
+       "end": 1522,
+       "hits": 244818,
+       "costly": 58691,
+       "cheap": 186127,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 18445,
+       "harmed": 7687,
+       "fixed": 10758,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1534,
+       "ha": 1534,
+       "b": 1389,
+       "hb": 1388,
+       "both": 1250,
+       "full": 0,
+       "end": 1389,
+       "hits": 226989,
+       "costly": 54639,
+       "cheap": 172350,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 27810,
+       "harmed": 12458,
+       "fixed": 15352,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 1056,
+       "b": 1495,
+       "hb": 1041,
+       "both": 1446,
+       "full": 129,
+       "end": 1485,
+       "hits": 219244,
+       "costly": 52738,
+       "cheap": 166506,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6522,
+       "harmed": 2387,
+       "fixed": 4135,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1534,
+       "ha": 1524,
+       "b": 1533,
+       "hb": 1441,
+       "both": 1507,
+       "full": 0,
+       "end": 1510,
+       "hits": 219401,
+       "costly": 52924,
+       "cheap": 166477,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9685,
+       "harmed": 3257,
+       "fixed": 6428,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -126,
+       -146,
+       -106
+      ],
+      "Q113": [
+       -130,
+       -153,
+       -108
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -129,
+       -150,
+       -108
+      ]
+     }
+    },
+    "rol": {
+     "arms": {
+      "S": {
+       "a": 1517,
+       "ha": 1038,
+       "b": 1490,
+       "hb": 1036,
+       "both": 1433,
+       "full": 126,
+       "end": 1476,
+       "hits": 217984,
+       "costly": 52389,
+       "cheap": 165595,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6779,
+       "harmed": 2528,
+       "fixed": 4251,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1523,
+       "ha": 1044,
+       "b": 1512,
+       "hb": 1078,
+       "both": 1506,
+       "full": 129,
+       "end": 1530,
+       "hits": 249870,
+       "costly": 60019,
+       "cheap": 189851,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 19233,
+       "harmed": 8070,
+       "fixed": 11163,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1535,
+       "ha": 1535,
+       "b": 1369,
+       "hb": 1369,
+       "both": 1270,
+       "full": 0,
+       "end": 1429,
+       "hits": 228390,
+       "costly": 54927,
+       "cheap": 173463,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 25958,
+       "harmed": 11498,
+       "fixed": 14460,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 1056,
+       "b": 1493,
+       "hb": 1039,
+       "both": 1444,
+       "full": 130,
+       "end": 1485,
+       "hits": 219123,
+       "costly": 52686,
+       "cheap": 166437,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6528,
+       "harmed": 2391,
+       "fixed": 4137,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 1532,
+       "b": 1525,
+       "hb": 1429,
+       "both": 1516,
+       "full": 0,
+       "end": 1527,
+       "hits": 221618,
+       "costly": 53495,
+       "cheap": 168123,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9554,
+       "harmed": 3182,
+       "fixed": 6372,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -126,
+       -146,
+       -106
+      ],
+      "Q113": [
+       -129,
+       -149,
+       -109
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -130,
+       -152,
+       -109
+      ]
+     }
+    },
+    "kopya": {
+     "arms": {
+      "S": {
+       "a": 1517,
+       "ha": 1038,
+       "b": 1490,
+       "hb": 1036,
+       "both": 1433,
+       "full": 126,
+       "end": 1476,
+       "hits": 217984,
+       "costly": 52389,
+       "cheap": 165595,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6779,
+       "harmed": 2528,
+       "fixed": 4251,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1517,
+       "ha": 1079,
+       "b": 1330,
+       "hb": 1271,
+       "both": 1291,
+       "full": 2,
+       "end": 1497,
+       "hits": 224343,
+       "costly": 53752,
+       "cheap": 170591,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 24626,
+       "harmed": 11261,
+       "fixed": 13365,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1508,
+       "ha": 1502,
+       "b": 1498,
+       "hb": 1498,
+       "both": 1344,
+       "full": 0,
+       "end": 1378,
+       "hits": 232949,
+       "costly": 55962,
+       "cheap": 176987,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 27131,
+       "harmed": 12137,
+       "fixed": 14994,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1530,
+       "ha": 1049,
+       "b": 1494,
+       "hb": 1033,
+       "both": 1444,
+       "full": 131,
+       "end": 1484,
+       "hits": 219882,
+       "costly": 52861,
+       "cheap": 167021,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6415,
+       "harmed": 2322,
+       "fixed": 4093,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1507,
+       "ha": 1487,
+       "b": 1520,
+       "hb": 1499,
+       "both": 1488,
+       "full": 0,
+       "end": 1503,
+       "hits": 213614,
+       "costly": 51430,
+       "cheap": 162184,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9484,
+       "harmed": 3374,
+       "fixed": 6110,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -126,
+       -146,
+       -106
+      ],
+      "Q113": [
+       -2,
+       -5,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -131,
+       -152,
+       -110
+      ]
+     }
+    },
+    "aldatici": {
+     "arms": {
+      "S": {
+       "a": 1517,
+       "ha": 1038,
+       "b": 1490,
+       "hb": 1036,
+       "both": 1433,
+       "full": 126,
+       "end": 1476,
+       "hits": 217984,
+       "costly": 52389,
+       "cheap": 165595,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6779,
+       "harmed": 2528,
+       "fixed": 4251,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1523,
+       "ha": 1044,
+       "b": 1322,
+       "hb": 1297,
+       "both": 1190,
+       "full": 8,
+       "end": 1385,
+       "hits": 217255,
+       "costly": 52227,
+       "cheap": 165028,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 28392,
+       "harmed": 13072,
+       "fixed": 15320,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1535,
+       "ha": 1535,
+       "b": 1503,
+       "hb": 1503,
+       "both": 1406,
+       "full": 0,
+       "end": 1437,
+       "hits": 234565,
+       "costly": 56529,
+       "cheap": 178036,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 21624,
+       "harmed": 9340,
+       "fixed": 12284,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 1056,
+       "b": 1493,
+       "hb": 1033,
+       "both": 1441,
+       "full": 130,
+       "end": 1482,
+       "hits": 220026,
+       "costly": 52950,
+       "cheap": 167076,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6439,
+       "harmed": 2331,
+       "fixed": 4108,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 1532,
+       "b": 1520,
+       "hb": 1505,
+       "both": 1451,
+       "full": 0,
+       "end": 1467,
+       "hits": 211820,
+       "costly": 51394,
+       "cheap": 160426,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9182,
+       "harmed": 3254,
+       "fixed": 5928,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -126,
+       -146,
+       -106
+      ],
+      "Q113": [
+       -8,
+       -14,
+       -3
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -130,
+       -151,
+       -109
+      ]
+     }
+    },
+    "hepsi": {
+     "arms": {
+      "S": {
+       "a": 7585,
+       "ha": 5190,
+       "b": 7450,
+       "hb": 5180,
+       "both": 7165,
+       "full": 630,
+       "end": 7380,
+       "hits": 1089920,
+       "costly": 261945,
+       "cheap": 827975,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 33895,
+       "harmed": 12640,
+       "fixed": 21255,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q113": {
+       "a": 7604,
+       "ha": 5250,
+       "b": 7212,
+       "hb": 5789,
+       "both": 7016,
+       "full": 405,
+       "end": 7465,
+       "hits": 1194881,
+       "costly": 286763,
+       "cheap": 908118,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 108676,
+       "harmed": 47533,
+       "fixed": 61143,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q114": {
+       "a": 7647,
+       "ha": 7641,
+       "b": 7232,
+       "hb": 7231,
+       "both": 6624,
+       "full": 0,
+       "end": 7046,
+       "hits": 1152627,
+       "costly": 277389,
+       "cheap": 875238,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 127959,
+       "harmed": 56719,
+       "fixed": 71240,
+       "N": 7680,
+       "passed": 0
+      },
+      "uzlasi": {
+       "a": 7674,
+       "ha": 5273,
+       "b": 7474,
+       "hb": 5191,
+       "both": 7225,
+       "full": 650,
+       "end": 7421,
+       "hits": 1097545,
+       "costly": 263910,
+       "cheap": 833635,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 32406,
+       "harmed": 11808,
+       "fixed": 20598,
+       "N": 7680,
+       "passed": 0
+      },
+      "celiski": {
+       "a": 7649,
+       "ha": 7607,
+       "b": 7633,
+       "hb": 7345,
+       "both": 7483,
+       "full": 0,
+       "end": 7529,
+       "hits": 1090459,
+       "costly": 263494,
+       "cheap": 826965,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 47448,
+       "harmed": 16246,
+       "fixed": 31202,
+       "N": 7680,
+       "passed": 0
+      }
+     },
+     "delta": {
+      "S": [
+       -630,
+       -730,
+       -530
+      ],
+      "Q113": [
+       -405,
+       -473,
+       -340
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -650,
+       -756,
+       -546
+      ]
+     }
+    }
+   },
+   "online": {
+    "celiski": {
+     "seen": 366290,
+     "replayed": 61440,
+     "changed": 120,
+     "movement": 0.2646236
+    }
+   }
+  }
+ },
+ "B": {
+  "standart": {
+   "groups": {
+    "normal": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1444,
+       "full": 1414,
+       "end": 1489,
+       "hits": 252356,
+       "costly": 65861,
+       "cheap": 186495,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3424,
+       "harmed": 127,
+       "fixed": 3297,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1530,
+       "ha": 13,
+       "b": 1534,
+       "hb": 12,
+       "both": 1531,
+       "full": 1500,
+       "end": 1533,
+       "hits": 276884,
+       "costly": 72145,
+       "cheap": 204739,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3960,
+       "harmed": 365,
+       "fixed": 3595,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1536,
+       "hb": 15,
+       "both": 1536,
+       "full": 1518,
+       "end": 1536,
+       "hits": 285120,
+       "costly": 74367,
+       "cheap": 210753,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6191,
+       "harmed": 1474,
+       "fixed": 4717,
+       "N": 1536,
+       "pass": true
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1497,
+       "hb": 0,
+       "both": 1454,
+       "full": 1452,
+       "end": 1493,
+       "hits": 253517,
+       "costly": 66207,
+       "cheap": 187310,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3208,
+       "harmed": 5,
+       "fixed": 3203,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1536,
+       "hb": 2,
+       "both": 1536,
+       "full": 1531,
+       "end": 1536,
+       "hits": 285698,
+       "costly": 74481,
+       "cheap": 211217,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3265,
+       "harmed": 11,
+       "fixed": 3254,
+       "N": 1536,
+       "pass": true
+      },
+      "rastgele": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1536,
+       "hb": 2,
+       "both": 1536,
+       "full": 1531,
+       "end": 1536,
+       "hits": 285673,
+       "costly": 74457,
+       "cheap": 211216,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3265,
+       "harmed": 11,
+       "fixed": 3254,
+       "N": 1536,
+       "pass": true
+      },
+      "provasiz": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1536,
+       "hb": 2,
+       "both": 1536,
+       "full": 1531,
+       "end": 1536,
+       "hits": 285654,
+       "costly": 74463,
+       "cheap": 211191,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3265,
+       "harmed": 11,
+       "fixed": 3254,
+       "N": 1536,
+       "pass": true
+      },
+      "donuk": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1536,
+       "hb": 2,
+       "both": 1536,
+       "full": 1531,
+       "end": 1536,
+       "hits": 285641,
+       "costly": 74461,
+       "cheap": 211180,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3265,
+       "harmed": 11,
+       "fixed": 3254,
+       "N": 1536,
+       "pass": true
+      }
+     },
+     "delta": {
+      "S": [
+       117,
+       93,
+       144
+      ],
+      "Q113": [
+       31,
+       21,
+       42
+      ],
+      "Q114": [
+       13,
+       6,
+       22
+      ],
+      "uzlasi": [
+       79,
+       59,
+       102
+      ],
+      "rastgele": [
+       0,
+       0,
+       0
+      ],
+      "provasiz": [
+       0,
+       0,
+       0
+      ],
+      "donuk": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "seyrek": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1444,
+       "full": 1414,
+       "end": 1489,
+       "hits": 252356,
+       "costly": 65861,
+       "cheap": 186495,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3424,
+       "harmed": 127,
+       "fixed": 3297,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1525,
+       "hb": 51,
+       "both": 1521,
+       "full": 1451,
+       "end": 1532,
+       "hits": 259236,
+       "costly": 67570,
+       "cheap": 191666,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4975,
+       "harmed": 874,
+       "fixed": 4101,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 7,
+       "b": 1532,
+       "hb": 118,
+       "both": 1530,
+       "full": 1407,
+       "end": 1534,
+       "hits": 281041,
+       "costly": 73221,
+       "cheap": 207820,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9763,
+       "harmed": 3261,
+       "fixed": 6502,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 1,
+       "b": 1493,
+       "hb": 4,
+       "both": 1450,
+       "full": 1445,
+       "end": 1493,
+       "hits": 253217,
+       "costly": 66096,
+       "cheap": 187121,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3234,
+       "harmed": 17,
+       "fixed": 3217,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1535,
+       "hb": 18,
+       "both": 1534,
+       "full": 1513,
+       "end": 1535,
+       "hits": 282621,
+       "costly": 73649,
+       "cheap": 208972,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3310,
+       "harmed": 34,
+       "fixed": 3276,
+       "N": 1536,
+       "pass": true
+      },
+      "rastgele": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1535,
+       "hb": 17,
+       "both": 1534,
+       "full": 1514,
+       "end": 1535,
+       "hits": 282633,
+       "costly": 73650,
+       "cheap": 208983,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3306,
+       "harmed": 32,
+       "fixed": 3274,
+       "N": 1536,
+       "pass": true
+      },
+      "provasiz": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1535,
+       "hb": 17,
+       "both": 1534,
+       "full": 1514,
+       "end": 1535,
+       "hits": 282638,
+       "costly": 73650,
+       "cheap": 208988,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3308,
+       "harmed": 33,
+       "fixed": 3275,
+       "N": 1536,
+       "pass": true
+      },
+      "donuk": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1535,
+       "hb": 17,
+       "both": 1534,
+       "full": 1514,
+       "end": 1535,
+       "hits": 282634,
+       "costly": 73649,
+       "cheap": 208985,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3308,
+       "harmed": 33,
+       "fixed": 3275,
+       "N": 1536,
+       "pass": true
+      }
+     },
+     "delta": {
+      "S": [
+       99,
+       72,
+       128
+      ],
+      "Q113": [
+       62,
+       45,
+       79
+      ],
+      "Q114": [
+       106,
+       79,
+       134
+      ],
+      "uzlasi": [
+       68,
+       44,
+       93
+      ],
+      "rastgele": [
+       -1,
+       -3,
+       0
+      ],
+      "provasiz": [
+       -1,
+       -3,
+       0
+      ],
+      "donuk": [
+       -1,
+       -3,
+       0
+      ]
+     }
+    },
+    "rol": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1444,
+       "full": 1414,
+       "end": 1489,
+       "hits": 252356,
+       "costly": 65861,
+       "cheap": 186495,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3424,
+       "harmed": 127,
+       "fixed": 3297,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1530,
+       "ha": 13,
+       "b": 1519,
+       "hb": 48,
+       "both": 1518,
+       "full": 1451,
+       "end": 1535,
+       "hits": 265396,
+       "costly": 69136,
+       "cheap": 196260,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4982,
+       "harmed": 875,
+       "fixed": 4107,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1530,
+       "hb": 138,
+       "both": 1530,
+       "full": 1390,
+       "end": 1536,
+       "hits": 282050,
+       "costly": 73477,
+       "cheap": 208573,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 8751,
+       "harmed": 2754,
+       "fixed": 5997,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1494,
+       "hb": 5,
+       "both": 1451,
+       "full": 1444,
+       "end": 1493,
+       "hits": 253324,
+       "costly": 66131,
+       "cheap": 187193,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3230,
+       "harmed": 16,
+       "fixed": 3214,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1534,
+       "hb": 23,
+       "both": 1534,
+       "full": 1508,
+       "end": 1536,
+       "hits": 284024,
+       "costly": 73930,
+       "cheap": 210094,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3315,
+       "harmed": 36,
+       "fixed": 3279,
+       "N": 1536,
+       "pass": true
+      },
+      "rastgele": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1535,
+       "hb": 23,
+       "both": 1535,
+       "full": 1509,
+       "end": 1536,
+       "hits": 284078,
+       "costly": 73951,
+       "cheap": 210127,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3313,
+       "harmed": 35,
+       "fixed": 3278,
+       "N": 1536,
+       "pass": true
+      },
+      "provasiz": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1534,
+       "hb": 23,
+       "both": 1534,
+       "full": 1508,
+       "end": 1536,
+       "hits": 284082,
+       "costly": 73961,
+       "cheap": 210121,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3317,
+       "harmed": 37,
+       "fixed": 3280,
+       "N": 1536,
+       "pass": true
+      },
+      "donuk": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1534,
+       "hb": 23,
+       "both": 1534,
+       "full": 1508,
+       "end": 1536,
+       "hits": 284068,
+       "costly": 73949,
+       "cheap": 210119,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3317,
+       "harmed": 37,
+       "fixed": 3280,
+       "N": 1536,
+       "pass": true
+      }
+     },
+     "delta": {
+      "S": [
+       94,
+       70,
+       120
+      ],
+      "Q113": [
+       57,
+       41,
+       74
+      ],
+      "Q114": [
+       118,
+       87,
+       154
+      ],
+      "uzlasi": [
+       64,
+       41,
+       89
+      ],
+      "rastgele": [
+       -1,
+       -3,
+       0
+      ],
+      "provasiz": [
+       0,
+       0,
+       0
+      ],
+      "donuk": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "kopya": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1444,
+       "full": 1414,
+       "end": 1489,
+       "hits": 252356,
+       "costly": 65861,
+       "cheap": 186495,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3424,
+       "harmed": 127,
+       "fixed": 3297,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1455,
+       "full": 1424,
+       "end": 1500,
+       "hits": 260056,
+       "costly": 67908,
+       "cheap": 192148,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 5899,
+       "harmed": 1359,
+       "fixed": 4540,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1531,
+       "ha": 187,
+       "b": 1527,
+       "hb": 294,
+       "both": 1520,
+       "full": 1146,
+       "end": 1529,
+       "hits": 275840,
+       "costly": 71984,
+       "cheap": 203856,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 7974,
+       "harmed": 2372,
+       "fixed": 5602,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1533,
+       "ha": 12,
+       "b": 1494,
+       "hb": 13,
+       "both": 1450,
+       "full": 1424,
+       "end": 1492,
+       "hits": 253046,
+       "costly": 66034,
+       "cheap": 187012,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3285,
+       "harmed": 47,
+       "fixed": 3238,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1532,
+       "ha": 89,
+       "b": 1531,
+       "hb": 24,
+       "both": 1527,
+       "full": 1420,
+       "end": 1532,
+       "hits": 275109,
+       "costly": 71731,
+       "cheap": 203378,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3569,
+       "harmed": 170,
+       "fixed": 3399,
+       "N": 1536,
+       "pass": false
+      },
+      "rastgele": {
+       "a": 1532,
+       "ha": 85,
+       "b": 1531,
+       "hb": 26,
+       "both": 1526,
+       "full": 1421,
+       "end": 1531,
+       "hits": 275485,
+       "costly": 71835,
+       "cheap": 203650,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3560,
+       "harmed": 166,
+       "fixed": 3394,
+       "N": 1536,
+       "pass": false
+      },
+      "provasiz": {
+       "a": 1532,
+       "ha": 85,
+       "b": 1531,
+       "hb": 24,
+       "both": 1526,
+       "full": 1423,
+       "end": 1531,
+       "hits": 275546,
+       "costly": 71875,
+       "cheap": 203671,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3558,
+       "harmed": 165,
+       "fixed": 3393,
+       "N": 1536,
+       "pass": false
+      },
+      "donuk": {
+       "a": 1532,
+       "ha": 77,
+       "b": 1531,
+       "hb": 22,
+       "both": 1526,
+       "full": 1433,
+       "end": 1531,
+       "hits": 275597,
+       "costly": 71871,
+       "cheap": 203726,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3540,
+       "harmed": 156,
+       "fixed": 3384,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       6,
+       -31,
+       41
+      ],
+      "Q113": [
+       -4,
+       -39,
+       28
+      ],
+      "Q114": [
+       274,
+       209,
+       350
+      ],
+      "uzlasi": [
+       -4,
+       -41,
+       31
+      ],
+      "rastgele": [
+       -1,
+       -7,
+       5
+      ],
+      "provasiz": [
+       -3,
+       -9,
+       2
+      ],
+      "donuk": [
+       -13,
+       -22,
+       -5
+      ]
+     }
+    },
+    "aldatici": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1444,
+       "full": 1414,
+       "end": 1489,
+       "hits": 252356,
+       "costly": 65861,
+       "cheap": 186495,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3424,
+       "harmed": 127,
+       "fixed": 3297,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1530,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1436,
+       "full": 1407,
+       "end": 1480,
+       "hits": 254281,
+       "costly": 66316,
+       "cheap": 187965,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4819,
+       "harmed": 824,
+       "fixed": 3995,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1518,
+       "hb": 646,
+       "both": 1448,
+       "full": 835,
+       "end": 1465,
+       "hits": 277355,
+       "costly": 72165,
+       "cheap": 205190,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 11690,
+       "harmed": 4299,
+       "fixed": 7391,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1494,
+       "hb": 13,
+       "both": 1451,
+       "full": 1437,
+       "end": 1493,
+       "hits": 253205,
+       "costly": 66107,
+       "cheap": 187098,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3248,
+       "harmed": 28,
+       "fixed": 3220,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1536,
+       "hb": 35,
+       "both": 1526,
+       "full": 1488,
+       "end": 1526,
+       "hits": 278764,
+       "costly": 72642,
+       "cheap": 206122,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3395,
+       "harmed": 94,
+       "fixed": 3301,
+       "N": 1536,
+       "pass": true
+      },
+      "rastgele": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1536,
+       "hb": 32,
+       "both": 1525,
+       "full": 1490,
+       "end": 1525,
+       "hits": 278689,
+       "costly": 72624,
+       "cheap": 206065,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3384,
+       "harmed": 89,
+       "fixed": 3295,
+       "N": 1536,
+       "pass": true
+      },
+      "provasiz": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1536,
+       "hb": 31,
+       "both": 1527,
+       "full": 1493,
+       "end": 1527,
+       "hits": 278745,
+       "costly": 72642,
+       "cheap": 206103,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3384,
+       "harmed": 89,
+       "fixed": 3295,
+       "N": 1536,
+       "pass": true
+      },
+      "donuk": {
+       "a": 1536,
+       "ha": 3,
+       "b": 1536,
+       "hb": 33,
+       "both": 1527,
+       "full": 1491,
+       "end": 1527,
+       "hits": 278725,
+       "costly": 72638,
+       "cheap": 206087,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3386,
+       "harmed": 90,
+       "fixed": 3296,
+       "N": 1536,
+       "pass": true
+      }
+     },
+     "delta": {
+      "S": [
+       74,
+       48,
+       101
+      ],
+      "Q113": [
+       81,
+       55,
+       106
+      ],
+      "Q114": [
+       653,
+       613,
+       695
+      ],
+      "uzlasi": [
+       51,
+       27,
+       76
+      ],
+      "rastgele": [
+       -2,
+       -6,
+       2
+      ],
+      "provasiz": [
+       -5,
+       -9,
+       -1
+      ],
+      "donuk": [
+       -3,
+       -7,
+       1
+      ]
+     }
+    },
+    "hepsi": {
+     "arms": {
+      "S": {
+       "a": 7645,
+       "ha": 65,
+       "b": 7450,
+       "hb": 60,
+       "both": 7220,
+       "full": 7070,
+       "end": 7445,
+       "hits": 1261780,
+       "costly": 329305,
+       "cheap": 932475,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 17120,
+       "harmed": 635,
+       "fixed": 16485,
+       "N": 7680,
+       "passed": 5
+      },
+      "Q113": {
+       "a": 7648,
+       "ha": 65,
+       "b": 7558,
+       "hb": 135,
+       "both": 7461,
+       "full": 7233,
+       "end": 7580,
+       "hits": 1315853,
+       "costly": 343075,
+       "cheap": 972778,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 24635,
+       "harmed": 4297,
+       "fixed": 20338,
+       "N": 7680,
+       "passed": 5
+      },
+      "Q114": {
+       "a": 7675,
+       "ha": 203,
+       "b": 7643,
+       "hb": 1211,
+       "both": 7564,
+       "full": 6296,
+       "end": 7600,
+       "hits": 1401406,
+       "costly": 365214,
+       "cheap": 1036192,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 44369,
+       "harmed": 14160,
+       "fixed": 30209,
+       "N": 7680,
+       "passed": 1
+      },
+      "uzlasi": {
+       "a": 7677,
+       "ha": 19,
+       "b": 7472,
+       "hb": 35,
+       "both": 7256,
+       "full": 7202,
+       "end": 7464,
+       "hits": 1266309,
+       "costly": 330575,
+       "cheap": 935734,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 16205,
+       "harmed": 113,
+       "fixed": 16092,
+       "N": 7680,
+       "passed": 5
+      },
+      "celiski": {
+       "a": 7676,
+       "ha": 101,
+       "b": 7672,
+       "hb": 102,
+       "both": 7657,
+       "full": 7460,
+       "end": 7665,
+       "hits": 1406216,
+       "costly": 366433,
+       "cheap": 1039783,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 16854,
+       "harmed": 345,
+       "fixed": 16509,
+       "N": 7680,
+       "passed": 4
+      },
+      "rastgele": {
+       "a": 7676,
+       "ha": 97,
+       "b": 7673,
+       "hb": 100,
+       "both": 7656,
+       "full": 7465,
+       "end": 7663,
+       "hits": 1406558,
+       "costly": 366517,
+       "cheap": 1040041,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 16828,
+       "harmed": 333,
+       "fixed": 16495,
+       "N": 7680,
+       "passed": 4
+      },
+      "provasiz": {
+       "a": 7676,
+       "ha": 97,
+       "b": 7672,
+       "hb": 97,
+       "both": 7657,
+       "full": 7469,
+       "end": 7665,
+       "hits": 1406665,
+       "costly": 366591,
+       "cheap": 1040074,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 16832,
+       "harmed": 335,
+       "fixed": 16497,
+       "N": 7680,
+       "passed": 4
+      },
+      "donuk": {
+       "a": 7676,
+       "ha": 89,
+       "b": 7672,
+       "hb": 97,
+       "both": 7657,
+       "full": 7477,
+       "end": 7665,
+       "hits": 1406665,
+       "costly": 366568,
+       "cheap": 1040097,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 16816,
+       "harmed": 327,
+       "fixed": 16489,
+       "N": 7680,
+       "passed": 4
+      }
+     },
+     "delta": {
+      "S": [
+       390,
+       265,
+       522
+      ],
+      "Q113": [
+       227,
+       152,
+       301
+      ],
+      "Q114": [
+       1164,
+       1074,
+       1262
+      ],
+      "uzlasi": [
+       258,
+       146,
+       380
+      ],
+      "rastgele": [
+       -5,
+       -16,
+       4
+      ],
+      "provasiz": [
+       -9,
+       -19,
+       -2
+      ],
+      "donuk": [
+       -17,
+       -30,
+       -6
+      ]
+     }
+    }
+   },
+   "online": {
+    "celiski": {
+     "seen": 365335,
+     "replayed": 61440,
+     "changed": 120,
+     "movement": 0.0257876
+    },
+    "rastgele": {
+     "seen": 365335,
+     "replayed": 61440,
+     "changed": 120,
+     "movement": 0.0277234
+    },
+    "provasiz": {
+     "seen": 365335,
+     "replayed": 0,
+     "changed": 120,
+     "movement": 0.0113696
+    },
+    "donuk": {
+     "seen": 365335,
+     "replayed": 0,
+     "changed": 0,
+     "movement": 0.0
+    }
+   },
+   "archive": {
+    "index": 4096,
+    "record": 544,
+    "world_bytes": 4640,
+    "crc_or_binding_rejected": 20,
+    "index_hash": "c76501fe013fdce34bc5570b69ca4482ebbadbe7851d561a3f4da7897ae4a86a",
+    "clean_sensory_keys": 128,
+    "reloads": 600,
+    "probes": 38400,
+    "accurate": 38355,
+    "wrong_key_accurate": 19253,
+    "blank": 0,
+    "replay_equal": 1474560
+   }
+  },
+  "kaydirilmis": {
+   "groups": {
+    "normal": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1444,
+       "full": 1414,
+       "end": 1489,
+       "hits": 252356,
+       "costly": 65861,
+       "cheap": 186495,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3424,
+       "harmed": 127,
+       "fixed": 3297,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1532,
+       "ha": 12,
+       "b": 1535,
+       "hb": 11,
+       "both": 1532,
+       "full": 1505,
+       "end": 1533,
+       "hits": 277358,
+       "costly": 72276,
+       "cheap": 205082,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3930,
+       "harmed": 347,
+       "fixed": 3583,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 28,
+       "b": 1536,
+       "hb": 169,
+       "both": 1533,
+       "full": 1341,
+       "end": 1533,
+       "hits": 277613,
+       "costly": 72437,
+       "cheap": 205176,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6640,
+       "harmed": 1702,
+       "fixed": 4938,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 2,
+       "b": 1496,
+       "hb": 6,
+       "both": 1453,
+       "full": 1445,
+       "end": 1493,
+       "hits": 252920,
+       "costly": 66028,
+       "cheap": 186892,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3226,
+       "harmed": 14,
+       "fixed": 3212,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 11,
+       "b": 1536,
+       "hb": 26,
+       "both": 1536,
+       "full": 1499,
+       "end": 1536,
+       "hits": 277109,
+       "costly": 72290,
+       "cheap": 204819,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 3331,
+       "harmed": 47,
+       "fixed": 3284,
+       "N": 1536,
+       "pass": true
+      },
+      "rastgele": {
+       "a": 1536,
+       "ha": 12,
+       "b": 1536,
+       "hb": 26,
+       "both": 1536,
+       "full": 1498,
+       "end": 1536,
+       "hits": 277136,
+       "costly": 72301,
+       "cheap": 204835,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 3333,
+       "harmed": 48,
+       "fixed": 3285,
+       "N": 1536,
+       "pass": true
+      },
+      "provasiz": {
+       "a": 1536,
+       "ha": 12,
+       "b": 1536,
+       "hb": 26,
+       "both": 1536,
+       "full": 1498,
+       "end": 1536,
+       "hits": 277108,
+       "costly": 72291,
+       "cheap": 204817,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 3333,
+       "harmed": 48,
+       "fixed": 3285,
+       "N": 1536,
+       "pass": true
+      },
+      "donuk": {
+       "a": 1536,
+       "ha": 12,
+       "b": 1536,
+       "hb": 27,
+       "both": 1536,
+       "full": 1497,
+       "end": 1536,
+       "hits": 277156,
+       "costly": 72311,
+       "cheap": 204845,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 3335,
+       "harmed": 49,
+       "fixed": 3286,
+       "N": 1536,
+       "pass": true
+      }
+     },
+     "delta": {
+      "S": [
+       85,
+       61,
+       112
+      ],
+      "Q113": [
+       -6,
+       -18,
+       7
+      ],
+      "Q114": [
+       158,
+       128,
+       188
+      ],
+      "uzlasi": [
+       54,
+       32,
+       78
+      ],
+      "rastgele": [
+       1,
+       0,
+       3
+      ],
+      "provasiz": [
+       1,
+       0,
+       3
+      ],
+      "donuk": [
+       2,
+       0,
+       5
+      ]
+     }
+    },
+    "seyrek": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1444,
+       "full": 1414,
+       "end": 1489,
+       "hits": 252356,
+       "costly": 65861,
+       "cheap": 186495,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3424,
+       "harmed": 127,
+       "fixed": 3297,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1530,
+       "ha": 14,
+       "b": 1525,
+       "hb": 52,
+       "both": 1518,
+       "full": 1447,
+       "end": 1529,
+       "hits": 260121,
+       "costly": 67836,
+       "cheap": 192285,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 5218,
+       "harmed": 998,
+       "fixed": 4220,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 176,
+       "b": 1527,
+       "hb": 556,
+       "both": 1505,
+       "full": 843,
+       "end": 1514,
+       "hits": 272245,
+       "costly": 71023,
+       "cheap": 201222,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 11171,
+       "harmed": 3982,
+       "fixed": 7189,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 4,
+       "b": 1495,
+       "hb": 13,
+       "both": 1452,
+       "full": 1436,
+       "end": 1493,
+       "hits": 252099,
+       "costly": 65820,
+       "cheap": 186279,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3252,
+       "harmed": 27,
+       "fixed": 3225,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1534,
+       "ha": 60,
+       "b": 1536,
+       "hb": 76,
+       "both": 1535,
+       "full": 1401,
+       "end": 1535,
+       "hits": 272765,
+       "costly": 71186,
+       "cheap": 201579,
+       "blank": 56,
+       "first": 1536,
+       "overwrite": 3630,
+       "harmed": 210,
+       "fixed": 3420,
+       "N": 1536,
+       "pass": true
+      },
+      "rastgele": {
+       "a": 1534,
+       "ha": 59,
+       "b": 1536,
+       "hb": 79,
+       "both": 1535,
+       "full": 1399,
+       "end": 1535,
+       "hits": 272843,
+       "costly": 71217,
+       "cheap": 201626,
+       "blank": 56,
+       "first": 1536,
+       "overwrite": 3632,
+       "harmed": 212,
+       "fixed": 3420,
+       "N": 1536,
+       "pass": false
+      },
+      "provasiz": {
+       "a": 1534,
+       "ha": 57,
+       "b": 1536,
+       "hb": 76,
+       "both": 1535,
+       "full": 1404,
+       "end": 1535,
+       "hits": 272852,
+       "costly": 71217,
+       "cheap": 201635,
+       "blank": 56,
+       "first": 1536,
+       "overwrite": 3622,
+       "harmed": 207,
+       "fixed": 3415,
+       "N": 1536,
+       "pass": true
+      },
+      "donuk": {
+       "a": 1534,
+       "ha": 57,
+       "b": 1536,
+       "hb": 73,
+       "both": 1535,
+       "full": 1407,
+       "end": 1535,
+       "hits": 272903,
+       "costly": 71219,
+       "cheap": 201684,
+       "blank": 56,
+       "first": 1536,
+       "overwrite": 3622,
+       "harmed": 207,
+       "fixed": 3415,
+       "N": 1536,
+       "pass": true
+      }
+     },
+     "delta": {
+      "S": [
+       -13,
+       -49,
+       23
+      ],
+      "Q113": [
+       -46,
+       -76,
+       -17
+      ],
+      "Q114": [
+       558,
+       523,
+       593
+      ],
+      "uzlasi": [
+       -35,
+       -68,
+       -2
+      ],
+      "rastgele": [
+       2,
+       -3,
+       8
+      ],
+      "provasiz": [
+       -3,
+       -10,
+       3
+      ],
+      "donuk": [
+       -6,
+       -15,
+       2
+      ]
+     }
+    },
+    "rol": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1444,
+       "full": 1414,
+       "end": 1489,
+       "hits": 252356,
+       "costly": 65861,
+       "cheap": 186495,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3424,
+       "harmed": 127,
+       "fixed": 3297,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1530,
+       "ha": 14,
+       "b": 1518,
+       "hb": 52,
+       "both": 1517,
+       "full": 1446,
+       "end": 1535,
+       "hits": 266203,
+       "costly": 69348,
+       "cheap": 196855,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 5150,
+       "harmed": 958,
+       "fixed": 4192,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 211,
+       "b": 1527,
+       "hb": 527,
+       "both": 1525,
+       "full": 823,
+       "end": 1534,
+       "hits": 272848,
+       "costly": 71089,
+       "cheap": 201759,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9831,
+       "harmed": 3304,
+       "fixed": 6527,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 4,
+       "b": 1493,
+       "hb": 11,
+       "both": 1450,
+       "full": 1435,
+       "end": 1493,
+       "hits": 252363,
+       "costly": 65884,
+       "cheap": 186479,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3248,
+       "harmed": 25,
+       "fixed": 3223,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1534,
+       "ha": 79,
+       "b": 1534,
+       "hb": 63,
+       "both": 1534,
+       "full": 1392,
+       "end": 1536,
+       "hits": 273690,
+       "costly": 71242,
+       "cheap": 202448,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 3677,
+       "harmed": 235,
+       "fixed": 3442,
+       "N": 1536,
+       "pass": false
+      },
+      "rastgele": {
+       "a": 1533,
+       "ha": 77,
+       "b": 1534,
+       "hb": 62,
+       "both": 1534,
+       "full": 1394,
+       "end": 1536,
+       "hits": 273766,
+       "costly": 71249,
+       "cheap": 202517,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 3671,
+       "harmed": 232,
+       "fixed": 3439,
+       "N": 1536,
+       "pass": false
+      },
+      "provasiz": {
+       "a": 1533,
+       "ha": 78,
+       "b": 1534,
+       "hb": 62,
+       "both": 1534,
+       "full": 1393,
+       "end": 1536,
+       "hits": 273808,
+       "costly": 71267,
+       "cheap": 202541,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 3677,
+       "harmed": 235,
+       "fixed": 3442,
+       "N": 1536,
+       "pass": false
+      },
+      "donuk": {
+       "a": 1533,
+       "ha": 77,
+       "b": 1534,
+       "hb": 61,
+       "both": 1533,
+       "full": 1394,
+       "end": 1535,
+       "hits": 273851,
+       "costly": 71282,
+       "cheap": 202569,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 3672,
+       "harmed": 233,
+       "fixed": 3439,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -22,
+       -55,
+       13
+      ],
+      "Q113": [
+       -54,
+       -81,
+       -26
+      ],
+      "Q114": [
+       569,
+       514,
+       624
+      ],
+      "uzlasi": [
+       -43,
+       -75,
+       -10
+      ],
+      "rastgele": [
+       -2,
+       -8,
+       3
+      ],
+      "provasiz": [
+       -1,
+       -5,
+       3
+      ],
+      "donuk": [
+       -2,
+       -6,
+       2
+      ]
+     }
+    },
+    "kopya": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1444,
+       "full": 1414,
+       "end": 1489,
+       "hits": 252356,
+       "costly": 65861,
+       "cheap": 186495,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3424,
+       "harmed": 127,
+       "fixed": 3297,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 67,
+       "both": 1461,
+       "full": 1377,
+       "end": 1506,
+       "hits": 258325,
+       "costly": 67497,
+       "cheap": 190828,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 5435,
+       "harmed": 1129,
+       "fixed": 4306,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1531,
+       "ha": 535,
+       "b": 1527,
+       "hb": 447,
+       "both": 1503,
+       "full": 737,
+       "end": 1512,
+       "hits": 269938,
+       "costly": 70542,
+       "cheap": 199396,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 10317,
+       "harmed": 3569,
+       "fixed": 6748,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1533,
+       "ha": 13,
+       "b": 1494,
+       "hb": 16,
+       "both": 1450,
+       "full": 1420,
+       "end": 1492,
+       "hits": 252789,
+       "costly": 66001,
+       "cheap": 186788,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3303,
+       "harmed": 58,
+       "fixed": 3245,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1523,
+       "ha": 276,
+       "b": 1534,
+       "hb": 36,
+       "both": 1527,
+       "full": 1215,
+       "end": 1529,
+       "hits": 268184,
+       "costly": 69992,
+       "cheap": 198192,
+       "blank": 56,
+       "first": 1536,
+       "overwrite": 3990,
+       "harmed": 482,
+       "fixed": 3508,
+       "N": 1536,
+       "pass": false
+      },
+      "rastgele": {
+       "a": 1523,
+       "ha": 284,
+       "b": 1534,
+       "hb": 38,
+       "both": 1527,
+       "full": 1207,
+       "end": 1529,
+       "hits": 268376,
+       "costly": 70061,
+       "cheap": 198315,
+       "blank": 56,
+       "first": 1536,
+       "overwrite": 4016,
+       "harmed": 496,
+       "fixed": 3520,
+       "N": 1536,
+       "pass": false
+      },
+      "provasiz": {
+       "a": 1522,
+       "ha": 289,
+       "b": 1534,
+       "hb": 37,
+       "both": 1527,
+       "full": 1202,
+       "end": 1529,
+       "hits": 268360,
+       "costly": 70099,
+       "cheap": 198261,
+       "blank": 56,
+       "first": 1536,
+       "overwrite": 4016,
+       "harmed": 500,
+       "fixed": 3516,
+       "N": 1536,
+       "pass": false
+      },
+      "donuk": {
+       "a": 1523,
+       "ha": 290,
+       "b": 1534,
+       "hb": 35,
+       "both": 1527,
+       "full": 1204,
+       "end": 1529,
+       "hits": 268277,
+       "costly": 70047,
+       "cheap": 198230,
+       "blank": 56,
+       "first": 1536,
+       "overwrite": 3974,
+       "harmed": 493,
+       "fixed": 3481,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -199,
+       -252,
+       -149
+      ],
+      "Q113": [
+       -162,
+       -215,
+       -112
+      ],
+      "Q114": [
+       478,
+       434,
+       524
+      ],
+      "uzlasi": [
+       -205,
+       -258,
+       -155
+      ],
+      "rastgele": [
+       8,
+       2,
+       16
+      ],
+      "provasiz": [
+       13,
+       6,
+       20
+      ],
+      "donuk": [
+       11,
+       2,
+       20
+      ]
+     }
+    },
+    "aldatici": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1444,
+       "full": 1414,
+       "end": 1489,
+       "hits": 252356,
+       "costly": 65861,
+       "cheap": 186495,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3424,
+       "harmed": 127,
+       "fixed": 3297,
+       "N": 1536,
+       "pass": true
+      },
+      "Q113": {
+       "a": 1529,
+       "ha": 13,
+       "b": 1490,
+       "hb": 12,
+       "both": 1439,
+       "full": 1409,
+       "end": 1484,
+       "hits": 253105,
+       "costly": 66039,
+       "cheap": 187066,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4069,
+       "harmed": 450,
+       "fixed": 3619,
+       "N": 1536,
+       "pass": true
+      },
+      "Q114": {
+       "a": 1534,
+       "ha": 460,
+       "b": 1520,
+       "hb": 725,
+       "both": 1470,
+       "full": 521,
+       "end": 1485,
+       "hits": 269419,
+       "costly": 70220,
+       "cheap": 199199,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 14428,
+       "harmed": 5669,
+       "fixed": 8759,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 5,
+       "b": 1493,
+       "hb": 14,
+       "both": 1450,
+       "full": 1431,
+       "end": 1493,
+       "hits": 252203,
+       "costly": 65863,
+       "cheap": 186340,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3264,
+       "harmed": 38,
+       "fixed": 3226,
+       "N": 1536,
+       "pass": true
+      },
+      "celiski": {
+       "a": 1526,
+       "ha": 228,
+       "b": 1535,
+       "hb": 35,
+       "both": 1526,
+       "full": 1259,
+       "end": 1527,
+       "hits": 269453,
+       "costly": 70316,
+       "cheap": 199137,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 4030,
+       "harmed": 519,
+       "fixed": 3511,
+       "N": 1536,
+       "pass": false
+      },
+      "rastgele": {
+       "a": 1526,
+       "ha": 228,
+       "b": 1535,
+       "hb": 35,
+       "both": 1526,
+       "full": 1259,
+       "end": 1527,
+       "hits": 269569,
+       "costly": 70334,
+       "cheap": 199235,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 4046,
+       "harmed": 525,
+       "fixed": 3521,
+       "N": 1536,
+       "pass": false
+      },
+      "provasiz": {
+       "a": 1526,
+       "ha": 229,
+       "b": 1536,
+       "hb": 36,
+       "both": 1528,
+       "full": 1259,
+       "end": 1528,
+       "hits": 269594,
+       "costly": 70369,
+       "cheap": 199225,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 4043,
+       "harmed": 528,
+       "fixed": 3515,
+       "N": 1536,
+       "pass": false
+      },
+      "donuk": {
+       "a": 1526,
+       "ha": 231,
+       "b": 1536,
+       "hb": 37,
+       "both": 1527,
+       "full": 1255,
+       "end": 1527,
+       "hits": 269576,
+       "costly": 70355,
+       "cheap": 199221,
+       "blank": 57,
+       "first": 1536,
+       "overwrite": 4030,
+       "harmed": 529,
+       "fixed": 3501,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -155,
+       -195,
+       -115
+      ],
+      "Q113": [
+       -150,
+       -187,
+       -112
+      ],
+      "Q114": [
+       738,
+       702,
+       774
+      ],
+      "uzlasi": [
+       -172,
+       -209,
+       -134
+      ],
+      "rastgele": [
+       0,
+       -3,
+       3
+      ],
+      "provasiz": [
+       0,
+       -4,
+       4
+      ],
+      "donuk": [
+       4,
+       0,
+       9
+      ]
+     }
+    },
+    "hepsi": {
+     "arms": {
+      "S": {
+       "a": 7645,
+       "ha": 65,
+       "b": 7450,
+       "hb": 60,
+       "both": 7220,
+       "full": 7070,
+       "end": 7445,
+       "hits": 1261780,
+       "costly": 329305,
+       "cheap": 932475,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 17120,
+       "harmed": 635,
+       "fixed": 16485,
+       "N": 7680,
+       "passed": 5
+      },
+      "Q113": {
+       "a": 7650,
+       "ha": 66,
+       "b": 7558,
+       "hb": 194,
+       "both": 7467,
+       "full": 7184,
+       "end": 7587,
+       "hits": 1315112,
+       "costly": 342996,
+       "cheap": 972116,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 23802,
+       "harmed": 3882,
+       "fixed": 19920,
+       "N": 7680,
+       "passed": 5
+      },
+      "Q114": {
+       "a": 7673,
+       "ha": 1410,
+       "b": 7637,
+       "hb": 2424,
+       "both": 7536,
+       "full": 4265,
+       "end": 7578,
+       "hits": 1362063,
+       "costly": 355311,
+       "cheap": 1006752,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 52387,
+       "harmed": 18226,
+       "fixed": 34161,
+       "N": 7680,
+       "passed": 0
+      },
+      "uzlasi": {
+       "a": 7675,
+       "ha": 28,
+       "b": 7471,
+       "hb": 60,
+       "both": 7255,
+       "full": 7167,
+       "end": 7464,
+       "hits": 1262374,
+       "costly": 329596,
+       "cheap": 932778,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 16293,
+       "harmed": 162,
+       "fixed": 16131,
+       "N": 7680,
+       "passed": 5
+      },
+      "celiski": {
+       "a": 7653,
+       "ha": 654,
+       "b": 7675,
+       "hb": 236,
+       "both": 7658,
+       "full": 6766,
+       "end": 7663,
+       "hits": 1361201,
+       "costly": 355026,
+       "cheap": 1006175,
+       "blank": 283,
+       "first": 7680,
+       "overwrite": 18658,
+       "harmed": 1493,
+       "fixed": 17165,
+       "N": 7680,
+       "passed": 2
+      },
+      "rastgele": {
+       "a": 7652,
+       "ha": 660,
+       "b": 7675,
+       "hb": 240,
+       "both": 7658,
+       "full": 6757,
+       "end": 7663,
+       "hits": 1361690,
+       "costly": 355162,
+       "cheap": 1006528,
+       "blank": 283,
+       "first": 7680,
+       "overwrite": 18698,
+       "harmed": 1513,
+       "fixed": 17185,
+       "N": 7680,
+       "passed": 1
+      },
+      "provasiz": {
+       "a": 7651,
+       "ha": 665,
+       "b": 7676,
+       "hb": 237,
+       "both": 7660,
+       "full": 6756,
+       "end": 7664,
+       "hits": 1361722,
+       "costly": 355243,
+       "cheap": 1006479,
+       "blank": 283,
+       "first": 7680,
+       "overwrite": 18691,
+       "harmed": 1518,
+       "fixed": 17173,
+       "N": 7680,
+       "passed": 2
+      },
+      "donuk": {
+       "a": 7652,
+       "ha": 667,
+       "b": 7676,
+       "hb": 233,
+       "both": 7658,
+       "full": 6757,
+       "end": 7662,
+       "hits": 1361763,
+       "costly": 355214,
+       "cheap": 1006549,
+       "blank": 283,
+       "first": 7680,
+       "overwrite": 18633,
+       "harmed": 1511,
+       "fixed": 17122,
+       "N": 7680,
+       "passed": 2
+      }
+     },
+     "delta": {
+      "S": [
+       -304,
+       -468,
+       -137
+      ],
+      "Q113": [
+       -418,
+       -543,
+       -298
+      ],
+      "Q114": [
+       2501,
+       2385,
+       2613
+      ],
+      "uzlasi": [
+       -401,
+       -556,
+       -244
+      ],
+      "rastgele": [
+       9,
+       -3,
+       21
+      ],
+      "provasiz": [
+       10,
+       -4,
+       24
+      ],
+      "donuk": [
+       9,
+       -7,
+       25
+      ]
+     }
+    }
+   },
+   "online": {
+    "celiski": {
+     "seen": 365335,
+     "replayed": 78530,
+     "changed": 120,
+     "movement": 0.0491761
+    },
+    "rastgele": {
+     "seen": 365335,
+     "replayed": 78530,
+     "changed": 120,
+     "movement": 0.0484072
+    },
+    "provasiz": {
+     "seen": 365335,
+     "replayed": 0,
+     "changed": 120,
+     "movement": 0.0238956
+    },
+    "donuk": {
+     "seen": 365335,
+     "replayed": 0,
+     "changed": 0,
+     "movement": 0.0
+    }
+   }
+  },
+  "yok": {
+   "groups": {
+    "normal": {
+     "arms": {
+      "S": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1383,
+       "ha": 1379,
+       "b": 1520,
+       "hb": 1519,
+       "both": 1342,
+       "full": 0,
+       "end": 1358,
+       "hits": 231962,
+       "costly": 60331,
+       "cheap": 171631,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 47061,
+       "harmed": 22187,
+       "fixed": 24874,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1307,
+       "ha": 1284,
+       "b": 1512,
+       "hb": 1485,
+       "both": 1502,
+       "full": 0,
+       "end": 1526,
+       "hits": 216141,
+       "costly": 55773,
+       "cheap": 160368,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6665,
+       "harmed": 3241,
+       "fixed": 3424,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       0,
+       0,
+       0
+      ],
+      "Q113": [
+       0,
+       0,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "seyrek": {
+     "arms": {
+      "S": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1383,
+       "ha": 1380,
+       "b": 1515,
+       "hb": 1513,
+       "both": 1340,
+       "full": 0,
+       "end": 1358,
+       "hits": 228908,
+       "costly": 59606,
+       "cheap": 169302,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 48447,
+       "harmed": 22880,
+       "fixed": 25567,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1207,
+       "ha": 1188,
+       "b": 1463,
+       "hb": 1407,
+       "both": 1452,
+       "full": 2,
+       "end": 1525,
+       "hits": 201870,
+       "costly": 52355,
+       "cheap": 149515,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6236,
+       "harmed": 3015,
+       "fixed": 3221,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       2,
+       0,
+       5
+      ],
+      "Q113": [
+       2,
+       0,
+       5
+      ],
+      "Q114": [
+       2,
+       0,
+       5
+      ],
+      "uzlasi": [
+       2,
+       0,
+       5
+      ]
+     }
+    },
+    "rol": {
+     "arms": {
+      "S": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1383,
+       "ha": 1379,
+       "b": 1508,
+       "hb": 1508,
+       "both": 1333,
+       "full": 0,
+       "end": 1358,
+       "hits": 229503,
+       "costly": 59732,
+       "cheap": 169771,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 49471,
+       "harmed": 23392,
+       "fixed": 26079,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1307,
+       "ha": 1284,
+       "b": 1508,
+       "hb": 1466,
+       "both": 1498,
+       "full": 0,
+       "end": 1526,
+       "hits": 210157,
+       "costly": 54434,
+       "cheap": 155723,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6651,
+       "harmed": 3222,
+       "fixed": 3429,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       0,
+       0,
+       0
+      ],
+      "Q113": [
+       0,
+       0,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "kopya": {
+     "arms": {
+      "S": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1365,
+       "ha": 1365,
+       "b": 1368,
+       "hb": 1368,
+       "both": 1195,
+       "full": 0,
+       "end": 1336,
+       "hits": 222247,
+       "costly": 57924,
+       "cheap": 164323,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 66599,
+       "harmed": 32143,
+       "fixed": 34456,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 891,
+       "ha": 867,
+       "b": 1467,
+       "hb": 1456,
+       "both": 1447,
+       "full": 0,
+       "end": 1516,
+       "hits": 189805,
+       "costly": 49456,
+       "cheap": 140349,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 7719,
+       "harmed": 2804,
+       "fixed": 4915,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       0,
+       0,
+       0
+      ],
+      "Q113": [
+       0,
+       0,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "aldatici": {
+     "arms": {
+      "S": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1383,
+       "ha": 1379,
+       "b": 1440,
+       "hb": 1439,
+       "both": 1283,
+       "full": 0,
+       "end": 1367,
+       "hits": 224648,
+       "costly": 58566,
+       "cheap": 166082,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 52964,
+       "harmed": 25205,
+       "fixed": 27759,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1365,
+       "ha": 0,
+       "b": 171,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 1365,
+       "hits": 185664,
+       "costly": 48640,
+       "cheap": 137024,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1307,
+       "ha": 1284,
+       "b": 1457,
+       "hb": 1293,
+       "both": 1323,
+       "full": 0,
+       "end": 1402,
+       "hits": 203896,
+       "costly": 53040,
+       "cheap": 150856,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 7593,
+       "harmed": 3068,
+       "fixed": 4525,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       0,
+       0,
+       0
+      ],
+      "Q113": [
+       0,
+       0,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "hepsi": {
+     "arms": {
+      "S": {
+       "a": 6825,
+       "ha": 0,
+       "b": 855,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 6825,
+       "hits": 928320,
+       "costly": 243200,
+       "cheap": 685120,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q113": {
+       "a": 6825,
+       "ha": 0,
+       "b": 855,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 6825,
+       "hits": 928320,
+       "costly": 243200,
+       "cheap": 685120,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q114": {
+       "a": 6897,
+       "ha": 6882,
+       "b": 7351,
+       "hb": 7347,
+       "both": 6493,
+       "full": 0,
+       "end": 6777,
+       "hits": 1137268,
+       "costly": 296159,
+       "cheap": 841109,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 264542,
+       "harmed": 125807,
+       "fixed": 138735,
+       "N": 7680,
+       "passed": 0
+      },
+      "uzlasi": {
+       "a": 6825,
+       "ha": 0,
+       "b": 855,
+       "hb": 0,
+       "both": 0,
+       "full": 0,
+       "end": 6825,
+       "hits": 928320,
+       "costly": 243200,
+       "cheap": 685120,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 0,
+       "harmed": 0,
+       "fixed": 0,
+       "N": 7680,
+       "passed": 0
+      },
+      "celiski": {
+       "a": 6019,
+       "ha": 5907,
+       "b": 7407,
+       "hb": 7107,
+       "both": 7222,
+       "full": 2,
+       "end": 7495,
+       "hits": 1021869,
+       "costly": 265058,
+       "cheap": 756811,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 34864,
+       "harmed": 15350,
+       "fixed": 19514,
+       "N": 7680,
+       "passed": 0
+      }
+     },
+     "delta": {
+      "S": [
+       2,
+       0,
+       5
+      ],
+      "Q113": [
+       2,
+       0,
+       5
+      ],
+      "Q114": [
+       2,
+       0,
+       5
+      ],
+      "uzlasi": [
+       2,
+       0,
+       5
+      ]
+     }
+    }
+   },
+   "online": {
+    "celiski": {
+     "seen": 0,
+     "replayed": 0,
+     "changed": 0,
+     "movement": 0.0
+    }
+   }
+  },
+  "ters": {
+   "groups": {
+    "normal": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 8,
+       "hb": 7,
+       "both": 1,
+       "full": 0,
+       "end": 47,
+       "hits": 165036,
+       "costly": 42963,
+       "cheap": 122073,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1922,
+       "harmed": 1625,
+       "fixed": 297,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1530,
+       "ha": 13,
+       "b": 8,
+       "hb": 7,
+       "both": 1,
+       "full": 0,
+       "end": 47,
+       "hits": 165423,
+       "costly": 43049,
+       "cheap": 122374,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 2510,
+       "harmed": 1914,
+       "fixed": 596,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 17,
+       "hb": 17,
+       "both": 0,
+       "full": 0,
+       "end": 49,
+       "hits": 169738,
+       "costly": 44172,
+       "cheap": 125566,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 7600,
+       "harmed": 4450,
+       "fixed": 3150,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 2,
+       "b": 8,
+       "hb": 7,
+       "both": 1,
+       "full": 0,
+       "end": 47,
+       "hits": 166513,
+       "costly": 43387,
+       "cheap": 123126,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1734,
+       "harmed": 1523,
+       "fixed": 211,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 3,
+       "b": 366,
+       "hb": 326,
+       "both": 3,
+       "full": 1,
+       "end": 11,
+       "hits": 186925,
+       "costly": 48882,
+       "cheap": 138043,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4244,
+       "harmed": 2778,
+       "fixed": 1466,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       1,
+       0,
+       3
+      ],
+      "Q113": [
+       1,
+       0,
+       3
+      ],
+      "Q114": [
+       1,
+       0,
+       3
+      ],
+      "uzlasi": [
+       1,
+       0,
+       3
+      ]
+     }
+    },
+    "seyrek": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 8,
+       "hb": 7,
+       "both": 1,
+       "full": 0,
+       "end": 47,
+       "hits": 165036,
+       "costly": 42963,
+       "cheap": 122073,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1922,
+       "harmed": 1625,
+       "fixed": 297,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1529,
+       "ha": 13,
+       "b": 8,
+       "hb": 7,
+       "both": 1,
+       "full": 0,
+       "end": 66,
+       "hits": 161682,
+       "costly": 42099,
+       "cheap": 119583,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4851,
+       "harmed": 3077,
+       "fixed": 1774,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 7,
+       "b": 84,
+       "hb": 84,
+       "both": 4,
+       "full": 0,
+       "end": 81,
+       "hits": 176438,
+       "costly": 45989,
+       "cheap": 130449,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 8548,
+       "harmed": 4906,
+       "fixed": 3642,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 1,
+       "b": 9,
+       "hb": 8,
+       "both": 1,
+       "full": 0,
+       "end": 50,
+       "hits": 167024,
+       "costly": 43568,
+       "cheap": 123456,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1733,
+       "harmed": 1520,
+       "fixed": 213,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 3,
+       "b": 668,
+       "hb": 599,
+       "both": 8,
+       "full": 0,
+       "end": 29,
+       "hits": 185486,
+       "costly": 48414,
+       "cheap": 137072,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 4182,
+       "harmed": 2712,
+       "fixed": 1470,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       0,
+       0,
+       0
+      ],
+      "Q113": [
+       0,
+       0,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "rol": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 8,
+       "hb": 7,
+       "both": 1,
+       "full": 0,
+       "end": 47,
+       "hits": 165036,
+       "costly": 42963,
+       "cheap": 122073,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1922,
+       "harmed": 1625,
+       "fixed": 297,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1530,
+       "ha": 13,
+       "b": 8,
+       "hb": 7,
+       "both": 1,
+       "full": 0,
+       "end": 47,
+       "hits": 165113,
+       "costly": 42978,
+       "cheap": 122135,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 2246,
+       "harmed": 1782,
+       "fixed": 464,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 103,
+       "hb": 103,
+       "both": 2,
+       "full": 0,
+       "end": 50,
+       "hits": 172456,
+       "costly": 44939,
+       "cheap": 127517,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 8387,
+       "harmed": 4841,
+       "fixed": 3546,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 2,
+       "b": 8,
+       "hb": 7,
+       "both": 1,
+       "full": 0,
+       "end": 47,
+       "hits": 166323,
+       "costly": 43354,
+       "cheap": 122969,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1732,
+       "harmed": 1522,
+       "fixed": 210,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 3,
+       "b": 727,
+       "hb": 673,
+       "both": 9,
+       "full": 2,
+       "end": 16,
+       "hits": 180000,
+       "costly": 46838,
+       "cheap": 133162,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3939,
+       "harmed": 2624,
+       "fixed": 1315,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       2,
+       0,
+       5
+      ],
+      "Q113": [
+       2,
+       0,
+       5
+      ],
+      "Q114": [
+       2,
+       0,
+       5
+      ],
+      "uzlasi": [
+       2,
+       0,
+       5
+      ]
+     }
+    },
+    "kopya": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 8,
+       "hb": 7,
+       "both": 1,
+       "full": 0,
+       "end": 47,
+       "hits": 165036,
+       "costly": 42963,
+       "cheap": 122073,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1922,
+       "harmed": 1625,
+       "fixed": 297,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1529,
+       "ha": 13,
+       "b": 8,
+       "hb": 7,
+       "both": 1,
+       "full": 0,
+       "end": 47,
+       "hits": 165036,
+       "costly": 42963,
+       "cheap": 122073,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1922,
+       "harmed": 1625,
+       "fixed": 297,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1531,
+       "ha": 187,
+       "b": 30,
+       "hb": 30,
+       "both": 6,
+       "full": 0,
+       "end": 124,
+       "hits": 166496,
+       "costly": 43256,
+       "cheap": 123240,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 5965,
+       "harmed": 3578,
+       "fixed": 2387,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1533,
+       "ha": 12,
+       "b": 6,
+       "hb": 5,
+       "both": 0,
+       "full": 0,
+       "end": 56,
+       "hits": 166312,
+       "costly": 43272,
+       "cheap": 123040,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1753,
+       "harmed": 1529,
+       "fixed": 224,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1532,
+       "ha": 89,
+       "b": 63,
+       "hb": 61,
+       "both": 7,
+       "full": 0,
+       "end": 29,
+       "hits": 162781,
+       "costly": 42311,
+       "cheap": 120470,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 2208,
+       "harmed": 1734,
+       "fixed": 474,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       0,
+       0,
+       0
+      ],
+      "Q113": [
+       0,
+       0,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "aldatici": {
+     "arms": {
+      "S": {
+       "a": 1529,
+       "ha": 13,
+       "b": 8,
+       "hb": 7,
+       "both": 1,
+       "full": 0,
+       "end": 47,
+       "hits": 165036,
+       "costly": 42963,
+       "cheap": 122073,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1922,
+       "harmed": 1625,
+       "fixed": 297,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1530,
+       "ha": 13,
+       "b": 9,
+       "hb": 8,
+       "both": 0,
+       "full": 0,
+       "end": 39,
+       "hits": 159955,
+       "costly": 41683,
+       "cheap": 118272,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 3862,
+       "harmed": 2594,
+       "fixed": 1268,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 3,
+       "b": 50,
+       "hb": 50,
+       "both": 11,
+       "full": 0,
+       "end": 294,
+       "hits": 173221,
+       "costly": 45079,
+       "cheap": 128142,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 7923,
+       "harmed": 4346,
+       "fixed": 3577,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1536,
+       "ha": 2,
+       "b": 2,
+       "hb": 1,
+       "both": 0,
+       "full": 0,
+       "end": 86,
+       "hits": 168295,
+       "costly": 43831,
+       "cheap": 124464,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 1653,
+       "harmed": 1464,
+       "fixed": 189,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 3,
+       "b": 60,
+       "hb": 59,
+       "both": 3,
+       "full": 0,
+       "end": 84,
+       "hits": 166096,
+       "costly": 43126,
+       "cheap": 122970,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 2613,
+       "harmed": 1737,
+       "fixed": 876,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       0,
+       0,
+       0
+      ],
+      "Q113": [
+       0,
+       0,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "hepsi": {
+     "arms": {
+      "S": {
+       "a": 7645,
+       "ha": 65,
+       "b": 40,
+       "hb": 35,
+       "both": 5,
+       "full": 0,
+       "end": 235,
+       "hits": 825180,
+       "costly": 214815,
+       "cheap": 610365,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 9610,
+       "harmed": 8125,
+       "fixed": 1485,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q113": {
+       "a": 7648,
+       "ha": 65,
+       "b": 41,
+       "hb": 36,
+       "both": 4,
+       "full": 0,
+       "end": 246,
+       "hits": 817209,
+       "costly": 212772,
+       "cheap": 604437,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 15391,
+       "harmed": 10992,
+       "fixed": 4399,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q114": {
+       "a": 7675,
+       "ha": 203,
+       "b": 284,
+       "hb": 284,
+       "both": 23,
+       "full": 0,
+       "end": 598,
+       "hits": 858349,
+       "costly": 223435,
+       "cheap": 634914,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 38423,
+       "harmed": 22121,
+       "fixed": 16302,
+       "N": 7680,
+       "passed": 0
+      },
+      "uzlasi": {
+       "a": 7677,
+       "ha": 19,
+       "b": 33,
+       "hb": 28,
+       "both": 3,
+       "full": 0,
+       "end": 286,
+       "hits": 834467,
+       "costly": 217412,
+       "cheap": 617055,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 8605,
+       "harmed": 7558,
+       "fixed": 1047,
+       "N": 7680,
+       "passed": 0
+      },
+      "celiski": {
+       "a": 7676,
+       "ha": 101,
+       "b": 1884,
+       "hb": 1718,
+       "both": 30,
+       "full": 3,
+       "end": 169,
+       "hits": 881288,
+       "costly": 229571,
+       "cheap": 651717,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 17186,
+       "harmed": 11585,
+       "fixed": 5601,
+       "N": 7680,
+       "passed": 0
+      }
+     },
+     "delta": {
+      "S": [
+       3,
+       0,
+       6
+      ],
+      "Q113": [
+       3,
+       0,
+       6
+      ],
+      "Q114": [
+       3,
+       0,
+       6
+      ],
+      "uzlasi": [
+       3,
+       0,
+       6
+      ]
+     }
+    }
+   },
+   "online": {
+    "celiski": {
+     "seen": 365335,
+     "replayed": 61440,
+     "changed": 120,
+     "movement": 0.1426683
+    }
+   }
+  },
+  "ortak": {
+   "groups": {
+    "normal": {
+     "arms": {
+      "S": {
+       "a": 1522,
+       "ha": 1051,
+       "b": 1467,
+       "hb": 987,
+       "both": 1425,
+       "full": 144,
+       "end": 1491,
+       "hits": 218734,
+       "costly": 56862,
+       "cheap": 161872,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6600,
+       "harmed": 2512,
+       "fixed": 4088,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1531,
+       "ha": 1060,
+       "b": 1525,
+       "hb": 1036,
+       "both": 1520,
+       "full": 153,
+       "end": 1531,
+       "hits": 259064,
+       "costly": 67463,
+       "cheap": 191601,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 18140,
+       "harmed": 7558,
+       "fixed": 10582,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 1536,
+       "b": 1497,
+       "hb": 1495,
+       "both": 1352,
+       "full": 0,
+       "end": 1386,
+       "hits": 229988,
+       "costly": 59965,
+       "cheap": 170023,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 25681,
+       "harmed": 11423,
+       "fixed": 14258,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 1064,
+       "b": 1482,
+       "hb": 1002,
+       "both": 1445,
+       "full": 145,
+       "end": 1497,
+       "hits": 220335,
+       "costly": 57187,
+       "cheap": 163148,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6292,
+       "harmed": 2332,
+       "fixed": 3960,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1534,
+       "ha": 1530,
+       "b": 1536,
+       "hb": 1458,
+       "both": 1522,
+       "full": 0,
+       "end": 1522,
+       "hits": 224134,
+       "costly": 58516,
+       "cheap": 165618,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9445,
+       "harmed": 3156,
+       "fixed": 6289,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -144,
+       -167,
+       -120
+      ],
+      "Q113": [
+       -153,
+       -177,
+       -129
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -145,
+       -168,
+       -121
+      ]
+     }
+    },
+    "seyrek": {
+     "arms": {
+      "S": {
+       "a": 1522,
+       "ha": 1051,
+       "b": 1467,
+       "hb": 987,
+       "both": 1425,
+       "full": 144,
+       "end": 1491,
+       "hits": 218734,
+       "costly": 56862,
+       "cheap": 161872,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6600,
+       "harmed": 2512,
+       "fixed": 4088,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1527,
+       "ha": 1056,
+       "b": 1516,
+       "hb": 1060,
+       "both": 1504,
+       "full": 147,
+       "end": 1524,
+       "hits": 245581,
+       "costly": 63988,
+       "cheap": 181593,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 19073,
+       "harmed": 8039,
+       "fixed": 11034,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1534,
+       "ha": 1534,
+       "b": 1421,
+       "hb": 1419,
+       "both": 1264,
+       "full": 0,
+       "end": 1362,
+       "hits": 227256,
+       "costly": 59174,
+       "cheap": 168082,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 27857,
+       "harmed": 12490,
+       "fixed": 15367,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 1064,
+       "b": 1478,
+       "hb": 997,
+       "both": 1441,
+       "full": 146,
+       "end": 1496,
+       "hits": 220181,
+       "costly": 57185,
+       "cheap": 162996,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6325,
+       "harmed": 2345,
+       "fixed": 3980,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1536,
+       "ha": 1530,
+       "b": 1534,
+       "hb": 1430,
+       "both": 1514,
+       "full": 0,
+       "end": 1516,
+       "hits": 219625,
+       "costly": 57357,
+       "cheap": 162268,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9581,
+       "harmed": 3224,
+       "fixed": 6357,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -144,
+       -167,
+       -120
+      ],
+      "Q113": [
+       -147,
+       -169,
+       -125
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -146,
+       -169,
+       -122
+      ]
+     }
+    },
+    "rol": {
+     "arms": {
+      "S": {
+       "a": 1522,
+       "ha": 1051,
+       "b": 1467,
+       "hb": 987,
+       "both": 1425,
+       "full": 144,
+       "end": 1491,
+       "hits": 218734,
+       "costly": 56862,
+       "cheap": 161872,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6600,
+       "harmed": 2512,
+       "fixed": 4088,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1531,
+       "ha": 1060,
+       "b": 1503,
+       "hb": 1037,
+       "both": 1500,
+       "full": 148,
+       "end": 1532,
+       "hits": 250554,
+       "costly": 65147,
+       "cheap": 185407,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 19281,
+       "harmed": 8129,
+       "fixed": 11152,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 1536,
+       "b": 1397,
+       "hb": 1395,
+       "both": 1300,
+       "full": 0,
+       "end": 1426,
+       "hits": 228405,
+       "costly": 59531,
+       "cheap": 168874,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 26253,
+       "harmed": 11658,
+       "fixed": 14595,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 1064,
+       "b": 1477,
+       "hb": 996,
+       "both": 1442,
+       "full": 145,
+       "end": 1498,
+       "hits": 220170,
+       "costly": 57171,
+       "cheap": 162999,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6315,
+       "harmed": 2340,
+       "fixed": 3975,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1534,
+       "ha": 1530,
+       "b": 1534,
+       "hb": 1431,
+       "both": 1529,
+       "full": 0,
+       "end": 1531,
+       "hits": 222043,
+       "costly": 58011,
+       "cheap": 164032,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9456,
+       "harmed": 3154,
+       "fixed": 6302,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -144,
+       -167,
+       -120
+      ],
+      "Q113": [
+       -148,
+       -170,
+       -126
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -145,
+       -168,
+       -121
+      ]
+     }
+    },
+    "kopya": {
+     "arms": {
+      "S": {
+       "a": 1522,
+       "ha": 1051,
+       "b": 1467,
+       "hb": 987,
+       "both": 1425,
+       "full": 144,
+       "end": 1491,
+       "hits": 218734,
+       "costly": 56862,
+       "cheap": 161872,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6600,
+       "harmed": 2512,
+       "fixed": 4088,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1522,
+       "ha": 1087,
+       "b": 1324,
+       "hb": 1266,
+       "both": 1282,
+       "full": 3,
+       "end": 1492,
+       "hits": 224205,
+       "costly": 58351,
+       "cheap": 165854,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 24445,
+       "harmed": 11209,
+       "fixed": 13236,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1514,
+       "ha": 1511,
+       "b": 1514,
+       "hb": 1514,
+       "both": 1326,
+       "full": 0,
+       "end": 1345,
+       "hits": 232756,
+       "costly": 60772,
+       "cheap": 171984,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 26708,
+       "harmed": 11956,
+       "fixed": 14752,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1532,
+       "ha": 1061,
+       "b": 1476,
+       "hb": 986,
+       "both": 1438,
+       "full": 148,
+       "end": 1495,
+       "hits": 220697,
+       "costly": 57326,
+       "cheap": 163371,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6270,
+       "harmed": 2315,
+       "fixed": 3955,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1523,
+       "ha": 1510,
+       "b": 1521,
+       "hb": 1492,
+       "both": 1490,
+       "full": 0,
+       "end": 1505,
+       "hits": 213754,
+       "costly": 55863,
+       "cheap": 157891,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9462,
+       "harmed": 3418,
+       "fixed": 6044,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -144,
+       -167,
+       -120
+      ],
+      "Q113": [
+       -3,
+       -6,
+       0
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -148,
+       -171,
+       -124
+      ]
+     }
+    },
+    "aldatici": {
+     "arms": {
+      "S": {
+       "a": 1522,
+       "ha": 1051,
+       "b": 1467,
+       "hb": 987,
+       "both": 1425,
+       "full": 144,
+       "end": 1491,
+       "hits": 218734,
+       "costly": 56862,
+       "cheap": 161872,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6600,
+       "harmed": 2512,
+       "fixed": 4088,
+       "N": 1536,
+       "pass": false
+      },
+      "Q113": {
+       "a": 1531,
+       "ha": 1060,
+       "b": 1329,
+       "hb": 1296,
+       "both": 1190,
+       "full": 6,
+       "end": 1367,
+       "hits": 216890,
+       "costly": 56399,
+       "cheap": 160491,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 28364,
+       "harmed": 13118,
+       "fixed": 15246,
+       "N": 1536,
+       "pass": false
+      },
+      "Q114": {
+       "a": 1536,
+       "ha": 1536,
+       "b": 1512,
+       "hb": 1512,
+       "both": 1391,
+       "full": 0,
+       "end": 1412,
+       "hits": 234742,
+       "costly": 61236,
+       "cheap": 173506,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 21519,
+       "harmed": 9305,
+       "fixed": 12214,
+       "N": 1536,
+       "pass": false
+      },
+      "uzlasi": {
+       "a": 1535,
+       "ha": 1064,
+       "b": 1476,
+       "hb": 983,
+       "both": 1440,
+       "full": 149,
+       "end": 1497,
+       "hits": 220960,
+       "costly": 57378,
+       "cheap": 163582,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 6264,
+       "harmed": 2303,
+       "fixed": 3961,
+       "N": 1536,
+       "pass": false
+      },
+      "celiski": {
+       "a": 1534,
+       "ha": 1530,
+       "b": 1519,
+       "hb": 1492,
+       "both": 1462,
+       "full": 0,
+       "end": 1476,
+       "hits": 211748,
+       "costly": 55034,
+       "cheap": 156714,
+       "blank": 0,
+       "first": 1536,
+       "overwrite": 9093,
+       "harmed": 3272,
+       "fixed": 5821,
+       "N": 1536,
+       "pass": false
+      }
+     },
+     "delta": {
+      "S": [
+       -144,
+       -167,
+       -120
+      ],
+      "Q113": [
+       -6,
+       -11,
+       -2
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -149,
+       -172,
+       -125
+      ]
+     }
+    },
+    "hepsi": {
+     "arms": {
+      "S": {
+       "a": 7610,
+       "ha": 5255,
+       "b": 7335,
+       "hb": 4935,
+       "both": 7125,
+       "full": 720,
+       "end": 7455,
+       "hits": 1093670,
+       "costly": 284310,
+       "cheap": 809360,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 33000,
+       "harmed": 12560,
+       "fixed": 20440,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q113": {
+       "a": 7642,
+       "ha": 5323,
+       "b": 7197,
+       "hb": 5695,
+       "both": 6996,
+       "full": 457,
+       "end": 7446,
+       "hits": 1196294,
+       "costly": 311348,
+       "cheap": 884946,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 109303,
+       "harmed": 48053,
+       "fixed": 61250,
+       "N": 7680,
+       "passed": 0
+      },
+      "Q114": {
+       "a": 7656,
+       "ha": 7653,
+       "b": 7341,
+       "hb": 7335,
+       "both": 6633,
+       "full": 0,
+       "end": 6931,
+       "hits": 1153147,
+       "costly": 300678,
+       "cheap": 852469,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 128018,
+       "harmed": 56832,
+       "fixed": 71186,
+       "N": 7680,
+       "passed": 0
+      },
+      "uzlasi": {
+       "a": 7672,
+       "ha": 5317,
+       "b": 7389,
+       "hb": 4964,
+       "both": 7206,
+       "full": 733,
+       "end": 7483,
+       "hits": 1102343,
+       "costly": 286247,
+       "cheap": 816096,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 31466,
+       "harmed": 11635,
+       "fixed": 19831,
+       "N": 7680,
+       "passed": 0
+      },
+      "celiski": {
+       "a": 7661,
+       "ha": 7630,
+       "b": 7644,
+       "hb": 7303,
+       "both": 7517,
+       "full": 0,
+       "end": 7550,
+       "hits": 1091304,
+       "costly": 284781,
+       "cheap": 806523,
+       "blank": 0,
+       "first": 7680,
+       "overwrite": 47037,
+       "harmed": 16224,
+       "fixed": 30813,
+       "N": 7680,
+       "passed": 0
+      }
+     },
+     "delta": {
+      "S": [
+       -720,
+       -835,
+       -600
+      ],
+      "Q113": [
+       -457,
+       -526,
+       -386
+      ],
+      "Q114": [
+       0,
+       0,
+       0
+      ],
+      "uzlasi": [
+       -733,
+       -848,
+       -613
+      ]
+     }
+    }
+   },
+   "online": {
+    "celiski": {
+     "seen": 365335,
+     "replayed": 61440,
+     "changed": 120,
+     "movement": 0.262356
+    }
+   }
+  }
+ },
+ "decision": {
+  "checks": {
+   "A": {
+    "standard": false,
+    "shifted": false,
+    "normal": true,
+    "hard": false
+   },
+   "B": {
+    "standard": false,
+    "shifted": false,
+    "normal": true,
+    "hard": false
+   }
+  },
+  "promote": false
+ }
+}
