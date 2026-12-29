@@ -22,3 +22,6 @@ __pycache__/
 TEST0??.json
 olcumler.csv
 karsilastirma.csv
+# QHM 120 yerel devam dosyaları ve kurtarma çıktıları
+*.q120
+kurtarilan*/

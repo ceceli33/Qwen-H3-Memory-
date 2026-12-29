@@ -1,8 +1,27 @@
 # Qwen-H3-Memory-
 
+**Bu proje neyi araştırıyor?** Yeni bir şey öğrendiğinde eski bilgisini bozmayan, gerektiğinde bağlantı kurup gereksiz bağlantıları bırakabilen küçük bir sinir ağı geliştiriyoruz. Son deney, aynı ağın 20 oturum boyunca kaldığı yerden çalışabildiğini gösterdi.
+
+| Nereden başlamak istersiniz? | Açılacak sayfa |
+|---|---|
+| İlk kez bakıyorum | [QHM 120’yi örnekle tanı](arastirma/bellek-120/README.md) · [6 sayfalık rapor](arastirma/bellek-120/QHM_120_Rapor.pdf) |
+| Dosyalarımı kaybettim | [Telefondan Colab ile geri yükle](https://colab.research.google.com/github/ceceli33/Qwen-H3-Memory-/blob/main/QHM_120_Kurtar.ipynb) · [Adım adım kurtarma](KURTAR.md) |
+| Kodu inceleyeceğim | [Ağ](arastirma/bellek-120/kaynak/ag.py) · [Deney ortamı](arastirma/bellek-120/kaynak/ortam.py) · [Adım adım sayımlar](arastirma/bellek-120/kaynak/denetim/csv/ADIM.csv) |
+| Önceki çalışmaları okuyacağım | [Bölüm 1 · 01–110](BOLUM_1.md) · [Bölüm 2 · 111–120](BOLUM_2.md) |
+
+## Son deney · QHM 120
+
+Ağ, görüntü ve sesi **28 baytlık Bağlarca özetiyle** alıyor. 240 adımda 311 kez bağlantı açtı, 254 kez kapattı. Önceden öğrendiği 135 yanıt her adımda doğru kaldı. Son kayıtta 57 ek bağlantı vardı.
+
+Ayrı 32 yapay dünyada doğruluk %91,12 oldu. İlk tahminleri ve hangi ipucunun nereye ait olduğunu hazır verdiğimiz basit bir oy sayacı da aynı yanıtları üretti. Ağın daha yüksek doğruluk sağladığını gösteremedik. Uzun süre bilgi gelmediğinde yararlı bağlantıların da kapanması hâlâ açık bir sorun.
+
+**Geri dönüş noktası** · [Sabit kaynak sürümü](https://github.com/ceceli33/Qwen-H3-Memory-/tree/15ff2f580bde74e02dd69791741ae8f3a9ecf8b3/arastirma/bellek-120) · 20 ağ kaydı ve 82 dosya. Deney verileri yapaydır. Kurtarma kişisel depolama erişimi istemez.
+
 ## Çalışma kitabı · Bölüm 2
 
-**QHM 116–119 · 29 Aralık 2026** · [Bölümü oku](BOLUM_2.md) · [Kod ve tekrar komutları](arastirma/bellek-116-119/README.md) · [Son kayıt · QHM 119](arastirma/bellek-116-119/QHM_119/README.md)
+### Önceki deneyler · 116–119
+
+**QHM 116–119 · 29 Aralık 2026** · [Bölümü oku](BOLUM_2.md) · [Kod ve tekrar komutları](arastirma/bellek-116-119/README.md) · [QHM 119](arastirma/bellek-116-119/QHM_119/README.md)
 
 **Bir yanlışı düzeltmek için bütün geçmişi yeniden okumak gerekiyor mu?** QHM 119’da ağ, önceden hazırlanan bir özetle yalnız uyuşmazlık gördüğü bölgeleri güncelledi. 40 yapay dünyada ek gözlemlerden sonra 4.320 yanıtta doğruluk %74,28’den %94,44’e çıktı. Korunan 5.398 doğru yanıtın hiçbiri bozulmadı. Aynı koruma iki yanlışı da kilitledi.
 

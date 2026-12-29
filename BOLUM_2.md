@@ -2,9 +2,9 @@
 
 ## Yeni bilgi öğrenirken eski anıyı nasıl koruyabiliriz?
 
-**QHM 111–119 · 29 Aralık 2026 · Araştırma sürüyor**
+**QHM 111–120 · 29 Aralık 2026 · Araştırma sürüyor**
 
-[Birinci bölüm](BOLUM_1.md) · [111–115](arastirma/bellek-111-115/README.md) · [116–119](arastirma/bellek-116-119/README.md) · [Son deney · QHM 119](arastirma/bellek-116-119/QHM_119/README.md)
+[Birinci bölüm](BOLUM_1.md) · [111–115](arastirma/bellek-111-115/README.md) · [116–119](arastirma/bellek-116-119/README.md) · [Son deney · QHM 120](arastirma/bellek-120/README.md)
 
 Bir gözlem değiştiğinde iki olasılık var. Dünya gerçekten değişmiş olabilir. Ya da kaynaklar aynı yanlışı tekrarlıyor olabilir. Yeni cevabı hemen kaydetmek ilk durumda işe yarıyor, ikinci durumda doğru anıyı bozabiliyor.
 
@@ -81,3 +81,23 @@ Yerel düzeltme 913 yanlışı düzeltti, 42 doğruyu bozdu. 503 ek bağlantıy�
 [İşlem ölçümünde](arastirma/bellek-116-119/QHM_119/MALIYET.md) aynı yerel yöntemi her bölgede çalıştırmak yerine yalnız uyuşmazlık olan bölgelerde çalıştırınca çözüm sayısı 17.280’den 11.024’e indi. Tüm bölgeler değiştiğinde hız artışı görülmedi. Elektrik tüketimi ölçülmedi. [Uyku deneyinde](arastirma/bellek-116-119/QHM_119/denetim/UYKU.csv) aynı kanıtı aynı sırayla uyanıkken işlemek de 856 / 1.024 doğru verdi.
 
 **Açık soru.** Bağımsız gözlemler korunan bir yanıtla çeliştiğinde yalnız o yanıtın koruması geçici olarak kaldırılabilir mi? Bu denetimin çok sayıda düzeltmeden sonra eski anıları koruyup koruyamayacağı henüz bilinmiyor.
+
+## 120 · Beş işlevi tek ağda çalıştırmak
+
+[İlk bakış](arastirma/bellek-120/README.md) · [Rapor](arastirma/bellek-120/QHM_120_Rapor.pdf) · [Deneyi geri kur](KURTAR.md)
+
+119'da bağlantı yararı, zayıflama ve uyku ayrı deneylerde sınanmıştı. Bu kez 27 bölgeli tek ağ, her oturumda 12 adım çalıştı. Bir sonraki oturum aynı ağırlıkları, bağlantıları, yarar puanlarını ve oyları yükledi. Her adımda önce karar verdi, sonra gelen işareti işledi. 135 eski cevabı koruyan kısıt her adımda denetlendi.
+
+| Ağ ne yapıyor? | Gözlem |
+|---|---|
+| Bir bağı geçici kapatıp yararını ölçüyor. | Puan, hangi bağın seçildiğini değiştirdi. Ana karşılaştırmada tahminler aynı kaldı. |
+| Kullanılmayan bağı zayıflatıyor. | Tüm raporlar 40 adım kesildiğinde sekiz dünyada 431 ek bağın hepsi kapandı. |
+| Yerel olarak bağlantı geri çekiyor. | 32 dünyada yalnız büyüyen ağın ortalama 77 ek bağına karşı birleşik ağ 57 ek bağla aynı doğruluğa ulaştı. |
+| Her dört adımda yararlı bağı daha uzun süre koruyor. | 24 sessiz adımdan sonra 864 yanıtın 843’ü doğruydu. Pekiştirme kapalıyken 437, her adım pekiştirmede 843, sönme kapalıyken 864 doğru vardı. |
+| Değişmeyen bölgelerin hesabını atlıyor. | Aynı ağ durumlarına 663.552 yerine 74.080 aday çözümüyle ulaştı. Elektrik tüketimi ölçülmedi. |
+
+**Yorum.** Ayrı 32 yapay dünyada 151.163 / 165.888 doğru yanıt alındı. Hazır adresli oy sayacı da birebir aynı tahminleri üretti. Ek bir kontrolde uzun sessizlikten sonra oy dizisini silmek, dörtte biri hatalı ilk bildirimlerde doğru sayısını 864’ten 648’e düşürdü. Ağ ilişkiyi yalnız bağlantılarda tutmuyor.
+
+[Ana karşılaştırmalar](arastirma/bellek-120/kaynak/denetim/csv/YONTEM.csv) · [Kesinti sonuçları](arastirma/bellek-120/kaynak/denetim/csv/KESINTI.csv) · [Oy dizisini silme deneyi](arastirma/bellek-120/kaynak/denetim/oy_izi.json)
+
+**Sıradaki soru.** Her ipucuna ayrı bir oy kaydı ayırmadan yararlı bağlantıları korumak ve yeni kanıta hızla uyum sağlamak mümkün mü?
