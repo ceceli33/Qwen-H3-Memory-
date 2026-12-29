@@ -1,0 +1,10 @@
+/kurtarilan/
+/.qhm120-*/
+/.venv/
+*.q120
+*.avb
+*.b3d
+*.zip
+*.npy
+*.npz
+__pycache__/

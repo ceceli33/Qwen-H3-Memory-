@@ -1,0 +1,4077 @@
+{
+ "akis": "İlk 12 adım 108 doğru bildirim, ardından 40 adım hiç bildirim yok. Hedefler hep aynı.",
+ "donus": "yok 0, tek yalnız bir, tum yalnız ilk adım 108, surekli her adım 108 bildirim. Son üç adımda verilen her bildirim doğru.",
+ "dunyalar": [
+  {
+   "kosullar": {
+    "surekli_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 63,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 17,
+       "dogru": 81,
+       "duzelen": 40,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "surekli_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 59,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 59,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 59,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 59,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 59,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 59,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 59,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 59,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 63,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 17,
+       "dogru": 81,
+       "duzelen": 40,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 63,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 17,
+       "dogru": 81,
+       "duzelen": 40,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 58,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 50,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "yok": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 58,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 58,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 58,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 58,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 58,
+       "yanit": 108
+      }
+     }
+    }
+   },
+   "temel": {
+    "bag12": 58,
+    "bag52": 0,
+    "baslangic": 58,
+    "donus": 58,
+    "gecmis_kayip": 0,
+    "gecmis_n": 135,
+    "oniki": 108,
+    "oy_bayt": 108,
+    "oy_dogru": 108,
+    "tek_ilk_dogru": 0,
+    "tek_yanlis": 0
+   },
+   "tohum": 127000
+  },
+  {
+   "kosullar": {
+    "surekli_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 8,
+       "dogru": 81,
+       "duzelen": 42,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "surekli_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 2,
+       "net": 2
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 49,
+       "duzelen": 2,
+       "ilk_yanlis": 1,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 0,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 47,
+       "duzelen": 0,
+       "ilk_yanlis": 1,
+       "sessiz_dogru": 47,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 2,
+       "net": 2
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 49,
+       "duzelen": 2,
+       "ilk_yanlis": 1,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 0,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 47,
+       "duzelen": 0,
+       "ilk_yanlis": 1,
+       "sessiz_dogru": 47,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_temiz": {
+     "1": {
+      "fark": {
+       "karar": 1,
+       "net": 1
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 49,
+       "duzelen": 2,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 48,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 47,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 1,
+       "net": 1
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 49,
+       "duzelen": 2,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 48,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 47,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 8,
+       "dogru": 81,
+       "duzelen": 42,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 8,
+       "dogru": 81,
+       "duzelen": 42,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 61,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 61,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "yok": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 47,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 47,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 47,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 47,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 47,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 47,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 47,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 47,
+       "yanit": 108
+      }
+     }
+    }
+   },
+   "temel": {
+    "bag12": 61,
+    "bag52": 0,
+    "baslangic": 47,
+    "donus": 47,
+    "gecmis_kayip": 0,
+    "gecmis_n": 135,
+    "oniki": 108,
+    "oy_bayt": 108,
+    "oy_dogru": 108,
+    "tek_ilk_dogru": 0,
+    "tek_yanlis": 1
+   },
+   "tohum": 127001
+  },
+  {
+   "kosullar": {
+    "surekli_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 11,
+       "dogru": 81,
+       "duzelen": 44,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "surekli_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 2,
+       "net": 2
+      },
+      "oylu": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 51,
+       "duzelen": 3,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 50,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 49,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 2,
+       "net": 2
+      },
+      "oylu": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 51,
+       "duzelen": 3,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 50,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 49,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_temiz": {
+     "1": {
+      "fark": {
+       "karar": 2,
+       "net": 2
+      },
+      "oylu": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 51,
+       "duzelen": 3,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 50,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 49,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 2,
+       "net": 2
+      },
+      "oylu": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 51,
+       "duzelen": 3,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 50,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 49,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 11,
+       "dogru": 81,
+       "duzelen": 44,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 11,
+       "dogru": 81,
+       "duzelen": 44,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 54,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 60,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "yok": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 48,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 48,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 48,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 48,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 48,
+       "yanit": 108
+      }
+     }
+    }
+   },
+   "temel": {
+    "bag12": 54,
+    "bag52": 0,
+    "baslangic": 48,
+    "donus": 48,
+    "gecmis_kayip": 0,
+    "gecmis_n": 135,
+    "oniki": 108,
+    "oy_bayt": 108,
+    "oy_dogru": 108,
+    "tek_ilk_dogru": 0,
+    "tek_yanlis": 0
+   },
+   "tohum": 127002
+  },
+  {
+   "kosullar": {
+    "surekli_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 55,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 14,
+       "dogru": 81,
+       "duzelen": 38,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "surekli_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 56,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 56,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 56,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 56,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 56,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 56,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 56,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 56,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 55,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 14,
+       "dogru": 81,
+       "duzelen": 38,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 55,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 14,
+       "dogru": 81,
+       "duzelen": 38,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 51,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 51,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "yok": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 57,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 57,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 57,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 57,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 57,
+       "yanit": 108
+      }
+     }
+    }
+   },
+   "temel": {
+    "bag12": 51,
+    "bag52": 0,
+    "baslangic": 57,
+    "donus": 57,
+    "gecmis_kayip": 0,
+    "gecmis_n": 135,
+    "oniki": 108,
+    "oy_bayt": 108,
+    "oy_dogru": 108,
+    "tek_ilk_dogru": 1,
+    "tek_yanlis": 0
+   },
+   "tohum": 127003
+  },
+  {
+   "kosullar": {
+    "surekli_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 55,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 12,
+       "dogru": 81,
+       "duzelen": 41,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "surekli_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 1,
+       "net": 1
+      },
+      "oylu": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 54,
+       "duzelen": 2,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 53,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 53,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 52,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 1,
+       "net": 1
+      },
+      "oylu": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 54,
+       "duzelen": 2,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 53,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 53,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 52,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_temiz": {
+     "1": {
+      "fark": {
+       "karar": 1,
+       "net": 1
+      },
+      "oylu": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 54,
+       "duzelen": 2,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 53,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 53,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 52,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 1,
+       "net": 1
+      },
+      "oylu": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 54,
+       "duzelen": 2,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 53,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 53,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 52,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 55,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 12,
+       "dogru": 81,
+       "duzelen": 41,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 55,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 12,
+       "dogru": 81,
+       "duzelen": 41,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 62,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 56,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "yok": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 52,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 52,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 52,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 52,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 52,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 52,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 52,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 52,
+       "yanit": 108
+      }
+     }
+    }
+   },
+   "temel": {
+    "bag12": 62,
+    "bag52": 0,
+    "baslangic": 52,
+    "donus": 52,
+    "gecmis_kayip": 0,
+    "gecmis_n": 135,
+    "oniki": 108,
+    "oy_bayt": 108,
+    "oy_dogru": 108,
+    "tek_ilk_dogru": 0,
+    "tek_yanlis": 0
+   },
+   "tohum": 127004
+  },
+  {
+   "kosullar": {
+    "surekli_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 52,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 18,
+       "dogru": 81,
+       "duzelen": 30,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "surekli_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 1,
+       "net": 1
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 69,
+       "duzelen": 0,
+       "ilk_yanlis": 1,
+       "sessiz_dogru": 68,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 0,
+       "bildirim": 1,
+       "bozulan": 1,
+       "dogru": 68,
+       "duzelen": 0,
+       "ilk_yanlis": 1,
+       "sessiz_dogru": 68,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 1,
+       "net": 1
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 69,
+       "duzelen": 0,
+       "ilk_yanlis": 1,
+       "sessiz_dogru": 68,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 2,
+       "bildirilen": 1,
+       "bildirilen_dogru": 0,
+       "bildirim": 1,
+       "bozulan": 1,
+       "dogru": 68,
+       "duzelen": 0,
+       "ilk_yanlis": 1,
+       "sessiz_dogru": 68,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 69,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 68,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 69,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 68,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 69,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 68,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 69,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 68,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 52,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 18,
+       "dogru": 81,
+       "duzelen": 30,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 52,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 18,
+       "dogru": 81,
+       "duzelen": 30,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 49,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 39,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "yok": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 69,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 69,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 69,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 69,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 69,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 69,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 69,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 69,
+       "yanit": 108
+      }
+     }
+    }
+   },
+   "temel": {
+    "bag12": 49,
+    "bag52": 0,
+    "baslangic": 69,
+    "donus": 69,
+    "gecmis_kayip": 0,
+    "gecmis_n": 135,
+    "oniki": 108,
+    "oy_bayt": 108,
+    "oy_dogru": 108,
+    "tek_ilk_dogru": 1,
+    "tek_yanlis": 1
+   },
+   "tohum": 127005
+  },
+  {
+   "kosullar": {
+    "surekli_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 48,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 14,
+       "dogru": 81,
+       "duzelen": 40,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "surekli_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 56,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 56,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 56,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 56,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 56,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 56,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 56,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 1,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 56,
+       "duzelen": 1,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 48,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 14,
+       "dogru": 81,
+       "duzelen": 40,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 48,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 14,
+       "dogru": 81,
+       "duzelen": 40,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 53,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "yok": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      }
+     }
+    }
+   },
+   "temel": {
+    "bag12": 54,
+    "bag52": 0,
+    "baslangic": 55,
+    "donus": 55,
+    "gecmis_kayip": 0,
+    "gecmis_n": 135,
+    "oniki": 108,
+    "oy_bayt": 108,
+    "oy_dogru": 108,
+    "tek_ilk_dogru": 0,
+    "tek_yanlis": 0
+   },
+   "tohum": 127006
+  },
+  {
+   "kosullar": {
+    "surekli_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 60,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 15,
+       "dogru": 81,
+       "duzelen": 41,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "surekli_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 432,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 54,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 54,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 54,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 54,
+       "yanit": 108
+      }
+     }
+    },
+    "tek_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 54,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 54,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 54,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 1,
+       "bildirilen_dogru": 1,
+       "bildirim": 1,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 54,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_gurultu": {
+     "1": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 60,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 15,
+       "dogru": 81,
+       "duzelen": 41,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 27,
+       "net": 27
+      },
+      "oylu": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 60,
+       "bildirilen": 108,
+       "bildirilen_dogru": 81,
+       "bildirim": 108,
+       "bozulan": 15,
+       "dogru": 81,
+       "duzelen": 41,
+       "ilk_yanlis": 27,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "tum_temiz": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 59,
+       "bildirilen": 108,
+       "bildirilen_dogru": 108,
+       "bildirim": 108,
+       "bozulan": 0,
+       "dogru": 108,
+       "duzelen": 53,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 0,
+       "yanit": 108
+      }
+     }
+    },
+    "yok": {
+     "1": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      }
+     },
+     "4": {
+      "fark": {
+       "karar": 0,
+       "net": 0
+      },
+      "oylu": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      },
+      "sifir": {
+       "bag": 0,
+       "bildirilen": 0,
+       "bildirilen_dogru": 0,
+       "bildirim": 0,
+       "bozulan": 0,
+       "dogru": 55,
+       "duzelen": 0,
+       "ilk_yanlis": 0,
+       "sessiz_dogru": 55,
+       "yanit": 108
+      }
+     }
+    }
+   },
+   "temel": {
+    "bag12": 59,
+    "bag52": 0,
+    "baslangic": 55,
+    "donus": 55,
+    "gecmis_kayip": 0,
+    "gecmis_n": 135,
+    "oniki": 108,
+    "oy_bayt": 108,
+    "oy_dogru": 108,
+    "tek_ilk_dogru": 1,
+    "tek_yanlis": 0
+   },
+   "tohum": 127007
+  }
+ ],
+ "eslik": "Her denemede iki kopyanın oy dışındaki tüm başlangıç alanları, veri türleri, değerleri ve ağ tahminleri aynı. Oy silme yapay müdahaledir.",
+ "gurultu": "İlk adımda ters işaretler tek için 2/8 ve tümü için 27/108. Aynı işarette eşli ve rastgele seçilmiş.",
+ "guvenlik": "gecmis_kayip, kurulumdan itibaren herhangi bir adımda herhangi bir kolda en az bir kez bozulan benzersiz eski işaretler.",
+ "kapsam": "Sonradan kontrol. Dönüşten önceki t=52 durumundan iki kopya. Yalnız ikincinin 108 bayt oy izi sıfırlanır.",
+ "kosullar": {
+  "surekli_gurultu": {
+   "1": {
+    "fark": {
+     "karar": 216,
+     "net": 216
+    },
+    "oylu": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 864,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 216,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 437,
+     "bildirilen": 864,
+     "bildirilen_dogru": 648,
+     "bildirim": 864,
+     "bozulan": 109,
+     "dogru": 648,
+     "duzelen": 316,
+     "ilk_yanlis": 216,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    }
+   },
+   "4": {
+    "fark": {
+     "karar": 0,
+     "net": 0
+    },
+    "oylu": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 3456,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 216,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 3456,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 216,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    }
+   }
+  },
+  "surekli_temiz": {
+   "1": {
+    "fark": {
+     "karar": 0,
+     "net": 0
+    },
+    "oylu": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 864,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 864,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    }
+   },
+   "4": {
+    "fark": {
+     "karar": 0,
+     "net": 0
+    },
+    "oylu": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 3456,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 3456,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    }
+   }
+  },
+  "tek_gurultu": {
+   "1": {
+    "fark": {
+     "karar": 6,
+     "net": 6
+    },
+    "oylu": {
+     "bag": 7,
+     "bildirilen": 8,
+     "bildirilen_dogru": 8,
+     "bildirim": 8,
+     "bozulan": 0,
+     "dogru": 450,
+     "duzelen": 9,
+     "ilk_yanlis": 2,
+     "sessiz_dogru": 442,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 8,
+     "bildirilen": 8,
+     "bildirilen_dogru": 6,
+     "bildirim": 8,
+     "bozulan": 1,
+     "dogru": 444,
+     "duzelen": 4,
+     "ilk_yanlis": 2,
+     "sessiz_dogru": 438,
+     "yanit": 864
+    }
+   },
+   "4": {
+    "fark": {
+     "karar": 6,
+     "net": 6
+    },
+    "oylu": {
+     "bag": 7,
+     "bildirilen": 8,
+     "bildirilen_dogru": 8,
+     "bildirim": 8,
+     "bozulan": 0,
+     "dogru": 450,
+     "duzelen": 9,
+     "ilk_yanlis": 2,
+     "sessiz_dogru": 442,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 8,
+     "bildirilen": 8,
+     "bildirilen_dogru": 6,
+     "bildirim": 8,
+     "bozulan": 1,
+     "dogru": 444,
+     "duzelen": 4,
+     "ilk_yanlis": 2,
+     "sessiz_dogru": 438,
+     "yanit": 864
+    }
+   }
+  },
+  "tek_temiz": {
+   "1": {
+    "fark": {
+     "karar": 4,
+     "net": 4
+    },
+    "oylu": {
+     "bag": 7,
+     "bildirilen": 8,
+     "bildirilen_dogru": 8,
+     "bildirim": 8,
+     "bozulan": 0,
+     "dogru": 450,
+     "duzelen": 9,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 442,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 7,
+     "bildirilen": 8,
+     "bildirilen_dogru": 8,
+     "bildirim": 8,
+     "bozulan": 0,
+     "dogru": 446,
+     "duzelen": 5,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 438,
+     "yanit": 864
+    }
+   },
+   "4": {
+    "fark": {
+     "karar": 4,
+     "net": 4
+    },
+    "oylu": {
+     "bag": 7,
+     "bildirilen": 8,
+     "bildirilen_dogru": 8,
+     "bildirim": 8,
+     "bozulan": 0,
+     "dogru": 450,
+     "duzelen": 9,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 442,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 7,
+     "bildirilen": 8,
+     "bildirilen_dogru": 8,
+     "bildirim": 8,
+     "bozulan": 0,
+     "dogru": 446,
+     "duzelen": 5,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 438,
+     "yanit": 864
+    }
+   }
+  },
+  "tum_gurultu": {
+   "1": {
+    "fark": {
+     "karar": 216,
+     "net": 216
+    },
+    "oylu": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 864,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 216,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 437,
+     "bildirilen": 864,
+     "bildirilen_dogru": 648,
+     "bildirim": 864,
+     "bozulan": 109,
+     "dogru": 648,
+     "duzelen": 316,
+     "ilk_yanlis": 216,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    }
+   },
+   "4": {
+    "fark": {
+     "karar": 216,
+     "net": 216
+    },
+    "oylu": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 864,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 216,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 437,
+     "bildirilen": 864,
+     "bildirilen_dogru": 648,
+     "bildirim": 864,
+     "bozulan": 109,
+     "dogru": 648,
+     "duzelen": 316,
+     "ilk_yanlis": 216,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    }
+   }
+  },
+  "tum_temiz": {
+   "1": {
+    "fark": {
+     "karar": 0,
+     "net": 0
+    },
+    "oylu": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 864,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 864,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    }
+   },
+   "4": {
+    "fark": {
+     "karar": 0,
+     "net": 0
+    },
+    "oylu": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 864,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 447,
+     "bildirilen": 864,
+     "bildirilen_dogru": 864,
+     "bildirim": 864,
+     "bozulan": 0,
+     "dogru": 864,
+     "duzelen": 423,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 0,
+     "yanit": 864
+    }
+   }
+  },
+  "yok": {
+   "1": {
+    "fark": {
+     "karar": 0,
+     "net": 0
+    },
+    "oylu": {
+     "bag": 0,
+     "bildirilen": 0,
+     "bildirilen_dogru": 0,
+     "bildirim": 0,
+     "bozulan": 0,
+     "dogru": 441,
+     "duzelen": 0,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 441,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 0,
+     "bildirilen": 0,
+     "bildirilen_dogru": 0,
+     "bildirim": 0,
+     "bozulan": 0,
+     "dogru": 441,
+     "duzelen": 0,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 441,
+     "yanit": 864
+    }
+   },
+   "4": {
+    "fark": {
+     "karar": 0,
+     "net": 0
+    },
+    "oylu": {
+     "bag": 0,
+     "bildirilen": 0,
+     "bildirilen_dogru": 0,
+     "bildirim": 0,
+     "bozulan": 0,
+     "dogru": 441,
+     "duzelen": 0,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 441,
+     "yanit": 864
+    },
+    "sifir": {
+     "bag": 0,
+     "bildirilen": 0,
+     "bildirilen_dogru": 0,
+     "bildirim": 0,
+     "bozulan": 0,
+     "dogru": 441,
+     "duzelen": 0,
+     "ilk_yanlis": 0,
+     "sessiz_dogru": 441,
+     "yanit": 864
+    }
+   }
+  }
+ },
+ "olcum": "donus ilk yeni bildirimden önce. 1 ve 4 ilgili adımdan sonra. Her dünyada 108 değişebilir, 135 korunan yanıt. Bağ sayısı ek bağlarla sınırlı.",
+ "oy_bayt_dunya": 108,
+ "temel": {
+  "bag12": 448,
+  "bag52": 0,
+  "baslangic": 441,
+  "donus": 441,
+  "gecmis_kayip": 0,
+  "gecmis_n": 1080,
+  "oniki": 864,
+  "oy_bayt": 864,
+  "oy_dogru": 864,
+  "tek_ilk_dogru": 3,
+  "tek_yanlis": 2
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "dunyalar": [
+  {
+   "ana": 429,
+   "farkli_puan": 29,
+   "ilave_bag": 68,
+   "kucuk": 319,
+   "puan": 319,
+   "rastgele": 300,
+   "soru": 432,
+   "tohum": 127200
+  },
+  {
+   "ana": 428,
+   "farkli_puan": 21,
+   "ilave_bag": 70,
+   "kucuk": 315,
+   "puan": 313,
+   "rastgele": 293,
+   "soru": 432,
+   "tohum": 127201
+  },
+  {
+   "ana": 430,
+   "farkli_puan": 24,
+   "ilave_bag": 76,
+   "kucuk": 292,
+   "puan": 311,
+   "rastgele": 295,
+   "soru": 432,
+   "tohum": 127202
+  },
+  {
+   "ana": 429,
+   "farkli_puan": 21,
+   "ilave_bag": 78,
+   "kucuk": 294,
+   "puan": 288,
+   "rastgele": 275,
+   "soru": 432,
+   "tohum": 127203
+  },
+  {
+   "ana": 430,
+   "farkli_puan": 29,
+   "ilave_bag": 85,
+   "kucuk": 276,
+   "puan": 293,
+   "rastgele": 268,
+   "soru": 432,
+   "tohum": 127204
+  },
+  {
+   "ana": 429,
+   "farkli_puan": 26,
+   "ilave_bag": 67,
+   "kucuk": 312,
+   "puan": 327,
+   "rastgele": 312,
+   "soru": 432,
+   "tohum": 127205
+  },
+  {
+   "ana": 429,
+   "farkli_puan": 10,
+   "ilave_bag": 60,
+   "kucuk": 330,
+   "puan": 322,
+   "rastgele": 319,
+   "soru": 432,
+   "tohum": 127206
+  },
+  {
+   "ana": 432,
+   "farkli_puan": 32,
+   "ilave_bag": 74,
+   "kucuk": 302,
+   "puan": 325,
+   "rastgele": 298,
+   "soru": 432,
+   "tohum": 127207
+  },
+  {
+   "ana": 428,
+   "farkli_puan": 35,
+   "ilave_bag": 83,
+   "kucuk": 302,
+   "puan": 301,
+   "rastgele": 269,
+   "soru": 432,
+   "tohum": 127208
+  },
+  {
+   "ana": 428,
+   "farkli_puan": 25,
+   "ilave_bag": 75,
+   "kucuk": 312,
+   "puan": 314,
+   "rastgele": 298,
+   "soru": 432,
+   "tohum": 127209
+  },
+  {
+   "ana": 427,
+   "farkli_puan": 23,
+   "ilave_bag": 64,
+   "kucuk": 303,
+   "puan": 322,
+   "rastgele": 293,
+   "soru": 432,
+   "tohum": 127210
+  },
+  {
+   "ana": 428,
+   "farkli_puan": 20,
+   "ilave_bag": 75,
+   "kucuk": 299,
+   "puan": 292,
+   "rastgele": 288,
+   "soru": 432,
+   "tohum": 127211
+  },
+  {
+   "ana": 428,
+   "farkli_puan": 12,
+   "ilave_bag": 65,
+   "kucuk": 316,
+   "puan": 322,
+   "rastgele": 312,
+   "soru": 432,
+   "tohum": 127212
+  },
+  {
+   "ana": 432,
+   "farkli_puan": 23,
+   "ilave_bag": 72,
+   "kucuk": 304,
+   "puan": 311,
+   "rastgele": 300,
+   "soru": 432,
+   "tohum": 127213
+  },
+  {
+   "ana": 431,
+   "farkli_puan": 20,
+   "ilave_bag": 63,
+   "kucuk": 335,
+   "puan": 340,
+   "rastgele": 325,
+   "soru": 432,
+   "tohum": 127214
+  },
+  {
+   "ana": 431,
+   "farkli_puan": 23,
+   "ilave_bag": 80,
+   "kucuk": 311,
+   "puan": 290,
+   "rastgele": 268,
+   "soru": 432,
+   "tohum": 127215
+  }
+ ],
+ "fark": {
+  "kucuk": [
+   0.9837962962962963,
+   -0.3472222222222222,
+   2.2858796296296298
+  ],
+  "rastgele": [
+   4.007523148148148,
+   3.096064814814815,
+   4.918981481481481
+  ]
+ },
+ "toplam": {
+  "ana": 6869,
+  "farkli_puan": 373,
+  "ilave_bag": 1155,
+  "kucuk": 4922,
+  "puan": 4990,
+  "rastgele": 4713,
+  "soru": 6912
+ }
+}
